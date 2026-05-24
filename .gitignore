@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Data
+data/cache/
+data/runs/
+data/sources/*.geojson
+data/anomaly.sqlite
+data/anomaly.sqlite-*
+
+# Env
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db

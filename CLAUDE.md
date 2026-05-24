@@ -1,0 +1,79 @@
+# CLAUDE.md — Anomaly
+
+Instructions for Claude Code working inside this repository.
+
+## What this project is
+
+A locally-runnable application that uses AI vision models to surface
+potentially interesting features over user-defined areas in Ireland —
+archaeological earthworks, ringforts, fulachta fiadh, cropmarks, abandoned
+structures, dumping, unusual geology. Most outputs are noise by design; the
+UX is optimised for sifting findings fast.
+
+## Hard rules
+
+1. **Ireland only (v1).** AOIs outside the island must be rejected. CRS is
+   **EPSG:2157 (Irish Transverse Mercator)** natively; we only reproject to
+   EPSG:3857 for tile display.
+2. **Never integrate Google/Bing/Esri aerial.** Their ToS forbids programmatic
+   analysis. Tailte Éireann + GSI LiDAR are better data anyway.
+3. **Default analyser is `claude_code`.** The backend does NOT call the
+   Anthropic API in that mode. It writes task files to
+   `./data/runs/<run_id>/pending/`; you read them via the `/analyse` slash
+   command and write results to `completed/`. See
+   `.claude/commands/analyse.md` for the contract.
+4. **Refuse** the categories spelled out in
+   `backend/anomaly/refusal/__init__.py` (remains, surveillance, evidence of
+   crimes, biometric/plate ID, private-residence targeting, unauthorised
+   excavation).
+
+## How to run
+
+```bash
+# Install Python deps
+cd backend && uv sync --extra dev
+
+# Start the API
+uv run uvicorn anomaly.api.app:app --reload --port 8000
+
+# In another shell, start the UI
+cd frontend && npm install && npm run dev
+# Or use `make dev` from the repo root, which runs both concurrently.
+```
+
+The first time you start, run `uv run anomaly init` from `backend/` to create
+the SQLite DB and data dirs.
+
+## Layout
+
+- `backend/anomaly/geo/` — CRS conversions, Ireland boundary, bbox math
+- `backend/anomaly/datasources/` — Irish data source abstraction + concrete
+  sources (Tailte, GSI, NMS SMR, OSi historic, LPS NI, HER NI)
+- `backend/anomaly/analyser/` — three pluggable vision analysers
+- `backend/anomaly/pipeline/` — tile, prefilter, dispatch, ingest, aggregate,
+  rank
+- `backend/anomaly/api/` — FastAPI routes
+- `backend/anomaly/refusal/` — out-of-scope content checks
+- `frontend/src/` — Vite + React + MapLibre + Tailwind UI
+- `claude_code/prompts/` — system prompts used by both Claude Code worker and
+  API analyser
+- `.claude/commands/analyse.md` — the slash command that turns Claude Code
+  into the inference worker
+- `.claude/skills/anomaly-analysis/SKILL.md` — domain knowledge auto-loaded
+  in this repo
+- `data/` — SQLite db, cached imagery, run task/result files (gitignored)
+
+## ITM convention
+
+The pipeline works in metres (ITM). Most code paths take/return ITM bboxes.
+Only `geo.crs.project_*` reprojects to WGS84 or Web Mercator, and only at the
+edges (UI, GeoJSON export, geocoder calls).
+
+Why: Irish open datasets publish in ITM. Reprojecting everything to Web
+Mercator loses precision at Irish latitudes and complicates distance maths
+(we want metres for distance thresholds like dedup and SMR match).
+
+## Tests
+
+`cd backend && uv run pytest` runs the suite. Tests use small fixture AOIs;
+no network required.
