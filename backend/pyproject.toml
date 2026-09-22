@@ -1,0 +1,78 @@
+[project]
+name = "anomaly"
+version = "0.1.0"
+description = "AI-driven anomaly detection over Irish open aerial and LiDAR imagery"
+requires-python = ">=3.11"
+readme = "../README.md"
+license = { text = "MIT" }
+authors = [{ name = "Anomaly contributors" }]
+
+dependencies = [
+  # Web
+  "fastapi>=0.115",
+  "uvicorn[standard]>=0.32",
+  "sse-starlette>=2.1",
+  "httpx>=0.28",
+  "python-multipart>=0.0.20",
+  # Data/validation
+  "pydantic>=2.9",
+  "pydantic-settings>=2.6",
+  "sqlmodel>=0.0.22",
+  # Geo
+  "shapely>=2.0",
+  "pyproj>=3.7",
+  "mercantile>=1.2",
+  "geopandas>=1.0",
+  "rasterio>=1.4",
+  # Imaging / signal
+  "Pillow>=11.0",
+  "numpy>=2.0",
+  "opencv-python-headless>=4.10",
+  # Analyser SDKs (optional at runtime; chosen via env)
+  "anthropic>=0.49",
+  # CLI
+  "typer>=0.13",
+  "rich>=13.9",
+]
+
+[project.optional-dependencies]
+# richdem (for real hillshade/LRM from a DTM) isn't on PyPI for every Python
+# version. Install it manually when you wire up real LiDAR processing:
+#   uv pip install richdem
+dev = [
+  "pytest>=8.3",
+  "pytest-asyncio>=0.24",
+  "pytest-cov>=6.0",
+  "ruff>=0.7",
+  "mypy>=1.13",
+  "httpx>=0.28",
+]
+
+[project.scripts]
+anomaly = "anomaly.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["anomaly"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+# E501: line length handled by formatter
+# B008: FastAPI's Depends() default-arg pattern is idiomatic
+# RUF002: docstrings use Unicode × and m² intentionally — clearer than ASCII x and m^2
+# UP042: SQLModel/SQLAlchemy still expect mixin-style str Enums for JSON columns
+# SIM108: prefer if/else for clarity in compute paths
+ignore = ["E501", "B008", "RUF002", "UP042", "SIM108"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+addopts = "-ra --strict-markers"
+markers = ["integration: integration tests that may hit local files or stub services"]
