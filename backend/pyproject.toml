@@ -3,7 +3,6 @@ name = "anomaly"
 version = "0.1.0"
 description = "AI-driven anomaly detection over Irish open aerial and LiDAR imagery"
 requires-python = ">=3.11"
-readme = "../README.md"
 license = { text = "MIT" }
 authors = [{ name = "Anomaly contributors" }]
 
