@@ -1,9 +1,9 @@
 # Anomaly · Ireland — Operations
 
-_Owner: Devsy (until breakout; future operating officer: oo-anomaly). Updated 14 Oct 2026. Names only — never put secrets in this file or in git._
+_Owner: Devsy (until breakout; future operating officer: oo-anomaly). Updated 15 Oct 2026. Names only — never put secrets in this file or in git._
 
 ## Status
-Local tool only. Not deployed, no CI yet.
+Local tool only (v1 is local-first by decision; v2 hosted backend jobs comes after v1 is proven, see ROADMAP.md). Not deployed. CI added on branch `fix/ci-local-first` (GitHub Actions: backend ruff + pytest, frontend tsc + build), pending merge to main.
 
 ## Services
 | Service | Purpose | Status |
