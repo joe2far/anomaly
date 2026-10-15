@@ -11,7 +11,6 @@ from __future__ import annotations
 import asyncio
 import uuid
 from dataclasses import dataclass
-from datetime import datetime
 
 from shapely.geometry import box, shape
 from sqlmodel import Session
@@ -19,7 +18,7 @@ from sqlmodel import Session
 from anomaly.analyser import get_analyser
 from anomaly.analyser.base import TileContext
 from anomaly.datasources import enabled_sources
-from anomaly.db.models import Run, RunStatus, TileStack
+from anomaly.db.models import Run, RunStatus, TileStack, utcnow
 from anomaly.geo import BBox, bbox_area_km2, project_geom
 from anomaly.geo.crs import ITM, WGS84
 from anomaly.geo.ireland import jurisdictions_for_bbox_wgs84
@@ -170,8 +169,8 @@ def _new_run(
 ) -> Run:
     return Run(
         id=uuid.uuid4().hex[:12],
-        created_at=datetime.utcnow(),
-        updated_at=datetime.utcnow(),
+        created_at=utcnow(),
+        updated_at=utcnow(),
         label=spec.label,
         notes=spec.notes,
         aoi_geojson=spec.aoi_geojson,
