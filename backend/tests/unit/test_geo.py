@@ -3,7 +3,6 @@
 import pytest
 
 from anomaly.geo import BBox, bbox_area_km2, itm_to_wgs84, wgs84_to_itm
-from anomaly.geo.crs import project_bbox
 from anomaly.geo.ireland import (
     is_in_ireland,
     jurisdiction_of,
@@ -38,7 +37,7 @@ def test_bbox_area_in_itm():
 
 
 def test_bbox_area_from_wgs84_reprojects():
-    # Tiny bbox near Galway: ~0.05° × 0.05° ≈ ~3 km × ~5.5 km ≈ ~16-18 km²
+    # Tiny bbox near Galway: ~0.05° x 0.05° ≈ ~3 km x ~5.5 km ≈ ~16-18 km²
     bbox = BBox(minx=-9.10, miny=53.25, maxx=-9.05, maxy=53.30, crs="EPSG:4326")
     area = bbox_area_km2(bbox)
     assert 10 < area < 30

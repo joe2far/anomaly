@@ -14,7 +14,7 @@ import json
 import pytest
 from sqlmodel import Session, select
 
-from anomaly.db.models import Finding, Run, RunStatus, TileStack
+from anomaly.db.models import Finding, RunStatus, TileStack
 from anomaly.pipeline.aggregator import aggregate_run
 from anomaly.pipeline.ingest import apply_smr_matches, ingest_completed_results
 from anomaly.pipeline.runner import RunSpec, start_run
@@ -141,6 +141,5 @@ async def test_aoi_outside_ireland_rejected():
             [-0.15, 51.50],
         ]],
     }
-    with _make_session() as session:
-        with pytest.raises(ValueError):
-            await start_run(session, RunSpec(label="london", aoi_geojson=london))
+    with _make_session() as session, pytest.raises(ValueError):
+        await start_run(session, RunSpec(label="london", aoi_geojson=london))

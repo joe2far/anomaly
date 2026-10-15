@@ -33,8 +33,9 @@ def _isolated_data_dir(tmp_path: Path, monkeypatch: pytest.MonkeyPatch):
 
     # Rebuild the SQLAlchemy engine to point at the new DB. SQLModel metadata is
     # global and re-using it is fine; only the engine connection string changes.
-    import anomaly.db.session as sess
     from sqlmodel import create_engine
+
+    import anomaly.db.session as sess
     new_engine = create_engine(
         f"sqlite:///{db_path}",
         echo=False,
