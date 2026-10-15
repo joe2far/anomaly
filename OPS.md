@@ -1,6 +1,6 @@
 # Anomaly · Ireland — Operations
 
-_Owner: Devsy (until breakout; future COO: COO-Anomaly). Updated 14 Oct 2026. Names only — never put secrets in this file or in git._
+_Owner: Devsy (until breakout; future operating officer: oo-anomaly). Updated 14 Oct 2026. Names only — never put secrets in this file or in git._
 
 ## Status
 Local tool only. Not deployed, no CI yet.
