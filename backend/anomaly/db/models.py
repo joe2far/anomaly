@@ -9,10 +9,15 @@ introspect the relationship annotations at runtime, which only works when they
 are real types rather than strings.
 """
 
-from datetime import datetime
+from datetime import UTC, datetime
 from enum import Enum
 
 from sqlmodel import JSON, Column, Field, Relationship, SQLModel
+
+
+def utcnow() -> datetime:
+    """Naive UTC timestamp (same value as the deprecated datetime.utcnow())."""
+    return datetime.now(UTC).replace(tzinfo=None)
 
 
 class RunStatus(str, Enum):
@@ -32,8 +37,8 @@ class Verdict(str, Enum):
 
 class Run(SQLModel, table=True):
     id: str = Field(primary_key=True)  # uuid-like
-    created_at: datetime = Field(default_factory=datetime.utcnow)
-    updated_at: datetime = Field(default_factory=datetime.utcnow)
+    created_at: datetime = Field(default_factory=utcnow)
+    updated_at: datetime = Field(default_factory=utcnow)
 
     label: str
     notes: str = ""
@@ -90,7 +95,7 @@ class Finding(SQLModel, table=True):
     id: str = Field(primary_key=True)
     run_id: str = Field(foreign_key="run.id", index=True)
     tile_stack_id: str = Field(foreign_key="tilestack.id", index=True)
-    created_at: datetime = Field(default_factory=datetime.utcnow)
+    created_at: datetime = Field(default_factory=utcnow)
 
     category: str
     confidence: float  # 0..1 from analyser
@@ -133,7 +138,7 @@ class Finding(SQLModel, table=True):
 class Feedback(SQLModel, table=True):
     id: int | None = Field(default=None, primary_key=True)
     finding_id: str = Field(foreign_key="finding.id", index=True)
-    created_at: datetime = Field(default_factory=datetime.utcnow)
+    created_at: datetime = Field(default_factory=utcnow)
     verdict: Verdict
     note: str = ""
 

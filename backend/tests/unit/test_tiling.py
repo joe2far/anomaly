@@ -7,15 +7,15 @@ from anomaly.pipeline.tiling import tile_aoi
 
 
 def test_small_aoi_makes_one_tile():
-    # 200m × 200m AOI — smaller than a single tile.
+    # 200m x 200m AOI — smaller than a single tile.
     bbox = BBox(minx=600_000, miny=750_000, maxx=600_200, maxy=750_200)
     tiles = tile_aoi(bbox)
     assert len(tiles) == 1
 
 
 def test_aoi_two_tiles_wide():
-    # A 1200m × 600m AOI — should be 3×2 tiles at 512m default side (default tile side
-    # = 512px × 1m/px LiDAR = 512m).
+    # A 1200m x 600m AOI — should be 3x2 tiles at 512m default side (default tile side
+    # = 512px x 1m/px LiDAR = 512m).
     bbox = BBox(minx=600_000, miny=750_000, maxx=601_200, maxy=750_600)
     tiles = tile_aoi(bbox)
     rows = max(t.row for t in tiles) + 1

@@ -4,7 +4,7 @@ Instructions for Claude Code working inside this repository.
 
 ## What this project is
 
-A locally-runnable application that uses AI vision models to surface
+A locally-runnable application (v1 is local-first: one machine, local Claude Code as the analyser; v2 is a hosted backend job queue behind the same UI, see ROADMAP.md) that uses AI vision models to surface
 potentially interesting features over user-defined areas in Ireland —
 archaeological earthworks, ringforts, fulachta fiadh, cropmarks, abandoned
 structures, dumping, unusual geology. Most outputs are noise by design; the
@@ -73,7 +73,12 @@ Why: Irish open datasets publish in ITM. Reprojecting everything to Web
 Mercator loses precision at Irish latitudes and complicates distance maths
 (we want metres for distance thresholds like dedup and SMR match).
 
+## Map UI
+
+The UI uses MapLibre GL with an OpenStreetMap raster base layer, not Google
+Maps. Do not add Google/Bing/Esri imagery for analysis (rule 2).
+
 ## Tests
 
-`cd backend && uv run pytest` runs the suite. Tests use small fixture AOIs;
+`cd backend && uv run pytest` runs the suite; `uv run ruff check anomaly tests` is the lint. CI (`.github/workflows/ci.yml`) runs both, plus frontend `tsc` and `npm run build`. Tests use small fixture AOIs;
 no network required.

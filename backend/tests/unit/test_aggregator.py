@@ -1,6 +1,5 @@
 """Aggregator: clustering, novelty boost, ranking."""
 
-import pytest
 
 from anomaly.db.models import Finding
 from anomaly.pipeline.aggregator import cluster_findings, rank_findings
