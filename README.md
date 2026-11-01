@@ -23,6 +23,7 @@ dumping, unusual geology.
 brew install uv               # macOS; or see https://docs.astral.sh/uv/
 make install                  # installs Python and Node deps
 make init                     # creates SQLite db + data dirs
+make smr                      # optional: real NMS SMR monument records (~81 MB)
 
 # Run
 make dev                      # backend on :8000, frontend on :5173
@@ -91,10 +92,20 @@ Northern Ireland:
 - **DAERA / OSNI** LiDAR (TODO)
 - **Historic Environment Record (HER) NI**
 
-v1 ships with **placeholder imagery** (deterministic stub PNGs watermarked
-with "STUB · <source>") so the whole pipeline runs end-to-end before real
-endpoints are wired up. Replace `_fetch_stub` in each source with the real
-fetch call as you obtain access. The pipeline contract doesn't change.
+Real data status (1 Nov 2026, M2):
+- **GSI LiDAR — real.** Open (CC BY 4.0) raw DTM tiles are downloaded on demand
+  and cached; multi-azimuth hillshade and LRM are computed locally. Where GSI has
+  no coverage you get a stub.
+- **NMS SMR — real.** `make smr` downloads the open SMR (CC BY 4.0) to
+  `data/sources/smr.geojson`.
+- **Tailte orthophoto — licensed, off by default.** Needs a Tailte/MapGenie
+  licence; configure it via `ANOMALY_TAILTE_ORTHO_*` (see OPS.md). Until then the
+  RGB layer is a stub.
+- OSi historic, LPS aerial, NI HER: still stubs/fixtures.
+
+Anything unavailable falls back to **placeholder imagery** (deterministic stub
+PNGs watermarked "STUB · <source>") with a logged warning, so the pipeline
+always runs end to end. See USAGE.md §8.
 
 ## Refusals
 
@@ -111,8 +122,8 @@ analyser prompt.
 
 ## What's not in v1
 
-- Real endpoint wiring for Tailte / GSI / NMS / OSi / LPS / HER
-- True LiDAR-derived hillshade & LRM (richdem is an optional dep; stubs ship by default)
+- Real endpoint wiring for OSi historic / LPS / HER (GSI LiDAR and NMS SMR are
+  wired; Tailte is wired but needs a licence)
 - Northern Ireland LiDAR
 - Validation flow against a hold-out SMR set
 - Active-learning loop

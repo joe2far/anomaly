@@ -9,8 +9,8 @@ is generated locally and carries no third-party terms.
 
 | Source | Coverage | Licence | Attribution required |
 |---|---|---|---|
-| Tailte Éireann orthophotography | ROI | Tailte Éireann open data licence (CC-BY-style) | "© Tailte Éireann" |
-| Geological Survey Ireland — National LiDAR DTM | ROI | GSI open data licence (CC-BY 4.0 typically) | "© Geological Survey Ireland" |
+| Tailte Éireann orthophotography | ROI | **Licensed, not open.** Needs a Tailte Éireann / MapGenie licence or credentials; terms of that licence govern analysis use. Off by default in Anomaly. | "© Tailte Éireann" |
+| Geological Survey Ireland — LiDAR DTM tiles and hillshade services | ROI (partial coverage) | CC BY 4.0 (stated in every tile zip and the coverage layer `LICENCE` field) | "Contains Irish Public Sector Data (Geological Survey Ireland) licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence." TII/OPW tiles: also credit Transport Infrastructure Ireland / Office of Public Works |
 | OSi historic 6-inch / 25-inch | ROI | OSi open data (historic series) | "© Ordnance Survey Ireland" |
 | OpenDataNI / LPS aerial | NI | OGL-NI v1.0 | "© Crown copyright, Land & Property Services NI" |
 | DAERA / OSNI LiDAR | NI | OGL-NI v1.0 (varies by tile set) | "© Crown copyright, OSNI / DAERA" |
@@ -20,8 +20,15 @@ is generated locally and carries no third-party terms.
 
 | Source | Coverage | Licence | Attribution required |
 |---|---|---|---|
-| National Monuments Service — SMR | ROI | Open data; check terms on archaeology.ie | "© National Monuments Service, Government of Ireland" |
+| National Monuments Service — SMR (Archaeological Survey of Ireland) | ROI | CC BY 4.0 (data.gov.ie "National Monuments Service - Archaeological Survey of Ireland"; bulk version date 01/12/2025) | "© National Monuments Service, Government of Ireland" |
 | Historic Environment Record (NI) | NI | OGL-NI v1.0 | "© Crown copyright, Historic Environment Division, DfC" |
+
+Checked 1 Nov 2026. Tailte orthophoto was previously listed here as CC-BY-style
+open data; that was wrong. The only Tailte ortho endpoints found (GeoHive INSPIRE
+view service, MapGenie, GSI-hosted Tailte/Imagery folders) are access-limited or
+token-protected. Esri-hosted ArcGIS REST services *published by GSI or NMS
+themselves* (the GSI LiDAR services, the NMS SMR FeatureServer) are the
+publisher's own open data, not Esri World Imagery, and are fine to use.
 
 ## Forbidden by Anomaly
 

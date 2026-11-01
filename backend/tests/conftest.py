@@ -15,6 +15,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
+import httpx
 import pytest
 
 
@@ -30,6 +31,28 @@ def _isolated_data_dir(tmp_path: Path, monkeypatch: pytest.MonkeyPatch):
     # Patch the live singleton — every module that captured `settings` sees the change.
     monkeypatch.setattr(settings_module.settings, "data_dir", tmp_path)
     monkeypatch.setattr(settings_module.settings, "db_path", db_path)
+    # Network-free by default: every real source degrades to its stub. Tests of
+    # the real clients flip this off and install an httpx.MockTransport instead.
+    monkeypatch.setattr(settings_module.settings, "offline", True)
+    for name in ("tailte_ortho_url", "tailte_ortho_token", "tailte_ortho_username",
+                 "tailte_ortho_password"):
+        monkeypatch.setattr(settings_module.settings, name, None)
+
+    import anomaly.datasources._http as http_mod
+    import anomaly.datasources.gsi_lidar as gsi_mod
+    import anomaly.datasources.tailte_orthophoto as tailte_mod
+
+    def _no_network(request):
+        raise httpx.ConnectError(f"network disabled in tests: {request.url}", request=request)
+
+    # Belt and braces: even with offline=False nothing reaches the real network
+    # unless a test installs its own MockTransport.
+    monkeypatch.setattr(http_mod, "_transport", httpx.MockTransport(_no_network))
+    # Per-process memo state must not leak between tests.
+    monkeypatch.setattr(gsi_mod, "_coverage_memo", {})
+    monkeypatch.setattr(gsi_mod, "_tile_locks", {})
+    monkeypatch.setattr(gsi_mod, "_failed_tiles", {})
+    monkeypatch.setattr(tailte_mod, "_warned_unconfigured", False)
 
     # Rebuild the SQLAlchemy engine to point at the new DB. SQLModel metadata is
     # global and re-using it is fine; only the engine connection string changes.

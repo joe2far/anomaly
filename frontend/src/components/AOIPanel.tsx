@@ -97,7 +97,7 @@ export function AOIPanel({
                 }}
                 rows={3}
                 className="w-full bg-slate-800 border border-slate-700 rounded px-2 py-1 text-xs font-mono"
-                placeholder="-8.295, 53.770, -8.285, 53.778"
+                placeholder="-8.3339, 53.7871, -8.3187, 53.7961"
               />
               <div className="text-[11px] text-slate-500 leading-relaxed">
                 Accepts:
@@ -134,11 +134,11 @@ export function AOIPanel({
                 <button
                   type="button"
                   onClick={() => {
-                    setCoordText("-8.295, 53.770, -8.285, 53.778");
+                    setCoordText("-8.3339, 53.7871, -8.3187, 53.7961");
                     setCoordError(null);
                   }}
                   className="px-3 py-1.5 rounded bg-slate-800 hover:bg-slate-700 text-xs text-slate-400"
-                  title="Fill in a working example near Rathcroghan"
+                  title="M3 trial AOI: Rathcroghan (Glenballythomas), ITM 578000,782000 to 579000,783000, real GSI LiDAR coverage"
                 >
                   Use Rathcroghan example
                 </button>

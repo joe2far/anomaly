@@ -1,11 +1,18 @@
-.PHONY: install dev backend frontend test lint clean init
+.PHONY: install dev backend frontend test lint clean init smr
 
 install:
-	cd backend && uv sync --extra dev
+	cd backend && uv sync --extra dev --extra lidar
 	cd frontend && npm install
 
 init:
 	cd backend && uv run anomaly init
+
+# Download the NMS SMR (CC BY 4.0) into data/sources/smr.geojson (gitignored).
+# Whole country by default (~151k records); narrow it with e.g.
+#   make smr SMR_ARGS="--county Roscommon"
+#   make smr SMR_ARGS="--bbox 578000,782000,579000,783000"
+smr:
+	cd backend && uv run anomaly fetch-smr $(SMR_ARGS)
 
 backend:
 	cd backend && uv run uvicorn anomaly.api.app:app --reload --port 8000

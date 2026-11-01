@@ -76,10 +76,48 @@ a script or service that writes the same JSON shape.
 
 ## 3. First run: a worked example
 
-We'll run over a small AOI near **Rathcroghan, Co. Roscommon** — a real
-Iron Age royal complex with many earthworks. It's the canonical demo
-because the bundled SMR fixture has Rathcroghan monuments, so the SMR
-cross-check has something to match.
+### The local end-to-end run at a glance
+
+```bash
+make install && make init          # once
+make smr                           # once: real NMS monument records (optional but recommended)
+make dev                           # backend :8000 + UI :5173
+```
+
+1. **Draw the AOI** in the UI (or click *Use Rathcroghan example*) and click
+   *Start run*.
+2. **Pull data**: happens automatically when the run starts. The backend
+   downloads the GSI LiDAR DTM tiles covering the AOI (first time only;
+   cached in `data/cache/gsi_lidar_tiles/`), renders hillshade + LRM per
+   tile, attaches nearby SMR records, and writes one task per tile to
+   `data/runs/<run_id>/pending/`.
+3. **Analyse**: open Claude Code in the repo root and run `/analyse`.
+4. **Review** findings in the **Findings** tab: 👍 interesting / 👎 noise /
+   🤔 maybe.
+
+The detailed walk-through follows.
+
+### The M3 trial AOI: Rathcroghan (Glenballythomas), Co. Roscommon
+
+We use a 1 km × 1 km AOI on the west side of the **Rathcroghan** royal
+complex. It is the default for the M3 known-area trial because it has both:
+
+- **Real GSI LiDAR**: open 1 m DTM (GSI/Bluesky 2016 survey, tile
+  `P_578782`), about 94% of the box. The eastern edge of GSI's open
+  coverage runs through the complex, so the Rathcroghan mound itself (about
+  1.2 km to the east) is *not* covered. Tara, Co. Meath, has no open GSI
+  DTM at all.
+- **13 recorded SMR monuments**: ringforts, a cashel, barrows, a fulacht
+  fia, souterrains and field systems (RO021-042017 to RO021-042045).
+
+| | |
+|---|---|
+| ITM (EPSG:2157) bbox | `578000, 782000, 579000, 783000` |
+| WGS84 bbox (lon/lat) | `-8.3339, 53.7871, -8.3187, 53.7961` |
+| Tiles at defaults | 4 (512 m at 1 m/px) |
+
+Verified live on 1 Nov 2026: all four tiles get real hillshade and LRM;
+the RGB layer is a stub until a Tailte licence is configured (see §8).
 
 ### Step 1 — start both servers
 
@@ -116,14 +154,15 @@ On the map:
 5. The right panel shows the approximate area. "Redraw" or "Clear"
    buttons let you change your mind.
 
-For Rathcroghan, drag a small rectangle around roughly
-`53.770–53.778°N, -8.295 to -8.285°W` (about 1 km square).
+For the trial AOI, drag a rectangle over roughly
+`53.787–53.796°N, -8.334 to -8.319°W` (1 km square), or use the
+coordinates box below.
 
 > **Don't want to draw?** Expand **"Or enter coordinates"** in the
-> right-hand panel. It accepts a bounding box (`-8.295, 53.770, -8.285,
-> 53.778`), a centre point with size (`53.774, -8.290 @1km`), or a
+> right-hand panel. It accepts a bounding box (`-8.3339, 53.7871, -8.3187,
+> 53.7961`), a centre point with size (`53.774, -8.290 @1km`), or a
 > GeoJSON polygon pasted as text. There's a one-click *Use Rathcroghan
-> example* button. Lat/lng or lng/lat order is detected from value
+> example* button (fills in the M3 trial AOI above). Lat/lng or lng/lat order is detected from value
 > ranges; cardinal letters (N/S/E/W) are accepted.
 
 > AOIs must be inside Ireland (the island). London or Glasgow will be
@@ -159,7 +198,8 @@ Behind the scenes the backend has:
   depends on `ANOMALY_LIDAR_TARGET_M_PER_PX`, default 1 m/px ⇒ tiles are
   512 m square)
 - fetched the three layer images per tile (RGB orthophoto / hillshade /
-  LRM — currently watermarked placeholders, see §8)
+  LRM). Hillshade and LRM are real GSI LiDAR where GSI has coverage; RGB
+  is a watermarked placeholder until Tailte is licensed, see §8
 - run the cheap prefilter (colour variance, edge density, Hough circles
   on hillshade, LRM stddev)
 - written a task file to `./data/runs/<run_id>/pending/<task_id>.json`
@@ -367,36 +407,94 @@ Suggested workflow:
 
 ## 8. Wiring real data sources
 
-v1 ships **watermarked placeholder imagery** ("STUB · tailte_orthophoto"
-etc.) so the pipeline can run end-to-end without external dependencies.
-Until you wire real endpoints, **no real detection is happening** — the
-analyser is reasoning over noise textures.
+State as of 1 Nov 2026 (M2). Every source keeps the same contract (a PNG
+covering the ITM bbox at `tile_px` square), and anything unavailable falls
+back to a **watermarked placeholder** ("STUB · <source>") with a warning in
+the backend log. If you see STUB on a layer, no real detection is happening
+on that layer.
 
-To replace a stub:
+### GSI LiDAR — real, on by default
 
-1. Open the source class, e.g.
-   `backend/anomaly/datasources/tailte_orthophoto.py`.
-2. Add a `_fetch_real(bbox_itm, target_px) -> Path` method that:
-   - reprojects the ITM bbox to whatever CRS the service uses
-   - calls the service (via `httpx.AsyncClient`)
-   - writes the response body to `data/cache/<source>-<key>.png`
-   - returns the path
-3. Replace the `fetch_bbox_image` body to call `_fetch_real` instead of
-   `_fetch_stub`.
+`backend/anomaly/datasources/gsi_lidar.py`. Open data (CC BY 4.0), no
+account needed.
 
-The pipeline contract doesn't change — every other module is happy. Run
-`make test` and you should still pass.
+1. For each tile, the GSI coverage FeatureServers
+   (`ANOMALY_GSI_LIDAR_COVERAGE_LAYERS`) are queried for survey tiles that
+   intersect it.
+2. Each needed tile zip is downloaded once (an ESRI ASCII grid or GeoTIFF
+   DTM, usually 2 km × 2 km at 1 m or 2 m), and stored as a compressed float
+   GeoTIFF in `data/cache/gsi_lidar_tiles/`. The DSM is never used.
+3. Tiles are mosaicked and resampled to the pipeline tile, then
+   `terrain.py` computes:
+   - **hillshade**: four azimuths (225°, 270°, 315°, 360°) at 35° sun, 2×
+     vertical exaggeration, 1 to 99 percentile stretch
+   - **LRM**: DTM minus a 10 m Gaussian low-pass (`ANOMALY_LRM_SIGMA_M`),
+     red = raised, blue = sunken, saturating at ±0.5 m
+4. Where no raw tile is downloadable, the hillshade layer falls back to
+   GSI's pre-rendered hillshade ImageServers
+   (`ANOMALY_GSI_LIDAR_HILLSHADE_SERVICES`). This covers, for example, the
+   GSI Phase 2 midlands block, whose tile index needs a token. LRM has no such
+   fallback because it needs real elevations.
+5. If less than 25% of the tile has data (`ANOMALY_GSI_LIDAR_MIN_COVERAGE`),
+   you get the stub. Gaps inside a real tile render as neutral grey.
 
-Per-source landing pages and licence terms are in
-[LICENCES.md](LICENCES.md). The **highest leverage** source to wire
-first is **Tailte Éireann orthophoto** (real RGB unlocks a lot), then
-**GSI LiDAR** (this is the actual differentiator — install `richdem`
-manually, ingest the DTM, derive hillshade + LRM, see comments in
-`gsi_lidar.py`).
+Optional: `uv sync --extra lidar` adds scipy for the Gaussian filter
+(`make install` includes it). Without it OpenCV is used; results match.
 
-For SMR, drop the official NMS dump as GeoJSON into
-`data/sources/smr.geojson` and the source will use it instead of the
-five-record fixture.
+### NMS SMR — real, download once
+
+```bash
+make smr                                    # all of Ireland, about 81 MB
+make smr SMR_ARGS="--county Roscommon"      # one county
+make smr SMR_ARGS="--bbox 578000,782000,579000,783000"         # ITM bbox
+make smr SMR_ARGS="--bbox -8.334,53.787,-8.319,53.796 --wgs84" # lon/lat bbox
+```
+
+This writes `data/sources/smr.geojson` (gitignored) from the NMS
+FeatureServer (CC BY 4.0). Records with no location (ITM 0,0) are dropped,
+and so are the bulky `WEB_NOTES`/`REFERENCES_` fields unless you pass
+`--keep-notes`. The loader accepts both the real NMS schema (`SMRS`,
+`MONUMENT_CLASS`, …) and the old fixture schema. A narrowed download
+*replaces* the national file, so rerun `make smr` without arguments to go
+back to all of Ireland.
+
+### Tailte Éireann orthophoto — licensed, off by default
+
+Tailte orthophotography is **not open data**. No open endpoint was found
+(1 Nov 2026), so the RGB layer stays a stub until Joe has a Tailte /
+MapGenie licence. The client is built and tested. To switch it on, put the
+following in `.env` (never in git):
+
+```bash
+ANOMALY_TAILTE_ORTHO_URL=https://…           # WMS endpoint or ArcGIS MapServer/ImageServer URL
+ANOMALY_TAILTE_ORTHO_PROTOCOL=wms            # or arcgis
+ANOMALY_TAILTE_ORTHO_LAYER=…                 # WMS layer name / MapServer layer id
+ANOMALY_TAILTE_ORTHO_CRS=EPSG:2157           # or EPSG:3857
+ANOMALY_TAILTE_ORTHO_USERNAME=…              # if the service uses HTTP basic auth
+ANOMALY_TAILTE_ORTHO_PASSWORD=…
+ANOMALY_TAILTE_ORTHO_TOKEN=…                 # if it uses an ArcGIS/MapGenie token
+```
+
+CLAUDE.md rule 2 still applies: never point this at Google, Bing or Esri
+World Imagery.
+
+### Still stubs
+
+OSi historic 6-inch, LPS aerial (NI) and NI HER (fixture). Each source file
+says what it needs.
+
+### Offline / tests
+
+`ANOMALY_OFFLINE=true` forces every source to its stub with no network
+calls. The test suite sets this and mocks HTTP, so `make test` never touches
+the network.
+
+### Caching
+
+Rendered images are cached in `data/cache/` keyed on source + bbox + px, and
+DTM tiles in `data/cache/gsi_lidar_tiles/`. Repeat runs over the same AOI
+make no network calls. Delete `data/cache/` after changing rendering
+settings (e.g. `ANOMALY_LRM_SIGMA_M`, `ANOMALY_GSI_LIDAR_HILLSHADE_FROM`).
 
 ---
 
@@ -407,9 +505,10 @@ All from `cd backend && uv run anomaly <cmd>`:
 | Command | What it does |
 |---|---|
 | `anomaly init` | Create the SQLite DB + data dirs (same as `make init`). |
+| `anomaly fetch-smr [--county X] [--bbox …] [--wgs84] [--keep-notes] [--out PATH]` | Download the NMS SMR to `data/sources/smr.geojson` (same as `make smr`). |
 | `anomaly runs` | List all runs in a table. |
 | `anomaly export <run_id>` | Export findings to CSV (default `findings.csv`). |
-| `anomaly validate <run_id>` | Compare findings to known SMR records inside the AOI. Crude until real SMR data is loaded. |
+| `anomaly validate <run_id>` | Compare findings to known SMR records inside the AOI. Load real SMR (`make smr`) first. |
 | `anomaly tune` | Summarise feedback by category. |
 
 You can also drive everything via the HTTP API. Hit
@@ -438,8 +537,9 @@ anomaly/
 │   └── skills/anomaly-analysis/SKILL.md
 └── data/
     ├── anomaly.sqlite       # everything persistent
-    ├── cache/               # cached imagery (placeholder PNGs in v1)
-    ├── sources/             # drop real SMR/HER geojson dumps here
+    ├── cache/               # rendered tile images (real + STUB placeholders)
+    │   └── gsi_lidar_tiles/ # downloaded GSI DTM tiles (float GeoTIFF)
+    ├── sources/             # smr.geojson (make smr), her_ni.geojson
     └── runs/<run_id>/
         ├── pending/         # task JSONs the worker reads
         ├── completed/       # result JSONs the ingester drains
@@ -478,8 +578,17 @@ Possible causes:
 
 - Result files exist but ingestion hasn't run: click "ingest results
   now" in the Runs tab, or hit `POST /api/runs/<id>/ingest`.
-- The analyser genuinely found nothing notable in the stub imagery,
-  which is normal: real findings come from real data sources.
+- The analyser genuinely found nothing notable. On STUB layers that's
+  expected; check the layers are real (no "STUB" banner) before drawing
+  conclusions.
+
+### A layer shows "STUB" when you expected real data
+
+Check the backend log for a `using STUB image` warning; it gives the reason.
+Common causes: `ANOMALY_OFFLINE=true`, no network, the AOI is outside GSI's
+open LiDAR coverage (patchy; check the GSI Open Topographic Data Viewer), or
+Tailte isn't configured. Stubs are cached under a different key from real
+images, so the next online run fetches real data automatically.
 
 ### Frontend doesn't update live
 

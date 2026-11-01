@@ -1,0 +1,107 @@
+{
+ "type": "FeatureCollection",
+ "name": "NMS SMR sample (real schema, 3 Rathcroghan records + 1 unlocated)",
+ "attribution": "© National Monuments Service, Government of Ireland (CC BY 4.0)",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.32227412809191,
+     53.793442588068
+    ]
+   },
+   "properties": {
+    "ENTITY_ID": "RO02162",
+    "SMRS": "RO021-042017-",
+    "CLASS_CODE": "CASH",
+    "MONUMENT_CLASS": "Ringfort - cashel",
+    "COUNTY": "ROSCOMMON",
+    "TOWNLAND": "GLENBALLYTHOMAS",
+    "ITM_E": 578766,
+    "ITM_N": 782702,
+    "LONGITUDE": -8.32227412809189,
+    "LATITUDE": 53.793442588065915,
+    "FIRST_EDITION": "Not indicated",
+    "LATEST_EDITION": "Cashelmanannan",
+    "WEBSITE_LINK": "https://heritagedata.maps.arcgis.com/apps/webappviewer/index.html?id=0c9eb9575b544081b0d296436d8f60f8&query=18a4b61b268-layer-9%2CSMRS%2CRO021-042017-"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.33065304917959,
+     53.7877853689317
+    ]
+   },
+   "properties": {
+    "ENTITY_ID": "RO02167",
+    "SMRS": "RO021-042022-",
+    "CLASS_CODE": "FUFI",
+    "MONUMENT_CLASS": "Fulacht fia",
+    "COUNTY": "ROSCOMMON",
+    "TOWNLAND": "CARNAKIT",
+    "ITM_E": 578211,
+    "ITM_N": 782075,
+    "LONGITUDE": -8.330653049179578,
+    "LATITUDE": 53.78778536892955,
+    "FIRST_EDITION": "Not indicated",
+    "LATEST_EDITION": "Not indicated",
+    "WEBSITE_LINK": "https://heritagedata.maps.arcgis.com/apps/webappviewer/index.html?id=0c9eb9575b544081b0d296436d8f60f8&query=18a4b61b268-layer-9%2CSMRS%2CRO021-042022-"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.32410854898051,
+     53.7892410437022
+    ]
+   },
+   "properties": {
+    "ENTITY_ID": "RO02169",
+    "SMRS": "RO021-042024-",
+    "CLASS_CODE": "RATH",
+    "MONUMENT_CLASS": "Ringfort - rath",
+    "COUNTY": "ROSCOMMON",
+    "TOWNLAND": "CARNAKIT",
+    "ITM_E": 578643,
+    "ITM_N": 782235,
+    "LONGITUDE": -8.324108548980492,
+    "LATITUDE": 53.78924104370016,
+    "FIRST_EDITION": "Indicated",
+    "LATEST_EDITION": "Hachured",
+    "WEBSITE_LINK": "https://heritagedata.maps.arcgis.com/apps/webappviewer/index.html?id=0c9eb9575b544081b0d296436d8f60f8&query=18a4b61b268-layer-9%2CSMRS%2CRO021-042024-"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -15.8173142618676,
+     46.4881813151495
+    ]
+   },
+   "properties": {
+    "ENTITY_ID": "RO07480",
+    "SMRS": "RO000-001----",
+    "CLASS_CODE": "BATT",
+    "MONUMENT_CLASS": "Battlefield",
+    "COUNTY": "ROSCOMMON",
+    "TOWNLAND": "Unknown",
+    "ITM_E": 0,
+    "ITM_N": 0,
+    "LONGITUDE": -15.8173142618676,
+    "LATITUDE": 46.4881813151495,
+    "FIRST_EDITION": "",
+    "LATEST_EDITION": "",
+    "WEBSITE_LINK": ""
+   }
+  }
+ ]
+}
