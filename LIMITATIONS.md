@@ -5,16 +5,15 @@ worth a second look — not to make a determination. Read this before using it.
 
 ## What v1 ships with
 
-- **Stub imagery.** Until you wire up Tailte Éireann / GSI / OSi / LPS / DAERA
-  endpoints, every "tile" is a deterministic placeholder PNG watermarked with
-  the word `STUB`. This proves the plumbing works end-to-end but produces no
-  meaningful detections.
-- **Fixture SMR data.** Five real monument references are baked in to exercise
-  the cross-check logic. The real NMS dump must be downloaded and placed at
-  `data/sources/smr.geojson` for production use.
-- **No real LiDAR derivatives.** richdem is an optional dependency; without
-  it, the "hillshade" and "LRM" layers are coloured noise. Install the `lidar`
-  extra and wire real DTM ingestion to get the real differentiator.
+- **Real LiDAR where GSI has it.** Hillshade and LRM are computed from open
+  GSI raw DTM tiles (CC BY 4.0). GSI coverage is patchy (survey blocks, river
+  catchments, road corridors); outside it, or with no network, you get a
+  watermarked `STUB` placeholder. Tara, for example, has no open GSI DTM.
+- **Stub RGB orthophoto.** Tailte Éireann orthophotography is licensed, not
+  open. Until a licensed endpoint is configured the RGB layer is a `STUB`
+  placeholder, so the analyser is effectively LiDAR-only.
+- **SMR: real if downloaded.** `make smr` fetches the full NMS SMR (~140k
+  located records). Without it, a five-record fixture is used.
 
 ## Expected accuracy when real data is wired up
 

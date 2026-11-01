@@ -35,9 +35,12 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-# richdem (for real hillshade/LRM from a DTM) isn't on PyPI for every Python
-# version. Install it manually when you wire up real LiDAR processing:
-#   uv pip install richdem
+# `lidar`: scipy's gaussian filter for the LRM. Optional — without it the
+# terrain code falls back to OpenCV (already a core dep). richdem was the
+# original plan but it pins numpy<2, which conflicts with numpy>=2 above.
+lidar = [
+  "scipy>=1.13",
+]
 dev = [
   "pytest>=8.3",
   "pytest-asyncio>=0.24",

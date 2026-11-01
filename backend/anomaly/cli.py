@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
+from typing import TYPE_CHECKING
 
 import typer
 from rich.console import Console
@@ -15,6 +16,9 @@ from rich.table import Table
 
 from anomaly.db import engine, init_db
 from anomaly.db.models import Finding, Run
+
+if TYPE_CHECKING:
+    from anomaly.geo import BBox
 
 app = typer.Typer(no_args_is_help=True, help="Anomaly — Irish landscape anomaly detection.")
 console = Console()
@@ -101,6 +105,51 @@ def validate(run_id: str) -> None:
     console.print(f"Findings:                  {len(findings)}")
     console.print(f"   matched to SMR:         {matched}")
     console.print(f"   novel (unknowns):       {novel}")
+
+
+def _parse_bbox(text: str, wgs84: bool) -> BBox:
+    from anomaly.geo import BBox
+    from anomaly.geo.crs import ITM, WGS84, project_bbox
+
+    try:
+        minx, miny, maxx, maxy = (float(v) for v in text.split(","))
+    except ValueError as exc:
+        raise typer.BadParameter("expected minx,miny,maxx,maxy") from exc
+    bbox = BBox(minx=minx, miny=miny, maxx=maxx, maxy=maxy, crs=WGS84 if wgs84 else ITM)
+    return project_bbox(bbox, ITM)
+
+
+@app.command("fetch-smr")
+def fetch_smr(
+    bbox: str | None = typer.Option(
+        None, help="Only records in this bbox: minx,miny,maxx,maxy (ITM metres; "
+        "add --wgs84 for lon/lat)."),
+    wgs84: bool = typer.Option(False, help="Interpret --bbox as WGS84 lon/lat."),
+    county: str | None = typer.Option(None, help="Only this county, e.g. Roscommon."),
+    keep_notes: bool = typer.Option(
+        False, help="Keep WEB_NOTES/REFERENCES_ (much bigger file)."),
+    out: Path | None = typer.Option(
+        None, help="Output path (default: <data_dir>/sources/smr.geojson)."),
+) -> None:
+    """Download the NMS SMR (CC BY 4.0) to data/sources/smr.geojson.
+
+    With no filters this pulls all ~151k records (~76 requests); use --county or
+    --bbox for a small AOI."""
+    import asyncio
+
+    from anomaly.datasources.smr_nms import download_smr
+    from anomaly.settings import settings
+
+    target = out or settings.sources_dir / "smr.geojson"
+    bbox_itm = _parse_bbox(bbox, wgs84) if bbox else None
+    with console.status("fetching NMS SMR…") as status:
+        n = asyncio.run(download_smr(
+            target, bbox_itm=bbox_itm, county=county, keep_notes=keep_notes,
+            progress=lambda k: status.update(f"fetching NMS SMR… {k} records"),
+        ))
+    size_mb = target.stat().st_size / 1e6
+    console.print(f"[green]wrote[/] {target} ({n} records, {size_mb:.1f} MB)")
+    console.print("Attribution: © National Monuments Service, Government of Ireland (CC BY 4.0)")
 
 
 @app.command()

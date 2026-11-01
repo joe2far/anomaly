@@ -15,10 +15,15 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Literal
 
-from pydantic import Field
+from pydantic import Field, SecretStr
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 AnalyserName = Literal["claude_code", "api", "local"]
+OrthoProtocol = Literal["wms", "arcgis"]
+HillshadeFrom = Literal["dtm", "service"]
+
+_GSI_SERVER = "https://gsi.geodata.gov.ie/server/rest/services/Lidar"
+_GSI_IMAGEHOST = "https://gsi.geodata.gov.ie/imagehost/rest/services/Lidar"
 
 # Anchor: <repo>/backend/anomaly/settings.py → repo root is .parents[2]
 _REPO_ROOT = Path(__file__).resolve().parents[2]
@@ -55,6 +60,59 @@ class Settings(BaseSettings):
     # Local VLM (Ollama) analyser (only consulted when ANALYSER=local)
     ollama_url: str = "http://localhost:11434"
     ollama_model: str = "qwen2-vl:7b"
+
+    # --- Data sources (M2) ---------------------------------------------------
+    # Every network source falls back to the watermarked STUB image (with a logged
+    # warning) when it is disabled, unconfigured, offline or outside coverage.
+    # ANOMALY_OFFLINE=true forces stubs everywhere; the test suite sets it.
+    offline: bool = False
+    http_timeout_s: float = 60.0
+    http_user_agent: str = "Anomaly/0.1 (local research tool)"
+
+    # GSI LiDAR (open, CC BY 4.0). Raw DTM tiles are found via the coverage
+    # FeatureServer layers below (field DATA_URL -> zip with an ASCII-grid DTM),
+    # downloaded once into data/cache/gsi_lidar_tiles/, and hillshade/LRM are
+    # computed locally. List values are JSON in env, e.g.
+    # ANOMALY_GSI_LIDAR_COVERAGE_LAYERS='["https://.../FeatureServer/0"]'
+    gsi_lidar_enabled: bool = True
+    gsi_lidar_coverage_layers: list[str] = Field(default_factory=lambda: [
+        f"{_GSI_SERVER}/IE_GSI_LiDAR_Coverage_GSI_DCHG_DP_IE26_ITM/FeatureServer/0",
+        f"{_GSI_SERVER}/IE_GSI_LiDAR_Coverage_OPW_IE26_ITM/FeatureServer/3",
+        f"{_GSI_SERVER}/IE_GSI_LiDAR_Coverage_TII_IE26_ITM/FeatureServer/0",
+        f"{_GSI_SERVER}/IE_GSI_LiDAR_Coverage_WH_CoCo_IE26_ITM/FeatureServer/0",
+    ])
+    # Pre-rendered GSI hillshade ImageServers, tried in order. Used for the
+    # hillshade layer where no raw DTM tile is downloadable (e.g. GSI Phase 2,
+    # whose coverage index needs a token but whose hillshade service is open).
+    gsi_lidar_hillshade_services: list[str] = Field(default_factory=lambda: [
+        f"{_GSI_IMAGEHOST}/IE_GSI_LiDAR_DTM_HS_GSI_DCHG_DP_MS_IE26_ITM_MH_TIFF/ImageServer",
+        f"{_GSI_IMAGEHOST}/IE_GSI_LiDAR_DTM_HS_GSI_Phase2_1m_IE26_ITM_MH_TIFF/ImageServer",
+        f"{_GSI_IMAGEHOST}/IE_GSI_LiDAR_DTM_HS_OPW_2m_IE26_ITM_MH_TIFF/ImageServer",
+        f"{_GSI_IMAGEHOST}/IE_GSI_LiDAR_DTM_HS_TII_2m_IE26_ITM_MH_TIFF/ImageServer",
+        f"{_GSI_IMAGEHOST}/IE_GSI_LiDAR_DTM_HS_WMCoCo_25cm_Westmeath_ITM_MH_TIFF/ImageServer",
+    ])
+    gsi_lidar_hillshade_from: HillshadeFrom = "dtm"   # try raw DTM first, then services
+    gsi_lidar_min_coverage: float = 0.25   # below this valid-pixel share -> stub
+    gsi_lidar_max_tile_mb: float = 300.0   # refuse bigger zip downloads
+    gsi_lidar_download_hosts: list[str] = Field(default_factory=lambda: ["gsi.geodata.gov.ie"])
+    lrm_sigma_m: float = 10.0              # Gaussian low-pass for the local relief model
+
+    # NMS SMR (open, CC BY 4.0) — source for `anomaly fetch-smr`.
+    smr_feature_url: str = (
+        "https://services-eu1.arcgis.com/HyjXgkV6KGMSF3jt/arcgis/rest/services/"
+        "SMROpenData/FeatureServer/0"
+    )
+
+    # Tailte Éireann orthophoto. LICENSED, not open: OFF (stub) until a URL is set.
+    # protocol=wms -> WMS 1.3.0 GetMap; protocol=arcgis -> MapServer/ImageServer export.
+    tailte_ortho_url: str | None = None
+    tailte_ortho_protocol: OrthoProtocol = "wms"
+    tailte_ortho_layer: str | None = None
+    tailte_ortho_crs: str = "EPSG:2157"
+    tailte_ortho_format: str = "image/png"
+    tailte_ortho_username: str | None = None
+    tailte_ortho_password: SecretStr | None = None
+    tailte_ortho_token: SecretStr | None = None
 
     # Geocoder
     nominatim_url: str = "https://nominatim.openstreetmap.org"

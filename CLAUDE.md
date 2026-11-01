@@ -42,7 +42,8 @@ cd frontend && npm install && npm run dev
 ```
 
 The first time you start, run `uv run anomaly init` from `backend/` to create
-the SQLite DB and data dirs.
+the SQLite DB and data dirs. `make smr` (or `uv run anomaly fetch-smr`)
+downloads the real NMS SMR to `data/sources/smr.geojson`.
 
 ## Layout
 
@@ -80,5 +81,14 @@ Maps. Do not add Google/Bing/Esri imagery for analysis (rule 2).
 
 ## Tests
 
-`cd backend && uv run pytest` runs the suite; `uv run ruff check anomaly tests` is the lint. CI (`.github/workflows/ci.yml`) runs both, plus frontend `tsc` and `npm run build`. Tests use small fixture AOIs;
-no network required.
+`cd backend && uv run pytest` runs the suite; `uv run ruff check anomaly tests` is the lint. CI (`.github/workflows/ci.yml`, on main since PR #4) runs both, plus frontend `tsc` and `npm run build`. Tests use small fixture AOIs;
+no network required. `tests/conftest.py` sets `settings.offline` and installs
+an httpx transport that refuses every request. Tests for real sources mock HTTP
+via `anomaly.datasources._http._transport`; never let a test hit the network.
+
+## Data sources (M2)
+
+GSI LiDAR (open DTM tiles to hillshade/LRM) and NMS SMR are real; Tailte
+orthophoto is licensed and off unless `ANOMALY_TAILTE_ORTHO_URL` is set. Any
+unavailable source falls back to the watermarked STUB image with a warning.
+Config lives in `backend/anomaly/settings.py`; names are listed in OPS.md.
