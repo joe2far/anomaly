@@ -92,3 +92,7 @@ GSI LiDAR (open DTM tiles to hillshade/LRM) and NMS SMR are real; Tailte
 orthophoto is licensed and off unless `ANOMALY_TAILTE_ORTHO_URL` is set. Any
 unavailable source falls back to the watermarked STUB image with a warning.
 Config lives in `backend/anomaly/settings.py`; names are listed in OPS.md.
+
+## M3 trial progress (16 Nov 2026)
+
+M2 is merged (PR #5, 4c7d4cc). The first M3 pass on the Rathcroghan AOI (ITM 578000,782000 to 579000,783000) produced 4 tiles and 24 candidates; 9 of the 13 SMR records have a candidate within 50 m (interim: the worker was not Claude Code, and `nearby_smr` was stripped for a blind run). Details and caveats: `docs/m3/M3_TRIAL.md`; candidates to label: `docs/m3/candidates.csv`. When running `/analyse` for measurement, strip `nearby_smr` from pending task files so recall is not inflated. Next: re-run with Claude Code once logged in, then tune with Joe's labels.
