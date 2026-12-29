@@ -1,6 +1,6 @@
 # Anomaly · Ireland — Roadmap
 
-_Owner: Devsy. Created 14 Oct 2026. Updated 16 Nov 2026. Update after every PR._
+_Owner: Devsy. Created 14 Oct 2026. Updated 29 Dec 2026. Update after every PR._
 
 ## Path (decided 15 Oct 2026): local-first, then hosted
 - **v1 = local.** Joe runs anomaly on his own machine: draws a box (AOI) on the map UI, the app pulls down the data for that area, a local Claude Code instance (`/analyse`) analyses the tiles, and Joe reviews the anomalies it finds and publishes them. Goal: prove the solution end to end on one machine. Covers M1, M2 and M3 below.
@@ -8,8 +8,8 @@ _Owner: Devsy. Created 14 Oct 2026. Updated 16 Nov 2026. Update after every PR._
 - **Map UI, as built:** MapLibre GL with an OpenStreetMap raster base layer (`frontend/src/components/Map.tsx`), not Google Maps. **Open item:** if Joe expects Google Maps as the base map, that needs a decision. CLAUDE.md rule 2 forbids Google/Bing/Esri imagery for analysis (ToS), so analysis imagery stays Tailte/GSI regardless; Google would only ever be a display base layer, and its terms would need checking first.
 - **"Publish":** no publish step exists in the code yet (findings are reviewed in the UI with interesting/noise/maybe labels). Needs defining in v1; remains subject to Joe's sign-off on sharing locations.
 
-## Current state (16 Nov 2026)
-CI (GitHub Actions: ruff + pytest, frontend tsc + build) and the clean-install fix were merged to main in PR #4. **M2 real data was merged to main on 1 Nov 2026 (PR #5, merge commit 4c7d4cc).** **M3 trial first pass run 16 Nov 2026** on branch `feat/m3-trial` (see `docs/m3/M3_TRIAL.md`): 4 tiles, 24 candidate anomalies, **9 of 13 recorded SMR records have a candidate within 50 m** (interim score, see caveats: the worker was not Claude Code).
+## Current state (29 Dec 2026)
+CI (GitHub Actions: ruff + pytest, frontend tsc + build) and the clean-install fix were merged to main in PR #4. **M2 real data was merged to main on 1 Nov 2026 (PR #5, merge commit 4c7d4cc).** **M3 definitive trial run 29 Dec 2026** with Claude Code as the worker (run `de25818d3db9`, blind, LiDAR-only) on branch `feat/m3-trial`, draft PR #6 (see `docs/m3/M3_TRIAL.md`): 4 tiles, 33 candidate anomalies, **12 of 13 SMR records have a candidate within 50 m (13 of 13 within 60 m); 7 of 8 distinct monuments within 50 m (8 of 8 within 60 m).** 8 candidates lie within 50 m of a record; the other 25 need labels, so precision is unknown. This supersedes the 16 Nov interim (9 of 13, worker not Claude Code). Joe approved finishing v1 privately on 28 Dec 2026; the repo stays private.
 
 **LiDAR is real** and **SMR is real**:
 - GSI LiDAR (open, CC BY 4.0): raw DTM tiles are downloaded on demand and cached, and multi-azimuth hillshade and LRM are computed locally. GSI's pre-rendered hillshade services are a fallback.
@@ -19,8 +19,8 @@ CI (GitHub Actions: ruff + pytest, frontend tsc + build) and the clean-install f
 
 ## Blocked on Joe
 - **Tailte orthophoto licence.** No open Tailte ortho endpoint exists: the GeoHive INSPIRE view is access-limited, MapGenie needs credentials, and the GSI Tailte/Imagery folders need a token. A MapGenie/Tailte licence or credentials are needed to turn on real RGB. The client (WMS or ArcGIS export, basic auth or token) is built and tested; it only needs `ANOMALY_TAILTE_ORTHO_*` values in `.env`. Any cost needs Joe's approval.
-- **Claude Code login on the agent machine.** `claude -p` fails with "OAuth session expired and could not be refreshed"; Joe needs to log in again so the M3 `/analyse` pass can be re-run with Claude Code as the worker.
-- **Label the M3 candidates** (hit / miss / unknown) in `docs/m3/candidates.csv` (images in Drive App Portfolio > anomaly).
+- **Label the 33 M3 candidates** (hit / miss / unknown) in the `label` column of `candidates.csv` in Drive App Portfolio > anomaly > `m3_claude_2026-12-29/` (image-card PDFs alongside; repo copy `docs/m3/candidates_claude_2026-12-29.csv`). The 16 Nov set was never labelled and is superseded.
+- **Review draft PR #6.** Merge only with Joe's explicit OK.
 
 ## Done
 - v1 scaffold (merged 22 Sep 2026, PR #1): FastAPI + SQLModel/SQLite backend (uv), React/Vite/MapLibre frontend, AOI tiling in EPSG:2157, cheap pre-filter, aggregation and ranking, Claude Code `/analyse` analyser (Anthropic API / Ollama optional), feedback (interesting / noise / maybe), source adapters for Tailte orthophoto, GSI LiDAR, OSi historic maps, LPS aerial, NI HER and SMR/NMS.
@@ -47,8 +47,9 @@ CI (GitHub Actions: ruff + pytest, frontend tsc + build) and the clean-install f
 
 ## M3: Known-area trial (v1-local; proves the solution end to end)
 1. Run a small area with many recorded SMR sites; measure recall (share of recorded sites found) and ranking quality. Default AOI: Rathcroghan/Glenballythomas, ITM 578000,782000 to 579000,783000 (WGS84 -8.3339,53.7871 to -8.3187,53.7961), 13 SMR records, real GSI LiDAR. See USAGE.md §3.
-   - **16 Nov 2026, first pass done (interim):** `make install/init/smr` equivalents run, run `65d0c055b1a2` created via the API, 4 tiles, 24 candidates. 9 of 13 SMR records have a candidate within 50 m (11 of 13 within 60 m); the 13 records form roughly 6 distinct sites (rath + souterrain + house; cashel + enclosure + field system; barrows; fulacht fia). Caveat: the worker was an agent reading the images with `nearby_smr` stripped from the task files, not Claude Code (login expired), and the NE tile has a LiDAR no-data gap on its east side. Re-run with Claude Code once logged in for the definitive score.
-2. Tune pre-filter and ranking using Joe's feedback labels (labels pending: `docs/m3/candidates.csv`).
+   - **29 Dec 2026, definitive run done (recall measured):** run `de25818d3db9` via the API, worker Claude Code (`claude -p "/analyse de25818d3db9"`, headless), `nearby_smr` stripped (blind), LiDAR-only. 33 candidates. 12 of 13 SMR records have a candidate within 50 m (13 of 13 within 60 m; the miss is the ditch barrow at 52 m). Grouping records within ~100 m gives 8 distinct monuments: 7 of 8 within 50 m, 8 of 8 within 60 m. Caveats: proximity is not category correctness, co-located records inflate record-level recall, RGB stub, NE tile no-data gap, single AOI. Ranking quality and precision need labels (item 2).
+   - 16 Nov 2026, interim first pass (superseded): run `65d0c055b1a2`, worker not Claude Code (login expired), 24 candidates, 9 of 13 within 50 m (11 of 13 within 60 m).
+2. Tune pre-filter and ranking using Joe's labels on the 33 Claude Code candidates (labels pending: Drive `m3_claude_2026-12-29/candidates.csv`; repo copy `docs/m3/candidates_claude_2026-12-29.csv`); then re-score precision and ranking. Not started: the 16 Nov set was never labelled.
 
 ## M4: Hosted (v2) — after M3 proves v1
 1. Backend job queue: map UI submits an AOI, workers run the pipeline, with Claude Code or an equivalent as the analyser worker.

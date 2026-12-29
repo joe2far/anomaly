@@ -3,7 +3,7 @@
 _Owner: Devsy (until breakout; future operating officer: oo-anomaly). Updated 1 Nov 2026. Names only — never put secrets in this file or in git._
 
 ## Status
-Local tool only (v1 is local-first by decision; v2 hosted backend jobs comes after v1 is proven, see ROADMAP.md). Not deployed. CI (GitHub Actions: backend ruff + pytest, frontend tsc + build) is on main since PR #4 was merged. M2 real data (GSI LiDAR, NMS SMR, configurable Tailte client) was merged to main on 1 Nov 2026 (PR #5, 4c7d4cc). M3 first-pass trial results are in `docs/m3/`.
+Local tool only (v1 is local-first by decision; v2 hosted backend jobs comes after v1 is proven, see ROADMAP.md). Not deployed. CI (GitHub Actions: backend ruff + pytest, frontend tsc + build) is on main since PR #4 was merged. M2 real data (GSI LiDAR, NMS SMR, configurable Tailte client) was merged to main on 1 Nov 2026 (PR #5, 4c7d4cc). M3 definitive trial (29 Dec 2026, Claude Code worker, run `de25818d3db9`: 12 of 13 SMR records within 50 m) is on draft PR #6; results and candidates to label are in `docs/m3/`.
 
 ## Services
 | Service | Purpose | Status |
