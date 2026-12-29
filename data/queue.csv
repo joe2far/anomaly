@@ -1,0 +1,20 @@
+cell_id,min_e,min_n,max_e,max_n,county,area,smr_records,status,batch_id,notes
+ITM_577_781,577000,781000,578000,782000,Roscommon,Rathcroghan landscape (Gortnasillagh / Balloony),4,available,,
+ITM_578_781,578000,781000,579000,782000,Roscommon,Rathcroghan landscape (Carnakit / Tonroe),6,available,,
+ITM_579_781,579000,781000,580000,782000,Roscommon,Rathcroghan landscape (Tonroe / Kilree),5,available,,
+ITM_577_782,577000,782000,578000,783000,Roscommon,Rathcroghan landscape (Rathfuadagh),4,available,,
+ITM_578_782,578000,782000,579000,783000,Roscommon,Rathcroghan / Glenballythomas (M3 trial cell),13,analysed,rathcroghan-itm578-782-2026-12-29,
+ITM_579_782,579000,782000,580000,783000,Roscommon,Rathcroghan landscape (Glenballythomas / Carnakit),23,available,,
+ITM_577_783,577000,783000,578000,784000,Roscommon,Rathcroghan landscape (Rathnallog),3,available,,
+ITM_578_783,578000,783000,579000,784000,Roscommon,Rathcroghan landscape (Glenballythomas / Moneylea),3,available,,
+ITM_579_783,579000,783000,580000,784000,Roscommon,Rathcroghan landscape (Glenballythomas / Toberrory),32,available,,
+ITM_580_783,580000,783000,581000,784000,Roscommon,Rathcroghan landscape (Toberrory),17,available,,
+ITM_579_784,579000,784000,580000,785000,Roscommon,Rathcroghan landscape (Moneylea / Toberrory),10,available,,
+ITM_699_773,699000,773000,700000,774000,Meath,Brú na Bóinne (Knowth),110,available,,
+ITM_700_772,700000,772000,701000,773000,Meath,Brú na Bóinne (Newgrange),26,available,,
+ITM_702_773,702000,773000,703000,774000,Meath,Brú na Bóinne (Dowth),27,available,,
+ITM_691_759,691000,759000,692000,760000,Meath,Hill of Tara (Castleboy / Castletown Tara),33,available,,M2 found no open GSI DTM for Tara; LiDAR layers may be stubs
+ITM_691_760,691000,760000,692000,761000,Meath,Hill of Tara (Castletown Tara),28,available,,M2 found no open GSI DTM for Tara; LiDAR layers may be stubs
+ITM_566_833,566000,833000,567000,834000,Sligo,Carrowmore,53,available,,
+ITM_656_777,656000,777000,657000,778000,Meath,Loughcrew (Loughcrew / Carnbane),10,available,,
+ITM_681_707,681000,707000,682000,708000,Kildare,Dún Ailinne (Knockaulin),6,available,,

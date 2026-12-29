@@ -1,0 +1,1335 @@
+{
+  "type": "FeatureCollection",
+  "batch": {
+    "schema_version": 1,
+    "id": "rathcroghan-itm578-782-2026-12-29",
+    "area_name": "Rathcroghan / Glenballythomas, Co. Roscommon",
+    "crs": "EPSG:2157",
+    "bbox_itm": [
+      578000.0,
+      782000.0,
+      579000.0,
+      783000.0
+    ],
+    "bbox_wgs84": [
+      -8.333920971628197,
+      53.78710254042563,
+      -8.318674894413196,
+      53.7961299405791
+    ],
+    "grid": {
+      "cell_size_m": 1000,
+      "tile_size_m": 512,
+      "tolerance_m": 10.0
+    },
+    "cells": [
+      "ITM_578_782"
+    ],
+    "tiles": [
+      {
+        "id": "5939f9025493",
+        "bbox_itm": [
+          577996.678227426,
+          782507.1304119332,
+          578508.678227426,
+          783001.2575173035
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 6
+      },
+      {
+        "id": "77c1a17a20f3",
+        "bbox_itm": [
+          578508.678227426,
+          782507.1304119332,
+          579002.8187292786,
+          783001.2575173035
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 8
+      },
+      {
+        "id": "d30c7781089e",
+        "bbox_itm": [
+          577996.678227426,
+          781995.1304119332,
+          578508.678227426,
+          782507.1304119332
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 8
+      },
+      {
+        "id": "def43e82d4af",
+        "bbox_itm": [
+          578508.678227426,
+          781995.1304119332,
+          579002.8187292786,
+          782507.1304119332
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 11
+      }
+    ],
+    "analyser": "claude_code",
+    "model": null,
+    "analyser_version": "Claude Code 2.1.347",
+    "analysis_date": "2026-12-29",
+    "contributor": "joe2far",
+    "method_version": "anomaly-tile-analysis/1",
+    "prompt_sha256": "6d5efeec626b73d54cc214768922f65f681a4926f96215ff899addc4d9e87db1",
+    "source_run": {
+      "run_id": "de25818d3db9",
+      "label": "M3 Rathcroghan trial - Claude Code rerun 2026-12-29",
+      "aoi_bbox_itm": [
+        577996.678227426,
+        781995.1304119332,
+        579002.8187292786,
+        783001.2575173035
+      ],
+      "created_at": "2026-12-28 23:58:44.789810",
+      "exported_from": "sqlite"
+    },
+    "data_sources": [
+      {
+        "id": "gsi_lidar",
+        "name": "Geological Survey Ireland LiDAR DTM (multi-azimuth hillshade and local relief model, computed locally)",
+        "licence": "CC BY 4.0",
+        "attribution": "Contains Irish Public Sector Data (Geological Survey Ireland) licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence.",
+        "role": "imagery analysed"
+      },
+      {
+        "id": "nms_smr",
+        "name": "National Monuments Service Sites and Monuments Record (Archaeological Survey of Ireland)",
+        "licence": "CC BY 4.0",
+        "attribution": "© National Monuments Service, Government of Ireland",
+        "role": "scoring only (nearest record, SMR recall)"
+      }
+    ],
+    "blind": true,
+    "notes": "M3 definitive trial (docs/m3/M3_TRIAL.md). LiDAR-only: the RGB layer was the watermarked stub (no Tailte licence). The east side of the NE tile is a LiDAR no-data gap. nearby_smr was stripped from the task files before /analyse (blind). Model not recorded by the worker (Claude Code default model).",
+    "candidate_count": 33,
+    "smr_recall": {
+      "smr_records": 13,
+      "within_50m": 12,
+      "within_60m": 13,
+      "recall_50m": 0.9231,
+      "recall_60m": 1.0,
+      "records": [
+        {
+          "smrs": "RO021-042017",
+          "monument_class": "Ringfort - cashel",
+          "distance_m": 3.3,
+          "nearest_candidate": "rathcroghan-itm578-782-2026-12-29-C03"
+        },
+        {
+          "smrs": "RO021-042018",
+          "monument_class": "Enclosure",
+          "distance_m": 33.1,
+          "nearest_candidate": "rathcroghan-itm578-782-2026-12-29-C03"
+        },
+        {
+          "smrs": "RO021-042019",
+          "monument_class": "Field system",
+          "distance_m": 11.4,
+          "nearest_candidate": "rathcroghan-itm578-782-2026-12-29-C06"
+        },
+        {
+          "smrs": "RO021-042020",
+          "monument_class": "Barrow - ring-barrow",
+          "distance_m": 11.4,
+          "nearest_candidate": "rathcroghan-itm578-782-2026-12-29-C32"
+        },
+        {
+          "smrs": "RO021-042021",
+          "monument_class": "Barrow - mound barrow",
+          "distance_m": 5.5,
+          "nearest_candidate": "rathcroghan-itm578-782-2026-12-29-C19"
+        },
+        {
+          "smrs": "RO021-042022",
+          "monument_class": "Fulacht fia",
+          "distance_m": 0.9,
+          "nearest_candidate": "rathcroghan-itm578-782-2026-12-29-C27"
+        },
+        {
+          "smrs": "RO021-042023",
+          "monument_class": "Field system",
+          "distance_m": 40.9,
+          "nearest_candidate": "rathcroghan-itm578-782-2026-12-29-C27"
+        },
+        {
+          "smrs": "RO021-042024",
+          "monument_class": "Ringfort - rath",
+          "distance_m": 3.3,
+          "nearest_candidate": "rathcroghan-itm578-782-2026-12-29-C10"
+        },
+        {
+          "smrs": "RO021-042025",
+          "monument_class": "Souterrain",
+          "distance_m": 7.4,
+          "nearest_candidate": "rathcroghan-itm578-782-2026-12-29-C10"
+        },
+        {
+          "smrs": "RO021-042026",
+          "monument_class": "Ringfort - rath",
+          "distance_m": 3.3,
+          "nearest_candidate": "rathcroghan-itm578-782-2026-12-29-C04"
+        },
+        {
+          "smrs": "RO021-042031",
+          "monument_class": "Barrow - ditch barrow",
+          "distance_m": 52.0,
+          "nearest_candidate": "rathcroghan-itm578-782-2026-12-29-C01"
+        },
+        {
+          "smrs": "RO021-042044",
+          "monument_class": "Souterrain",
+          "distance_m": 16.5,
+          "nearest_candidate": "rathcroghan-itm578-782-2026-12-29-C20"
+        },
+        {
+          "smrs": "RO021-042045",
+          "monument_class": "House - indeterminate date",
+          "distance_m": 12.9,
+          "nearest_candidate": "rathcroghan-itm578-782-2026-12-29-C10"
+        }
+      ]
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.328176625982778,
+          53.787766385504476
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C01",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578374.178227426,
+        "itm_n": 782072.1304119332,
+        "bbox_itm": [
+          578331.678227426,
+          782032.1304119332,
+          578416.678227426,
+          782112.1304119332
+        ],
+        "category": "enclosure",
+        "confidence": 0.6,
+        "score": 0.627,
+        "description": "Rectilinear banked enclosure ~55 x 55 m with a deep sunken interior and an internal division on the east side.",
+        "rationale": "Hillshade shows sharp, high-contrast rectilinear banks with strong shadows. LRM has a strong negative (blue) interior with positive (red) banks on the west and east. The crisp edges and strong relief may mean it is modern, such as a slurry lagoon, silage clamp or farmyard. A rectangular moated or banked enclosure is also possible. The RGB is a stub, so the modern explanation can't be checked against it. Flagged for review.",
+        "best_evidence": "combined",
+        "tile_stack_id": "d30c7781089e",
+        "source_finding_id": "760a7691c468",
+        "nearest_smr": {
+          "smrs": "RO021-042031",
+          "monument_class": "Barrow - ditch barrow",
+          "distance_m": 52.0
+        },
+        "smr_matched": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C02",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.324019734085077,
+          53.79068475755131
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C02",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578649.5854799075,
+        "itm_n": 782395.6304119332,
+        "bbox_itm": [
+          578626.422643883,
+          782372.1304119332,
+          578672.7483159318,
+          782419.1304119332
+        ],
+        "category": "barrow",
+        "confidence": 0.5,
+        "score": 0.5225,
+        "description": "Cluster of 3-4 small circular features (~8-15 m each), mounds with central hollows.",
+        "rationale": "The hillshade shows several tight small rings or mounds grouped together. LRM shows two strong negative (blue) cores, at about (143,100) and (138,122), with positive surrounds. The clustering and ring-with-hollow form suggest small ring-barrows or disturbed mounds. Old pits or ponds are also possible.",
+        "best_evidence": "combined",
+        "tile_stack_id": "def43e82d4af",
+        "source_finding_id": "6f987bf8dd76",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C03",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.322268364624133,
+          53.79341296023984
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C03",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578766.3647781969,
+        "itm_n": 782698.7011744644,
+        "bbox_itm": [
+          578732.585642328,
+          782671.1960523882,
+          578800.1439140657,
+          782726.2062965407
+        ],
+        "category": "ringfort",
+        "confidence": 0.75,
+        "score": 0.495,
+        "description": "Concentric circular earthwork ~55-60 m overall: an outer bank/ditch ring around a distinct raised central mound.",
+        "rationale": "This is the clearest feature in the run. The hillshade shows a complete outer ring with an inner raised circular mound, and LRM shows a crisp positive rim with a concentric inner ring. Both layers clearly support it. The form fits a ringfort, a ring-barrow with a central mound, or a ritual enclosure. It is directly adjoined by a second enclosure to the north.",
+        "best_evidence": "combined",
+        "tile_stack_id": "77c1a17a20f3",
+        "source_finding_id": "35504171a961",
+        "nearest_smr": {
+          "smrs": "RO021-042017",
+          "monument_class": "Ringfort - cashel",
+          "distance_m": 3.3
+        },
+        "smr_matched": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C04",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.321213450660574,
+          53.78858501988904
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C04",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578833.4404908507,
+        "itm_n": 782161.1304119332,
+        "bbox_itm": [
+          578812.6904502455,
+          782142.1304119332,
+          578854.1905314558,
+          782180.1304119332
+        ],
+        "category": "ringfort",
+        "confidence": 0.7,
+        "score": 0.462,
+        "description": "Crisp circular ring ~35-40 m diameter: a bank with a slightly raised interior.",
+        "rationale": "The hillshade shows a clean, complete circular bank with a shadow on the lit side. LRM shows a matching ring outline, with positive rim pixels around a neutral interior. Its size and form fit a small ringfort or ring-barrow, and no modern feature explains it.",
+        "best_evidence": "combined",
+        "tile_stack_id": "def43e82d4af",
+        "source_finding_id": "e7d79ad19519",
+        "nearest_smr": {
+          "smrs": "RO021-042026",
+          "monument_class": "Ringfort - rath",
+          "distance_m": 3.3
+        },
+        "smr_matched": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C05",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.325750997549084,
+          53.79484320270164
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C05",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578537.6317724565,
+        "itm_n": 782858.9064469087,
+        "bbox_itm": [
+          578508.678227426,
+          782813.0645767816,
+          578566.5853174869,
+          782904.7483170358
+        ],
+        "category": "enclosure",
+        "confidence": 0.4,
+        "score": 0.418,
+        "description": "Rounded feature with a strong hollow at the west tile edge, continuing into the NW tile.",
+        "rationale": "The hillshade shows a rounded raised form with a curved edge, and LRM shows a strong negative hollow at about (0-50,165-190) with positive margins. It lines up with the curving arc flagged at the east edge of the adjacent NW tile (5939f9025493), so the two may be one feature split by the tile boundary.",
+        "best_evidence": "combined",
+        "tile_stack_id": "77c1a17a20f3",
+        "source_finding_id": "67ec3d00ceca",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C06",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.322293892810846,
+          53.79387687572284
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C06",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578764.9171009453,
+        "itm_n": 782750.3335966077,
+        "bbox_itm": [
+          578736.4461149987,
+          782719.4506525219,
+          578793.3880868918,
+          782781.2165406933
+        ],
+        "category": "enclosure",
+        "confidence": 0.6,
+        "score": 0.3762,
+        "description": "Sub-circular/oval enclosure ~50 m directly north of the concentric ring, with a slightly hollow interior.",
+        "rationale": "The hillshade shows a sub-oval bank outline touching the northern edge of the southern ring. LRM shows a negative interior with positive bank segments, strongest at the NW corner around (245,240). The two features look like a conjoined pair of monuments.",
+        "best_evidence": "combined",
+        "tile_stack_id": "77c1a17a20f3",
+        "source_finding_id": "9a8c140f78ef",
+        "nearest_smr": {
+          "smrs": "RO021-042019",
+          "monument_class": "Field system",
+          "distance_m": 11.4
+        },
+        "smr_matched": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C07",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.32681166382578,
+          53.78982348309797
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C07",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578465.178227426,
+        "itm_n": 782300.6304119332,
+        "bbox_itm": [
+          578451.678227426,
+          782282.1304119332,
+          578478.678227426,
+          782319.1304119332
+        ],
+        "category": "barrow",
+        "confidence": 0.35,
+        "score": 0.3657,
+        "description": "Compact oval mound ~20 x 30 m on the east edge of the tile.",
+        "rationale": "A discrete positive LRM blob with a matching bright dome in the hillshade. Isolated within the field.",
+        "best_evidence": "combined",
+        "tile_stack_id": "d30c7781089e",
+        "source_finding_id": "8db8fffc59a8",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C08",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.325005150887554,
+          53.7931063699656
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C08",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578585.8876808404,
+        "itm_n": 782665.4055003722,
+        "bbox_itm": [
+          578561.7597266485,
+          782636.4527402918,
+          578610.0156350326,
+          782694.3582604524
+        ],
+        "category": "structure",
+        "confidence": 0.45,
+        "score": 0.3465,
+        "description": "Irregular patch of jagged, hummocky relief ~40 x 50 m with several deep pits.",
+        "rationale": "The hillshade shows chaotic sharp-edged bumps unlike the smooth pasture around them. LRM has strong negative pits with positive surrounds. It could be a ruined structure or rubble spread, old quarrying, or a limekiln. A souterrain or cave feature is also possible in this karst limestone area.",
+        "best_evidence": "combined",
+        "tile_stack_id": "77c1a17a20f3",
+        "source_finding_id": "e49fc67f0294",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C09",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.32831166137955,
+          53.79048437212792
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C09",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578366.678227426,
+        "itm_n": 782374.6304119332,
+        "bbox_itm": [
+          578336.678227426,
+          782327.1304119332,
+          578396.678227426,
+          782422.1304119332
+        ],
+        "category": "earthwork",
+        "confidence": 0.35,
+        "score": 0.3465,
+        "description": "Elongated N-S oval mound ~40 x 90 m in the north-east field.",
+        "rationale": "A strong positive elongated anomaly in LRM, matched by a smooth raised oval in the hillshade. It is smooth and doesn't follow any field boundary. It may be natural (a glacial ridge or drumlin-like knoll), but at this location it is worth checking as an elongated mound or ploughed-out earthwork.",
+        "best_evidence": "combined",
+        "tile_stack_id": "d30c7781089e",
+        "source_finding_id": "f1c61db6e521",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.324147897002893,
+          53.78926008277093
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C10",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578640.4168573145,
+        "itm_n": 782237.1304119332,
+        "bbox_itm": [
+          578622.5621712124,
+          782219.1304119332,
+          578658.2715434165,
+          782255.1304119332
+        ],
+        "category": "barrow",
+        "confidence": 0.55,
+        "score": 0.3448,
+        "description": "Circular mound ~30 m with a defined edge, at the end of the NE-SW linear ditch.",
+        "rationale": "A strong positive LRM blob with a circular outline in the hillshade (a ring-shaped shadow around a dome). It is discrete and sits clear of the field boundaries. Possibly a barrow or a mound with a surrounding ditch.",
+        "best_evidence": "combined",
+        "tile_stack_id": "def43e82d4af",
+        "source_finding_id": "8061f32d3554",
+        "nearest_smr": {
+          "smrs": "RO021-042024",
+          "monument_class": "Ringfort - rath",
+          "distance_m": 3.3
+        },
+        "smr_matched": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C11",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.326588255339997,
+          53.79525287405893
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C11",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578482.678227426,
+        "itm_n": 782904.7483170358,
+        "bbox_itm": [
+          578456.678227426,
+          782808.2391167682,
+          578508.678227426,
+          783001.2575173035
+        ],
+        "category": "enclosure",
+        "confidence": 0.35,
+        "score": 0.3325,
+        "description": "Large curving arc at the NE tile edge, possibly part of a big circular enclosure continuing east.",
+        "rationale": "The hillshade shows a smooth curvilinear scarp at the tile's east edge that doesn't match the straight field boundaries. LRM shows positive and negative spots along it near (500,150-180). It may be the western edge of a large enclosure in the adjacent tile, so it should be cross-checked with the NE tile.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "5939f9025493",
+        "source_finding_id": "72ffbb996f00",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C12",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.320916756566522,
+          53.79001014268728
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C12",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578853.707972372,
+        "itm_n": 782319.6304119332,
+        "bbox_itm": [
+          578841.643995276,
+          782307.1304119332,
+          578865.771949468,
+          782332.1304119332
+        ],
+        "category": "barrow",
+        "confidence": 0.3,
+        "score": 0.3135,
+        "description": "Small mound ~15 m with a central hollow in the ridged NE pasture.",
+        "rationale": "A small dome in the hillshade with a negative core in LRM, suggesting a mound with a central depression. It sits on top of natural ridging, which reduces confidence.",
+        "best_evidence": "combined",
+        "tile_stack_id": "def43e82d4af",
+        "source_finding_id": "ad3aa32ad92b",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C13",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.320374363035482,
+          53.79091022267674
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C13",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578889.8999036599,
+        "itm_n": 782419.6304119332,
+        "bbox_itm": [
+          578875.4231311447,
+          782402.1304119332,
+          578904.3766761752,
+          782437.1304119332
+        ],
+        "category": "barrow",
+        "confidence": 0.3,
+        "score": 0.3135,
+        "description": "Small rounded mound ~25 m in the north-east field.",
+        "rationale": "A dome with a shadow in the hillshade and a strong positive LRM response. The surrounding terrain has natural elongated ridges, so this could be a natural knoll.",
+        "best_evidence": "combined",
+        "tile_stack_id": "def43e82d4af",
+        "source_finding_id": "d4bfa4670305",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C14",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.319595043002462,
+          53.78858485081219
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C14",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578940.0860483794,
+        "itm_n": 782160.6304119332,
+        "bbox_itm": [
+          578925.6092758642,
+          782139.1304119332,
+          578954.5628208946,
+          782182.1304119332
+        ],
+        "category": "structure",
+        "confidence": 0.4,
+        "score": 0.308,
+        "description": "Sub-rectangular raised block ~25 x 35 m with sharp edges.",
+        "rationale": "A clear rectangular positive anomaly in LRM, matched in the hillshade by a sharp-edged block with a strong shadow. It may be a modern farm building or haystack base, or a ruined structure or rectangular platform. The RGB is a stub, so it can't be checked.",
+        "best_evidence": "combined",
+        "tile_stack_id": "def43e82d4af",
+        "source_finding_id": "2cec68bc99b3",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C15",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.327693199473948,
+          53.79388826184904
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C15",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578409.178227426,
+        "itm_n": 782753.2288726156,
+        "bbox_itm": [
+          578386.678227426,
+          782729.1015725487,
+          578431.678227426,
+          782777.3561726826
+        ],
+        "category": "ground_impression",
+        "confidence": 0.35,
+        "score": 0.2887,
+        "description": "Discrete hollow ~25 m with a raised rim at a field-boundary junction.",
+        "rationale": "A strong negative LRM blob bordered by a positive rim, with a matching knob and hollow in the hillshade. It could be a pond, a small quarry scoop or a souterrain collapse. A small ditched enclosure is also possible. It sits where several drains converge, so it is more likely a water feature.",
+        "best_evidence": "combined",
+        "tile_stack_id": "5939f9025493",
+        "source_finding_id": "d83eb27d656e",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C16",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.325087785870332,
+          53.78958553852461
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C16",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578578.6492945829,
+        "itm_n": 782273.6304119332,
+        "bbox_itm": [
+          578537.6317724565,
+          782235.1304119332,
+          578619.6668167093,
+          782312.1304119332
+        ],
+        "category": "enclosure",
+        "confidence": 0.3,
+        "score": 0.285,
+        "description": "Curvilinear bank forming a D-shaped arc ~80 m across, closed by the linear ditch on its east side.",
+        "rationale": "The hillshade shows a smooth arcing scarp from about (40,200) curving round to (100,265). It meets the straight NE-SW ditch and doesn't follow the rectilinear field pattern. LRM support is weak.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "def43e82d4af",
+        "source_finding_id": "686c9a87b7fc",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C17",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.330781154740807,
+          53.78898136681267
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C17",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578203.178227426,
+        "itm_n": 782208.1304119332,
+        "bbox_itm": [
+          578191.678227426,
+          782197.1304119332,
+          578214.678227426,
+          782219.1304119332
+        ],
+        "category": "barrow",
+        "confidence": 0.3,
+        "score": 0.285,
+        "description": "Small low mound ~10-15 m just south of the E-W road.",
+        "rationale": "A small domed bump in the hillshade with weak positive LRM response. Too close to the road to rule out spoil, so confidence is low.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "d30c7781089e",
+        "source_finding_id": "41a7e423075d",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C18",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.328764213315644,
+          53.794986750830255
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C18",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578339.178227426,
+        "itm_n": 782875.7955569555,
+        "bbox_itm": [
+          578321.678227426,
+          782861.3191769153,
+          578356.678227426,
+          782890.2719369957
+        ],
+        "category": "barrow",
+        "confidence": 0.3,
+        "score": 0.285,
+        "description": "Small low mound ~20 m in the north-central field.",
+        "rationale": "A compact positive LRM blob with a faint dome in the hillshade. It is isolated and not tied to a boundary.",
+        "best_evidence": "lrm",
+        "tile_stack_id": "5939f9025493",
+        "source_finding_id": "841400c3c631",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C19",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.331674836494358,
+          53.78876772029594
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C19",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578144.178227426,
+        "itm_n": 782184.6304119332,
+        "bbox_itm": [
+          578126.678227426,
+          782167.1304119332,
+          578161.678227426,
+          782202.1304119332
+        ],
+        "category": "barrow",
+        "confidence": 0.45,
+        "score": 0.2822,
+        "description": "Small discrete circular mound ~15-20 m across in pasture south of the E-W road.",
+        "rationale": "A clear compact positive blob in LRM, matched by a dome with a shadow in the hillshade. It is isolated and not tied to any field boundary. Its size and shape fit a barrow or small mound.",
+        "best_evidence": "combined",
+        "tile_stack_id": "d30c7781089e",
+        "source_finding_id": "65abcfe09975",
+        "nearest_smr": {
+          "smrs": "RO021-042021",
+          "monument_class": "Barrow - mound barrow",
+          "distance_m": 5.5
+        },
+        "smr_matched": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C20",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.318860805224016,
+          53.78833069579837
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C20",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578988.3419567634,
+        "itm_n": 782132.1304119332,
+        "bbox_itm": [
+          578973.8651842482,
+          782109.1304119332,
+          579002.8187292786,
+          782155.1304119332
+        ],
+        "category": "ringfort",
+        "confidence": 0.45,
+        "score": 0.27,
+        "description": "Partial circular feature ~30 m at the east tile edge, continuing off-tile.",
+        "rationale": "The hillshade shows a rounded raised form with a curved outline. LRM is mottled positive and negative. It is cut by the tile edge, so it should be cross-checked with the tile to the east.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "def43e82d4af",
+        "source_finding_id": "685c3d9112f0",
+        "nearest_smr": {
+          "smrs": "RO021-042043",
+          "monument_class": "Ringfort - rath",
+          "distance_m": 16.2
+        },
+        "smr_matched": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C21",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.332937180203889,
+          53.794866831260244
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C21",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578064.178227426,
+        "itm_n": 782863.7319069221,
+        "bbox_itm": [
+          578016.678227426,
+          782798.5881967414,
+          578111.678227426,
+          782928.8756171027
+        ],
+        "category": "geometric_anomaly",
+        "confidence": 0.3,
+        "score": 0.264,
+        "description": "Regularly spaced array of small sub-rectangular depressions (~3-6 m each) in the west fields.",
+        "rationale": "About eight small dark dashes in the hillshade, each matched by a negative LRM spot, in a semi-regular grid. They are too regular to be natural and don't look like drainage. They are probably modern (troughs, feeders or test pits), but they're unexplained, so flagged at low confidence.",
+        "best_evidence": "combined",
+        "tile_stack_id": "5939f9025493",
+        "source_finding_id": "392ce9232b84",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C22",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.321449157137218,
+          53.79259559808096
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C22",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578819.9288365031,
+        "itm_n": 782607.4999802115,
+        "bbox_itm": [
+          578793.3880868918,
+          782588.198140158,
+          578846.4695861143,
+          782626.801820265
+        ],
+        "category": "ground_impression",
+        "confidence": 0.3,
+        "score": 0.2475,
+        "description": "Sub-rectangular hollow ~20 x 40 m within hummocky ground in the southern part of the tile.",
+        "rationale": "LRM shows a sharp elongated negative core with positive edges, and the hillshade shows a sunken rectangular form among irregular bumps. Could be a sunken building platform or a quarry scoop. A pond is also possible.",
+        "best_evidence": "combined",
+        "tile_stack_id": "77c1a17a20f3",
+        "source_finding_id": "624853cc8284",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C23",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.320493313806319,
+          53.79210381804979
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C23",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578882.6615174024,
+        "itm_n": 782552.489736059,
+        "bbox_itm": [
+          578846.4695861143,
+          782533.1878960055,
+          578918.8534486904,
+          782571.7915761125
+        ],
+        "category": "barrow",
+        "confidence": 0.25,
+        "score": 0.2375,
+        "description": "Group of 3 small mounds (~8-12 m each) near the no-data edge.",
+        "rationale": "Several small discrete domes with shadows in the hillshade and weak LRM response. They are near the edge of the LiDAR coverage and its interpolation artefacts, so confidence is low.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "77c1a17a20f3",
+        "source_finding_id": "ad6b6d683ee5",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C24",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.331062399082288,
+          53.79289900435639
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C24",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578186.678227426,
+        "itm_n": 782644.1734763132,
+        "bbox_itm": [
+          578176.678227426,
+          782634.5225562864,
+          578196.678227426,
+          782653.82439634
+        ],
+        "category": "barrow",
+        "confidence": 0.25,
+        "score": 0.2375,
+        "description": "Very small ring/mound ~10 m in the south-central field.",
+        "rationale": "The hillshade shows a small circular bump with a shadow, and the LRM has a small spot in the same place. It could be a tiny ring-barrow or a modern object such as a feed ring (ignore-list), hence low confidence.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "5939f9025493",
+        "source_finding_id": "0c6fbe8d17a0",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C25",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.32440374540011,
+          53.79584420329286
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C25",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578626.9052029669,
+        "itm_n": 782969.8920272165,
+        "bbox_itm": [
+          578590.7132716789,
+          782938.5265371295,
+          578663.097134255,
+          783001.2575173035
+        ],
+        "category": "earthwork",
+        "confidence": 0.25,
+        "score": 0.225,
+        "description": "Broad curving scarp at the top of the tile.",
+        "rationale": "The hillshade shows a pronounced curved bank or scarp with a strong shadow that doesn't match the straight field pattern. LRM shows a positive band along it. It may be natural, but the curvature is regular enough to note.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "77c1a17a20f3",
+        "source_finding_id": "b96a9ac33aa9",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C26",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.328104983418683,
+          53.79122630743531
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C26",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578380.678227426,
+        "itm_n": 782457.1304119332,
+        "bbox_itm": [
+          578368.678227426,
+          782445.1304119332,
+          578392.678227426,
+          782469.1304119332
+        ],
+        "category": "ground_impression",
+        "confidence": 0.3,
+        "score": 0.225,
+        "description": "Small circular hollow ~15-20 m near the north edge.",
+        "rationale": "A strong, discrete negative (blue) blob in LRM with a small raised rim visible in the hillshade. Could be a small ring-ditch, a hollow or a quarry scoop. A dried-out pond is also plausible.",
+        "best_evidence": "lrm",
+        "tile_stack_id": "d30c7781089e",
+        "source_finding_id": "0194aa808bc9",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C27",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.33065028314376,
+          53.787777563074165
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C27",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578211.178227426,
+        "itm_n": 782074.1304119332,
+        "bbox_itm": [
+          578201.678227426,
+          782065.1304119332,
+          578220.678227426,
+          782083.1304119332
+        ],
+        "category": "barrow",
+        "confidence": 0.3,
+        "score": 0.1881,
+        "description": "Small isolated mound ~10 m in the southern fields.",
+        "rationale": "A small bump with a shadow in the hillshade and a small positive spot in LRM. Isolated in open pasture. Could be a fulacht fiadh, barrow or a modern feature such as a rubble heap.",
+        "best_evidence": "combined",
+        "tile_stack_id": "d30c7781089e",
+        "source_finding_id": "3cb4e6d36498",
+        "nearest_smr": {
+          "smrs": "RO021-042022",
+          "monument_class": "Fulacht fia",
+          "distance_m": 0.9
+        },
+        "smr_matched": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C28",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.322976412509798,
+          53.78929020247751
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C28",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578717.626310729,
+        "itm_n": 782240.1304119332,
+        "bbox_itm": [
+          578706.5274518006,
+          782231.1304119332,
+          578728.7251696573,
+          782249.1304119332
+        ],
+        "category": "ground_impression",
+        "confidence": 0.25,
+        "score": 0.1875,
+        "description": "Small discrete hollow ~8 m with a slight rim.",
+        "rationale": "A compact negative LRM spot with a small rim visible in the hillshade. Could be a pit, a small souterrain collapse or a modern disturbance.",
+        "best_evidence": "lrm",
+        "tile_stack_id": "def43e82d4af",
+        "source_finding_id": "45212aff48c7",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C29",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.322619644068212,
+          53.79242333926636
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C29",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578742.7193830886,
+        "itm_n": 782588.6806861593,
+        "bbox_itm": [
+          578696.8762701238,
+          782547.6642760456,
+          578788.5624960535,
+          782629.6970962731
+        ],
+        "category": "ground_impression",
+        "confidence": 0.25,
+        "score": 0.1875,
+        "description": "Area of irregular low hummocks and small mounds south of the E-W boundary.",
+        "rationale": "The hillshade shows several small irregular bumps that don't follow field lines, and LRM is mottled with small positive and negative spots. Possibly settlement remains or spoil; low confidence.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "77c1a17a20f3",
+        "source_finding_id": "63ef8d1968bb",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C30",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.330888217014445,
+          53.79487250193475
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C30",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578199.178227426,
+        "itm_n": 782863.7319069221,
+        "bbox_itm": [
+          578136.678227426,
+          782803.4136567548,
+          578261.678227426,
+          782924.0501570894
+        ],
+        "category": "ground_impression",
+        "confidence": 0.25,
+        "score": 0.1875,
+        "description": "Triangular area of hummocky, rough ground between the diagonal road and field boundaries.",
+        "rationale": "The hillshade texture is markedly bumpier than the surrounding smooth pasture, and the LRM is mottled. This could be scrub or rough grazing, but it could also be old quarrying, spoil, or the slight remains of settlement. Low confidence.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "5939f9025493",
+        "source_finding_id": "eeb2e24bbc23",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C31",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.321022488261839,
+          53.789470681773224
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C31",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578846.4695861144,
+        "itm_n": 782259.6304119332,
+        "bbox_itm": [
+          578822.3416319223,
+          782222.1304119332,
+          578870.5975403064,
+          782297.1304119332
+        ],
+        "category": "earthwork",
+        "confidence": 0.2,
+        "score": 0.18,
+        "description": "Elongated raised ridge ~50 x 75 m in the NE ridged terrain.",
+        "rationale": "A strong positive LRM anomaly elongated N-S, similar to adjacent natural ridges. It is probably glacial, but it is the most pronounced of the group, so it is flagged at low confidence.",
+        "best_evidence": "lrm",
+        "tile_stack_id": "def43e82d4af",
+        "source_finding_id": "798460fda54d",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C32",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.330892629282662,
+          53.790612072967775
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C32",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578196.678227426,
+        "itm_n": 782389.6304119332,
+        "bbox_itm": [
+          578126.678227426,
+          782272.1304119332,
+          578266.678227426,
+          782507.1304119332
+        ],
+        "category": "earthwork",
+        "confidence": 0.3,
+        "score": 0.1782,
+        "description": "Long NNE-SSW linear bank, about 250 m long, with a mound at its northern end.",
+        "rationale": "A continuous raised linear feature in both hillshade and LRM, wider and more substantial than adjacent field boundaries. There is a pronounced positive node at ~(200,100). It may be an old townland boundary or a former road, but its scale and the mound suggest a linear earthwork worth a look.",
+        "best_evidence": "combined",
+        "tile_stack_id": "d30c7781089e",
+        "source_finding_id": "0b910a91583e",
+        "nearest_smr": {
+          "smrs": "RO021-042020",
+          "monument_class": "Barrow - ring-barrow",
+          "distance_m": 11.4
+        },
+        "smr_matched": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rathcroghan-itm578-782-2026-12-29-C33",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.322064117956105,
+          53.78873999857392
+        ]
+      },
+      "properties": {
+        "id": "rathcroghan-itm578-782-2026-12-29-C33",
+        "batch_id": "rathcroghan-itm578-782-2026-12-29",
+        "itm_e": 578777.4636371252,
+        "itm_n": 782178.6304119332,
+        "bbox_itm": [
+          578761.5391873585,
+          782135.1304119332,
+          578793.3880868918,
+          782222.1304119332
+        ],
+        "category": "other",
+        "confidence": 0.3,
+        "score": 0.165,
+        "description": "Keyhole-shaped feature: a small sub-circular hollow heading a sinuous curving channel ~80 m long.",
+        "rationale": "LRM shows a compact negative hollow at about (280,295) that feeds a narrow curving negative channel running south, then west. The hillshade shows a raised lip around the hollow. Probably a spring head or drain, but the shape is unusual.",
+        "best_evidence": "combined",
+        "tile_stack_id": "def43e82d4af",
+        "source_finding_id": "ea904b134a92",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    }
+  ]
+}

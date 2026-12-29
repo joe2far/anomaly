@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://joe2far.github.io/anomaly/data/schema/manifest.schema.json",
+  "title": "Anomaly batch manifest",
+  "description": "Index of the candidate batches in data/batches/. See data/README.md.",
+  "type": "object",
+  "required": ["schema_version", "grid", "batches"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "description": { "type": "string" },
+    "licence": { "type": "string" },
+    "grid": {
+      "type": "object",
+      "required": ["crs", "cell_size_m"],
+      "properties": {
+        "crs": { "const": "EPSG:2157" },
+        "cell_size_m": { "const": 1000 },
+        "tile_size_m": { "type": "number" },
+        "cell_id_format": { "type": "string" }
+      }
+    },
+    "batches": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id", "file", "area_name", "bbox_itm", "bbox_wgs84", "cells", "tiles", "analyser",
+          "model", "analysis_date", "contributor", "method_version", "candidate_count", "smr_recall"
+        ],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{2,79}$" },
+          "file": { "type": "string", "pattern": "^batches/[a-z0-9][a-z0-9-]{2,79}\\.geojson$" },
+          "area_name": { "type": "string", "minLength": 1 },
+          "bbox_itm": {
+            "type": "array",
+            "items": { "type": "number" },
+            "minItems": 4,
+            "maxItems": 4
+          },
+          "bbox_wgs84": {
+            "type": "array",
+            "items": { "type": "number" },
+            "minItems": 4,
+            "maxItems": 4
+          },
+          "cells": {
+            "type": "array",
+            "items": { "type": "string", "pattern": "^ITM_[0-9]{3}_[0-9]{3}$" },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "tiles": { "type": "array", "items": { "type": "string" } },
+          "analyser": { "enum": ["claude_code", "api", "local"] },
+          "model": { "type": ["string", "null"] },
+          "analysis_date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+          "contributor": { "type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9 ._'-]{0,79}$" },
+          "method_version": { "type": "string", "minLength": 1 },
+          "source_run_id": { "type": "string" },
+          "candidate_count": { "type": "integer", "minimum": 0 },
+          "smr_recall": {
+            "oneOf": [
+              { "type": "null" },
+              {
+                "type": "object",
+                "required": ["smr_records", "within_50m", "within_60m", "recall_50m", "recall_60m"],
+                "properties": {
+                  "smr_records": { "type": "integer", "minimum": 0 },
+                  "within_50m": { "type": "integer", "minimum": 0 },
+                  "within_60m": { "type": "integer", "minimum": 0 },
+                  "recall_50m": { "type": ["number", "null"] },
+                  "recall_60m": { "type": ["number", "null"] }
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
