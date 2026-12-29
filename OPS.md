@@ -2,10 +2,17 @@
 
 _Owner: Devsy (until breakout; future operating officer: oo-anomaly). Updated 1 Nov 2026. Names only — never put secrets in this file or in git._
 
-## Status
-Local tool only (v1 is local-first by decision; v2 hosted backend jobs comes after v1 is proven, see ROADMAP.md). Not deployed. CI (GitHub Actions: backend ruff + pytest, frontend tsc + build) is on main since PR #4 was merged. M2 real data (GSI LiDAR, NMS SMR, configurable Tailte client) was merged to main on 1 Nov 2026 (PR #5, 4c7d4cc). M3 definitive trial (29 Dec 2026, Claude Code worker, run `de25818d3db9`: 12 of 13 SMR records within 50 m) is on draft PR #6; results and candidates to label are in `docs/m3/`.
+## Launch (29 Dec 2026)
+- **Live URL:** https://joe2far.github.io/anomaly/ — launched **29 Dec 2026**, approved by Joe. The repo is public.
+- **Releases:** PR #7 merged into main as 88f2f27, including the M3 work from PR #6. First deploy: gh-pages commit e28381a, built from main 88f2f27. First batch: 33 Rathcroghan candidates.
+- **Hosting:** free GitHub Pages from the `gh-pages` branch, root `/`. No custom domain. Code is MIT; `data/` is CC BY 4.0.
+- **Redeploy:** get Joe's approval, pull main, run `BASE_PATH=/anomaly/ npm run build:static` in `frontend/`, copy `frontend/dist-static/` (including `.nojekyll`) into a `gh-pages` worktree, commit as Joe Farrell with the noreply address, push normally, wait for the Pages build and verify the live site. Merging to main does not redeploy. Full runbook: OPS.md.
+- **Privacy:** Joe accepted that his Gmail address is on 10 old commits and chose to make the repo public as it is, without rewriting history. GitHub also recorded the same address on the PR #7 merge commit (88f2f27). New commits made locally use Joe Farrell <1777210+joe2far@users.noreply.github.com>.
 
-**Static site (29 Dec 2026, branch `feat/static-site`):** Anomaly can also be published as a static GitHub Pages map (`frontend/`, `npm run build:static`), with no backend, API or AI token. Its data is the committed files in `data/` (`manifest.json`, `batches/*.geojson`, `queue.csv`). Batches are produced offline with `anomaly export-batch` and checked by `anomaly validate-data`, which CI runs. Contributors follow CONTRIBUTING.md. **The site is NOT deployed and the repo is private.** Deploying or going public needs Joe's approval.
+## Status
+Analysis tools still run locally (v1 is local-first by decision; v2 hosted backend jobs comes after v1 is proven, see ROADMAP.md). The static map is public on GitHub Pages since 29 Dec 2026; there is no hosted backend. CI (GitHub Actions: backend ruff + pytest, frontend tsc + build) is on main since PR #4 was merged. M2 real data (GSI LiDAR, NMS SMR, configurable Tailte client) was merged to main on 1 Nov 2026 (PR #5, 4c7d4cc). M3 definitive trial (29 Dec 2026, Claude Code worker, run `de25818d3db9`: 12 of 13 SMR records within 50 m) was merged to main via PR #7 (including PR #6); results and candidates to label are in `docs/m3/`.
+
+**Static site (merged in PR #7, 29 Dec 2026):** Anomaly can also be published as a static GitHub Pages map (`frontend/`, `npm run build:static`), with no backend, API or AI token. Its data is the committed files in `data/` (`manifest.json`, `batches/*.geojson`, `queue.csv`). Batches are produced offline with `anomaly export-batch` and checked by `anomaly validate-data`, which CI runs. Contributors follow CONTRIBUTING.md. **The site is live at https://joe2far.github.io/anomaly/ and the repo is public.** Every redeploy needs Joe's approval.
 
 ## Services
 | Service | Purpose | Status |
@@ -46,15 +53,15 @@ Every real source falls back to a watermarked stub with a logged warning when of
 Licences are tracked in LICENCES.md. Refresh SMR when NMS publishes updates (check quarterly once in use): rerun `make smr`. GSI tiles don't change often; delete `data/cache/gsi_lidar_tiles/` to force a re-download.
 
 ## Approval rules
-Joe approves: merges to main, any deploy or public sharing of findings, paid APIs or spend, and outreach (e.g. to archaeologists or NMS). Joe decided on 29 Dec 2026 to publish exact points for all candidates, including unrecorded ones, on the static site. Coordinates are not blurred, rounded or withheld. Going public (repo or site) still needs Joe's approval, and so does every push to `gh-pages`.
+Joe approves: merges to main, any deploy or public sharing of findings, paid APIs or spend, and outreach (e.g. to archaeologists or NMS). Joe decided on 29 Dec 2026 to publish exact points for all candidates, including unrecorded ones, on the static site. Coordinates are not blurred, rounded or withheld. Joe approved making the repo and site public on 29 Dec 2026; every push to `gh-pages` still needs his approval.
 
 **Commit identity rule:** every commit in this repo (main, branches and `gh-pages`) uses **Joe Farrell <1777210+joe2far@users.noreply.github.com>** as both author and committer. Never write a personal email address into the repo, in files or commit metadata. Contributors use their own GitHub `noreply` address.
 
 ## Static site: GitHub Pages deploy runbook
 
-Target: https://joe2far.github.io/anomaly/ from repo `joe2far/anomaly`. **Not deployed yet; the repo is private.** The first deploy, and making the repo or site public, need Joe's explicit approval.
+Live URL: https://joe2far.github.io/anomaly/ from repo `joe2far/anomaly`. **Launched 29 Dec 2026; the repo is public.** Every redeploy needs Joe's explicit approval.
 
-**Setup (once, after approval).** Settings → Pages → Build and deployment → *Deploy from a branch*, branch `gh-pages`, path `/`. `gh-pages` is an orphan branch. It contains only the static build output (the contents of `frontend/dist-static/`, including `.nojekyll` and `data/`). Merging to main does **not** redeploy. There is no deploy workflow, and CI stays read-only (`permissions: contents: read`). **Every push to `gh-pages` needs Joe's approval.**
+**Setup (completed 29 Dec 2026).** Settings → Pages → Build and deployment → *Deploy from a branch*, branch `gh-pages`, path `/`. `gh-pages` is an orphan branch. It contains only the static build output (the contents of `frontend/dist-static/`, including `.nojekyll` and `data/`). Merging to main does **not** redeploy. There is no deploy workflow, and CI stays read-only (`permissions: contents: read`). **Every push to `gh-pages` needs Joe's approval.**
 
 **Deploy steps**
 1. Get Joe's approval for this specific deploy (what commit of main, what changed).

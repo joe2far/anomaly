@@ -6,10 +6,17 @@ _Owner: Devsy. Created 14 Oct 2026. Updated 29 Dec 2026. Update after every PR._
 - **v1 = local.** Joe runs anomaly on his own machine: draws a box (AOI) on the map UI, the app pulls down the data for that area, a local Claude Code instance (`/analyse`) analyses the tiles, and Joe reviews the anomalies it finds and publishes them. Goal: prove the solution end to end on one machine. Covers M1, M2 and M3 below.
 - **v2 = hosted.** Same map UI, but analysis runs as backend jobs on a job queue, with Claude Code (or an equivalent) as the backend worker. Starts only after v1 is proven; reuses the same GUI. Not started; milestone M4 below.
 - **Map UI, as built:** MapLibre GL with an OpenStreetMap raster base layer (`frontend/src/components/Map.tsx`), not Google Maps. **Open item:** if Joe expects Google Maps as the base map, that needs a decision. CLAUDE.md rule 2 forbids Google/Bing/Esri imagery for analysis (ToS), so analysis imagery stays Tailte/GSI regardless; Google would only ever be a display base layer, and its terms would need checking first.
-- **"Publish" (defined 29 Dec 2026): a static GitHub Pages map.** It needs no AI token and no hosted API. Claude Code analyses 1 km ITM grid cells in batches offline (`anomaly run-cell`, then `claude -p "/analyse <run_id>"`). `anomaly export-batch` turns each completed run into `data/batches/<id>.geojson` plus `data/manifest.json` and `data/queue.csv`. These files are committed to git and the static site (`npm run build:static`) reads them. Others contribute the same way on their own Claude plan, through PRs that CI validates (`anomaly validate-data`, with an SMR recall score). **Joe decided (29 Dec 2026) to publish exact points for all candidates, including unrecorded ones.** The site is not deployed and the repo is private. Deploying or going public needs Joe's approval (runbook in OPS.md).
+- **"Publish" (defined 29 Dec 2026): a static GitHub Pages map.** It needs no AI token and no hosted API. Claude Code analyses 1 km ITM grid cells in batches offline (`anomaly run-cell`, then `claude -p "/analyse <run_id>"`). `anomaly export-batch` turns each completed run into `data/batches/<id>.geojson` plus `data/manifest.json` and `data/queue.csv`. These files are committed to git and the static site (`npm run build:static`) reads them. Others contribute the same way on their own Claude plan, through PRs that CI validates (`anomaly validate-data`, with an SMR recall score). **Joe decided (29 Dec 2026) to publish exact points for all candidates, including unrecorded ones.** The site has been live at https://joe2far.github.io/anomaly/ since 29 Dec 2026 and the repo is public. Every further deploy needs Joe's approval (runbook in OPS.md).
+
+## Launch (29 Dec 2026)
+- **Live URL:** https://joe2far.github.io/anomaly/ — launched **29 Dec 2026**, approved by Joe. The repo is public.
+- **Releases:** PR #7 merged into main as 88f2f27, including the M3 work from PR #6. First deploy: gh-pages commit e28381a, built from main 88f2f27. First batch: 33 Rathcroghan candidates.
+- **Hosting:** free GitHub Pages from the `gh-pages` branch, root `/`. No custom domain. Code is MIT; `data/` is CC BY 4.0.
+- **Redeploy:** get Joe's approval, pull main, run `BASE_PATH=/anomaly/ npm run build:static` in `frontend/`, copy `frontend/dist-static/` (including `.nojekyll`) into a `gh-pages` worktree, commit as Joe Farrell with the noreply address, push normally, wait for the Pages build and verify the live site. Merging to main does not redeploy. Full runbook: OPS.md.
+- **Privacy:** Joe accepted that his Gmail address is on 10 old commits and chose to make the repo public as it is, without rewriting history. GitHub also recorded the same address on the PR #7 merge commit (88f2f27). New commits made locally use Joe Farrell <1777210+joe2far@users.noreply.github.com>.
 
 ## Current state (29 Dec 2026)
-CI (GitHub Actions: ruff + pytest, frontend tsc + build) and the clean-install fix were merged to main in PR #4. **M2 real data was merged to main on 1 Nov 2026 (PR #5, merge commit 4c7d4cc).** **M3 definitive trial run 29 Dec 2026** with Claude Code as the worker (run `de25818d3db9`, blind, LiDAR-only) on branch `feat/m3-trial`, draft PR #6 (see `docs/m3/M3_TRIAL.md`): 4 tiles, 33 candidate anomalies, **12 of 13 SMR records have a candidate within 50 m (13 of 13 within 60 m); 7 of 8 distinct monuments within 50 m (8 of 8 within 60 m).** 8 candidates lie within 50 m of a record; the other 25 need labels, so precision is unknown. This supersedes the 16 Nov interim (9 of 13, worker not Claude Code). Joe approved finishing v1 privately on 28 Dec 2026; the repo stays private.
+CI (GitHub Actions: ruff + pytest, frontend tsc + build) and the clean-install fix were merged to main in PR #4. **M2 real data was merged to main on 1 Nov 2026 (PR #5, merge commit 4c7d4cc).** **M3 definitive trial run 29 Dec 2026** with Claude Code as the worker (run `de25818d3db9`, blind, LiDAR-only) on branch `feat/m3-trial`, draft PR #6 (see `docs/m3/M3_TRIAL.md`): 4 tiles, 33 candidate anomalies, **12 of 13 SMR records have a candidate within 50 m (13 of 13 within 60 m); 7 of 8 distinct monuments within 50 m (8 of 8 within 60 m).** 8 candidates lie within 50 m of a record; the other 25 need labels, so precision is unknown. This supersedes the 16 Nov interim (9 of 13, worker not Claude Code). Joe approved finishing v1 privately on 28 Dec 2026, then approved making the repo public on 29 Dec 2026.
 
 **LiDAR is real** and **SMR is real**:
 - GSI LiDAR (open, CC BY 4.0): raw DTM tiles are downloaded on demand and cached, and multi-azimuth hillshade and LRM are computed locally. GSI's pre-rendered hillshade services are a fallback.
@@ -17,23 +24,23 @@ CI (GitHub Actions: ruff + pytest, frontend tsc + build) and the clean-install f
 
 **RGB orthophoto is still a stub**, because Tailte orthophotography is licensed (see Blocked on Joe). The analyser is effectively LiDAR-only until Tailte is licensed.
 
-## Static site (branch `feat/static-site`, 29 Dec 2026)
-Built, not deployed:
+## Static site (merged in PR #7, 29 Dec 2026)
+Built, merged and deployed:
 - Data format: `data/manifest.json` and `data/batches/*.geojson` (schemas in `data/schema/`), plus `data/queue.csv` (19 starter cells around Rathcroghan, Brú na Bóinne, Tara, Carrowmore, Loughcrew and Dún Ailinne). The national 1 km ITM batch grid (`ITM_<E km>_<N km>`) is documented in `data/README.md`.
 - First batch: `rathcroghan-itm578-782-2026-12-29` (run `de25818d3db9`, contributor joe2far). 33 candidates; 12 of 13 SMR records within 50 m, 13 of 13 within 60 m (reproduces M3).
 - Tools: `anomaly run-cell`, `export-batch` (DB or `--from-csv`), `validate-data` and `build-smr-index`. `data/reference/smr_index.csv.gz` (about 1.4 MB, 140,429 records) makes the CI SMR score offline and deterministic.
 - CI: a new `data` job validates `data/` and writes the recall table to the job summary. The frontend job also runs `build:static`. All jobs are read-only.
 - Static UI: map, category/confidence/SMR filters, detail panel, coverage layers, first-visit disclaimer and About page. CONTRIBUTING.md and issue/PR templates are in place. LICENSE (MIT) and data/LICENSE (CC BY 4.0) are added.
-- Next (Joe): review the branch; decide when to go public and approve the first Pages deploy (OPS.md runbook). Deploys log: none yet.
+- Deploys log: 29 Dec 2026 — main 88f2f27 → gh-pages e28381a, approved by Joe.
 
 ## Blocked on Joe
 - **Tailte orthophoto licence.** No open Tailte ortho endpoint exists: the GeoHive INSPIRE view is access-limited, MapGenie needs credentials, and the GSI Tailte/Imagery folders need a token. A MapGenie/Tailte licence or credentials are needed to turn on real RGB. The client (WMS or ArcGIS export, basic auth or token) is built and tested; it only needs `ANOMALY_TAILTE_ORTHO_*` values in `.env`. Any cost needs Joe's approval.
 - **Label the 33 M3 candidates** (hit / miss / unknown) in the `label` column of `candidates.csv` in Drive App Portfolio > anomaly > `m3_claude_2026-12-29/` (image-card PDFs alongside; repo copy `docs/m3/candidates_claude_2026-12-29.csv`). The 16 Nov set was never labelled and is superseded.
-- **Review draft PR #6.** Merge only with Joe's explicit OK.
 
 ## Done
 - v1 scaffold (merged 22 Sep 2026, PR #1): FastAPI + SQLModel/SQLite backend (uv), React/Vite/MapLibre frontend, AOI tiling in EPSG:2157, cheap pre-filter, aggregation and ranking, Claude Code `/analyse` analyser (Anthropic API / Ollama optional), feedback (interesting / noise / maybe), source adapters for Tailte orthophoto, GSI LiDAR, OSi historic maps, LPS aerial, NI HER and SMR/NMS.
 - CI and clean install (merged to main, PR #4).
+- M3 trial and static site launched 29 Dec 2026 (PRs #6 and #7, main 88f2f27).
 - M2 real data (merged 1 Nov 2026, PR #5, 4c7d4cc): GSI LiDAR DTM, hillshade and LRM; NMS SMR download and real-schema loader; configurable Tailte client; network-free tests for all of it.
 
 ## Known gaps
@@ -41,7 +48,7 @@ Built, not deployed:
 - GSI open LiDAR coverage is patchy. The Rathcroghan mound itself and Tara have no open DTM; outside coverage the LiDAR layers fall back to stubs.
 - OSi historic, LPS aerial (NI) and NI HER are still stubs or fixtures; there is no NI LiDAR.
 - `richdem` can't be used: it pins numpy<2. The `lidar` extra uses scipy instead, with an OpenCV fallback.
-- Publishing is the static site (not deployed yet); map UI is MapLibre/OSM, not Google Maps (see Path).
+- Publishing is the static site (live since 29 Dec 2026); map UI is MapLibre/OSM, not Google Maps (see Path).
 - `make` isn't installed on the agent machine; the Makefile recipes were verified by running their commands directly.
 
 ## M1: Quality baseline (v1-local) — done
@@ -67,4 +74,4 @@ Built, not deployed:
 
 ## Later
 - More areas and sources (OSi historic maps, LPS aerial, NI HER).
-- Shareable outputs: now the static site (see above); going public needs Joe's approval. Joe decided on 29 Dec 2026 to publish exact points.
+- Shareable outputs: now the static site (see above), live since 29 Dec 2026; redeploys need Joe's approval. Joe decided on 29 Dec 2026 to publish exact points.
