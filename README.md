@@ -16,6 +16,17 @@ dumping, unusual geology.
 - **Default analyser:** the user's Claude Code subscription runs the inference
   via a `/analyse` slash command in this repo. No API keys needed.
 
+## Static published map
+
+The results are also published as a static GitHub Pages map, which has no
+backend and no AI token. Claude Code analyses 1 km grid cells offline. Each
+result becomes a batch file committed to `data/`, and anyone can contribute a
+batch from their own Claude plan through a PR (see
+[CONTRIBUTING.md](CONTRIBUTING.md), [data/README.md](data/README.md)). Build
+it with `cd frontend && npm run build:static`. Candidates are unverified,
+machine-generated features, not confirmed monuments. Code is MIT
+([LICENSE](LICENSE)) and data is CC BY 4.0 ([data/LICENSE](data/LICENSE)).
+
 ## Quick start
 
 ```bash

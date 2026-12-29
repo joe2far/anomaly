@@ -156,7 +156,12 @@ export function Map({
       });
     });
 
+    // Keep the canvas in step with layout changes (panel resize, viewport changes).
+    const ro = new ResizeObserver(() => m.resize());
+    ro.observe(containerRef.current);
+
     return () => {
+      ro.disconnect();
       m.remove();
       mapRef.current = null;
     };
@@ -322,7 +327,11 @@ export function Map({
 
   return (
     <div className="relative h-full w-full">
-      <div ref={containerRef} className="absolute inset-0" />
+      {/* MapLibre's `.maplibregl-map { position: relative }` would override `absolute`
+          on the container itself, so position a wrapper and let the map fill it. */}
+      <div className="absolute inset-0">
+        <div ref={containerRef} className="h-full w-full" />
+      </div>
 
       {/* Floating toolbar */}
       <div className="absolute top-3 left-14 flex gap-2 items-stretch">

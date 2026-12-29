@@ -3,7 +3,9 @@
 _Owner: Devsy (until breakout; future operating officer: oo-anomaly). Updated 1 Nov 2026. Names only — never put secrets in this file or in git._
 
 ## Status
-Local tool only (v1 is local-first by decision; v2 hosted backend jobs comes after v1 is proven, see ROADMAP.md). Not deployed. CI (GitHub Actions: backend ruff + pytest, frontend tsc + build) is on main since PR #4 was merged. M2 real data (GSI LiDAR, NMS SMR, configurable Tailte client) is on branch `feat/m2-real-data`, not yet merged.
+Local tool only (v1 is local-first by decision; v2 hosted backend jobs comes after v1 is proven, see ROADMAP.md). Not deployed. CI (GitHub Actions: backend ruff + pytest, frontend tsc + build) is on main since PR #4 was merged. M2 real data (GSI LiDAR, NMS SMR, configurable Tailte client) was merged to main on 1 Nov 2026 (PR #5, 4c7d4cc). M3 definitive trial (29 Dec 2026, Claude Code worker, run `de25818d3db9`: 12 of 13 SMR records within 50 m) is on draft PR #6; results and candidates to label are in `docs/m3/`.
+
+**Static site (29 Dec 2026, branch `feat/static-site`):** Anomaly can also be published as a static GitHub Pages map (`frontend/`, `npm run build:static`), with no backend, API or AI token. Its data is the committed files in `data/` (`manifest.json`, `batches/*.geojson`, `queue.csv`). Batches are produced offline with `anomaly export-batch` and checked by `anomaly validate-data`, which CI runs. Contributors follow CONTRIBUTING.md. **The site is NOT deployed and the repo is private.** Deploying or going public needs Joe's approval.
 
 ## Services
 | Service | Purpose | Status |
@@ -44,4 +46,42 @@ Every real source falls back to a watermarked stub with a logged warning when of
 Licences are tracked in LICENCES.md. Refresh SMR when NMS publishes updates (check quarterly once in use): rerun `make smr`. GSI tiles don't change often; delete `data/cache/gsi_lidar_tiles/` to force a re-download.
 
 ## Approval rules
-Joe approves: merges to main, any deploy or public sharing of findings, paid APIs or spend, and outreach (e.g. to archaeologists or NMS). Don't publish locations of possible unrecorded sites without Joe's sign-off.
+Joe approves: merges to main, any deploy or public sharing of findings, paid APIs or spend, and outreach (e.g. to archaeologists or NMS). Joe decided on 29 Dec 2026 to publish exact points for all candidates, including unrecorded ones, on the static site. Coordinates are not blurred, rounded or withheld. Going public (repo or site) still needs Joe's approval, and so does every push to `gh-pages`.
+
+**Commit identity rule:** every commit in this repo (main, branches and `gh-pages`) uses **Joe Farrell <1777210+joe2far@users.noreply.github.com>** as both author and committer. Never write a personal email address into the repo, in files or commit metadata. Contributors use their own GitHub `noreply` address.
+
+## Static site: GitHub Pages deploy runbook
+
+Target: https://joe2far.github.io/anomaly/ from repo `joe2far/anomaly`. **Not deployed yet; the repo is private.** The first deploy, and making the repo or site public, need Joe's explicit approval.
+
+**Setup (once, after approval).** Settings → Pages → Build and deployment → *Deploy from a branch*, branch `gh-pages`, path `/`. `gh-pages` is an orphan branch. It contains only the static build output (the contents of `frontend/dist-static/`, including `.nojekyll` and `data/`). Merging to main does **not** redeploy. There is no deploy workflow, and CI stays read-only (`permissions: contents: read`). **Every push to `gh-pages` needs Joe's approval.**
+
+**Deploy steps**
+1. Get Joe's approval for this specific deploy (what commit of main, what changed).
+2. Start from a clean, up-to-date main: `git checkout main && git pull --ff-only && git status` (must be clean).
+3. `cd frontend && npm ci`.
+4. Checks: `cd backend && uv sync --extra dev && uv run ruff check anomaly tests && uv run pytest -q && uv run anomaly validate-data`. Then `cd frontend && npx tsc -b --noEmit && npm run build`.
+5. Build: `cd frontend && npm run build:static` (output `frontend/dist-static/`, base `/anomaly/`; override with `BASE_PATH=/other/`). Check that `dist-static/index.html` references `/anomaly/assets/...`, and that `dist-static/.nojekyll` and `dist-static/data/manifest.json` exist.
+6. Prepare `gh-pages` in a temporary worktree and replace its contents:
+   ```bash
+   git fetch origin gh-pages || true
+   git worktree add /tmp/anomaly-gh-pages gh-pages \
+     || git worktree add --orphan -b gh-pages /tmp/anomaly-gh-pages   # first deploy only
+   cd /tmp/anomaly-gh-pages
+   git rm -rq --ignore-unmatch . && git clean -fdxq
+   cp -a <repo>/frontend/dist-static/. .
+   ```
+7. Secret scan of exactly what will be published: `gitleaks dir /tmp/anomaly-gh-pages --redact` (must report no leaks). Also `grep -rIl '@gmail\|@yahoo\|@outlook\|@hotmail' .` must find nothing.
+8. Commit with the project identity:
+   ```bash
+   git add -A
+   git -c user.name="Joe Farrell" -c user.email="1777210+joe2far@users.noreply.github.com" \
+     commit -m "Deploy static site from main <short-sha>"
+   ```
+9. Push: `git push origin gh-pages` (never `--force`).
+10. Wait for the Pages build: `gh api repos/joe2far/anomaly/pages/builds/latest --jq '.status,.commit'` until `built` with the new commit (`errored` means stop and investigate).
+11. Verify every published file byte for byte. For each file `f` in the worktree, run `curl -fsSL "https://joe2far.github.io/anomaly/$f" | cmp - "$f"`. Every file must match.
+12. Browser checks: the first-visit disclaimer shows and stays dismissed after a reload; the map loads OSM tiles and the candidates; filters (category, minimum confidence, SMR-matched/new) work; clicking a candidate opens the detail panel; the coverage layers toggle; the About page shows the disclaimer and attributions; there are no console errors.
+13. Record the deploy in ROADMAP.md (date, main commit, gh-pages commit, who approved), then remove the worktree: `git worktree remove /tmp/anomaly-gh-pages`.
+
+**Rollback.** In a `gh-pages` worktree, `git revert <bad commit>` (a new commit, same identity as step 8), push normally, then repeat steps 10–12. Never force-push `gh-pages`. Rollbacks also need Joe's approval, unless the deploy published something that must come down at once; in that case revert first and tell Joe immediately.

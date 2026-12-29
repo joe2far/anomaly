@@ -23,6 +23,10 @@ if TYPE_CHECKING:
 app = typer.Typer(no_args_is_help=True, help="Anomaly — Irish landscape anomaly detection.")
 console = Console()
 
+# Committed, published data (batches, manifest, queue) always lives in the repo's
+# data/ dir, independent of ANOMALY_DATA_DIR (which holds the local run DB).
+REPO_DATA_DIR = Path(__file__).resolve().parents[2] / "data"
+
 
 @app.command()
 def init() -> None:
@@ -150,6 +154,125 @@ def fetch_smr(
     size_mb = target.stat().st_size / 1e6
     console.print(f"[green]wrote[/] {target} ({n} records, {size_mb:.1f} MB)")
     console.print("Attribution: © National Monuments Service, Government of Ireland (CC BY 4.0)")
+
+
+@app.command("run-cell")
+def run_cell(
+    cell_ids: list[str] = typer.Argument(..., help="Grid cell id(s), e.g. ITM_578_782 (adjacent cells form one run)."),
+    label: str | None = typer.Option(None, help="Run label (default: the cell ids)."),
+) -> None:
+    """Create a run for whole 1 km grid cells (see data/README.md), ready for
+    `claude -p "/analyse <run_id>"`."""
+    import asyncio
+
+    from sqlmodel import Session
+
+    from anomaly.geo.crs import ITM, WGS84, project_geom
+    from anomaly.pipeline.runner import RunSpec, start_run
+    from anomaly.publish.grid import cells_envelope, parse_cell_id
+    from anomaly.publish.grid import itm_box as _box
+
+    cells = sorted({parse_cell_id(c) for c in cell_ids})
+    env = cells_envelope(cells)
+    if len(cells) != round((env[2] - env[0]) * (env[3] - env[1]) / 1e6):
+        raise typer.BadParameter("cells must form a filled rectangle")
+    aoi = project_geom(_box(env).segmentize(250.0), ITM, WGS84).__geo_interface__
+    init_db()
+    with Session(engine) as s:
+        run = asyncio.run(start_run(s, RunSpec(
+            label=label or " ".join(c.id for c in cells),
+            aoi_geojson={"type": "Polygon", "coordinates": aoi["coordinates"]},
+        )))
+        console.print(f"[green]run[/] {run.id} status={run.status.value} tiles={run.tile_count} "
+                      f"bbox_itm={[round(v, 2) for v in run.aoi_bbox_itm]}")
+        console.print(f'Next: from the repo root run  claude -p "/analyse {run.id}"')
+
+
+@app.command("export-batch")
+def export_batch_cmd(
+    run_id: str = typer.Argument(..., help="Completed run id (or a label for --from-csv)."),
+    batch_id: str = typer.Option(..., help="Batch id, e.g. rathcroghan-itm578-782-2026-12-29."),
+    contributor: str = typer.Option(..., help="Your GitHub handle or name. No email addresses."),
+    model: str | None = typer.Option(None, help="Model used by the analyser, if known."),
+    analyser_version: str | None = typer.Option(None, help="e.g. 'Claude Code 2.1.347'."),
+    area_name: str | None = typer.Option(None, help="Human-readable area name (default: run label)."),
+    date: str | None = typer.Option(None, help="Analysis date YYYY-MM-DD (default: from findings)."),
+    cells: str | None = typer.Option(None, help="Comma-separated cell ids (default: from run AOI)."),
+    data_sources: str = typer.Option("gsi_lidar,nms_smr", help="Comma-separated source ids."),
+    blind: bool | None = typer.Option(None, "--blind/--not-blind",
+                                      help="Whether nearby_smr was stripped before /analyse."),
+    notes: str = typer.Option("", help="Free-text notes (caveats, stub layers, gaps)."),
+    out_dir: Path | None = typer.Option(None, help="Data dir to write (default: <repo>/data)."),
+    db: Path | None = typer.Option(None, help="SQLite DB (default: settings.db_path)."),
+    from_csv: Path | None = typer.Option(None, help="Build from a candidates CSV instead of the DB."),
+    smr_index: Path | None = typer.Option(None, help="SMR index (default: <out-dir>/reference/smr_index.csv.gz)."),
+) -> None:
+    """Export a completed run as data/batches/<batch-id>.geojson and update
+    data/manifest.json and data/queue.csv."""
+    from anomaly.publish.export_batch import (
+        ExportError,
+        export,
+        load_run_from_csv,
+        load_run_from_db,
+    )
+    from anomaly.settings import settings
+
+    try:
+        run = (load_run_from_csv(from_csv, run_id) if from_csv
+               else load_run_from_db(db or settings.db_path, run_id))
+        path, batch = export(
+            run, out_dir or REPO_DATA_DIR, smr_index_path=smr_index,
+            batch_id=batch_id, contributor=contributor, model=model,
+            analyser_version=analyser_version, area_name=area_name, analysis_date=date,
+            cell_ids=[c for c in (cells or "").split(",") if c] or None,
+            data_sources=[s for s in data_sources.split(",") if s], blind=blind, notes=notes,
+        )
+    except ExportError as exc:
+        console.print(f"[red]export failed:[/] {exc}")
+        raise typer.Exit(1) from exc
+    b = batch["batch"]
+    console.print(f"[green]wrote[/] {path} ({b['candidate_count']} candidates, cells {', '.join(b['cells'])})")
+    r = b.get("smr_recall")
+    if r:
+        console.print(f"SMR recall: {r['within_50m']}/{r['smr_records']} within 50 m, "
+                      f"{r['within_60m']}/{r['smr_records']} within 60 m")
+    console.print("Next: uv run anomaly validate-data")
+
+
+@app.command("validate-data")
+def validate_data_cmd(
+    data_dir: Path | None = typer.Option(None, help="Data dir (default: <repo>/data)."),
+    smr_index: Path | None = typer.Option(None, help="SMR index (default: <data-dir>/reference/smr_index.csv.gz)."),
+    summary: Path | None = typer.Option(None, help="Append a markdown report here (e.g. $GITHUB_STEP_SUMMARY)."),
+    strict: bool = typer.Option(False, help="Treat warnings as errors."),
+) -> None:
+    """Validate data/ (schema, grid, Ireland, ids, overlaps, manifest, queue)
+    and score SMR recall per batch."""
+    from anomaly.publish.validate import markdown_summary, validate_data_dir
+
+    rep = validate_data_dir(data_dir or REPO_DATA_DIR, smr_index)
+    md = markdown_summary(rep)
+    if summary:
+        with open(summary, "a", encoding="utf-8") as fh:
+            fh.write(md)
+    typer.echo(md)  # plain stdout: no rich wrapping inside the markdown table
+    if rep.errors or (strict and rep.warnings):
+        raise typer.Exit(1)
+
+
+@app.command("build-smr-index")
+def build_smr_index(
+    smr_geojson: Path = typer.Argument(..., help="Full SMR GeoJSON from `anomaly fetch-smr`."),
+    out: Path | None = typer.Option(None, help="Default: <repo>/data/reference/smr_index.csv.gz"),
+) -> None:
+    """Build the compact committed SMR index (smrs, class, ITM E/N) used by
+    export-batch and validate-data."""
+    from anomaly.publish.smr_index import records_from_geojson, write_index
+
+    target = out or REPO_DATA_DIR / "reference" / "smr_index.csv.gz"
+    recs = records_from_geojson(smr_geojson)
+    write_index(recs, target)
+    console.print(f"[green]wrote[/] {target} ({len(recs)} records, {target.stat().st_size / 1e6:.2f} MB)")
 
 
 @app.command()

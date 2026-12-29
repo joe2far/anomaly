@@ -6,7 +6,11 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "dev:static": "vite --mode static",
+    "build:static": "tsc -b && vite build --mode static",
+    "preview:static": "vite preview --mode static",
+    "sync:data": "node scripts/static-data.mjs"
   },
   "dependencies": {
     "@tanstack/react-query": "^5.62.0",

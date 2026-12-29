@@ -1,6 +1,7 @@
 # LICENCES.md
 
-Anomaly itself is MIT-licensed (see LICENSE). The data sources it consults are
+Anomaly's code is MIT-licensed (see LICENSE, © Joe Farrell). The published
+candidate data in `data/` is CC BY 4.0 (see data/LICENSE). The data sources it consults are
 each governed by their own terms. **You are responsible for complying with them**
 when you wire up the real endpoints. The placeholder imagery shipped with v1
 is generated locally and carries no third-party terms.
@@ -50,6 +51,26 @@ source on every page. The `/api/attribution` endpoint returns the licence
 text and link for inclusion in exports. **Do not** ship UI builds that strip
 those attributions.
 
+## Published data (static site)
+
+The static GitHub Pages site publishes the committed files in `data/`
+(manifest, candidate batches, queue, schemas). They are licensed **CC BY 4.0**
+(`data/LICENSE`), matching the sources they are derived from:
+
+| Component | Licence | Attribution / notice |
+|---|---|---|
+| Candidate batches (`data/batches/*.geojson`), manifest, queue | CC BY 4.0 | "Anomaly contributors"; plus the GSI and NMS notices below |
+| GSI LiDAR (analysed imagery) | CC BY 4.0 | "Contains Irish Public Sector Data (Geological Survey Ireland) licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence." |
+| NMS SMR (nearest-record fields, recall, `data/reference/smr_index.csv.gz`) | CC BY 4.0 | "© National Monuments Service, Government of Ireland" |
+| OpenStreetMap raster tiles (base map, display only) | ODbL 1.0 | "© OpenStreetMap contributors" |
+| MapLibre GL JS (bundled in the site) | BSD-3-Clause | MapLibre contributors |
+
+Only batches made from open sources (GSI LiDAR, NMS SMR) are published. A run
+that used licensed Tailte orthophoto must not be published unless that licence
+allows it. Both the static site's footer and its About page show the
+attributions above. Joe decided on 29 Dec 2026 to publish exact candidate
+points, including unrecorded ones.
+
 ## Anomaly code
 
-The Python and TypeScript code in this repository is MIT licensed.
+The Python and TypeScript code in this repository is MIT licensed (LICENSE).
