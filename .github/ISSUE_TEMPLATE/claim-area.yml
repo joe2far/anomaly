@@ -1,0 +1,50 @@
+name: Claim an area
+description: Claim one or more 1 km grid cells to analyse with Claude Code and contribute as a batch.
+title: "Claim: ITM_XXX_YYY"
+labels: ["claim"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Pick `available` cells from `data/queue.csv` (grid explained in `data/README.md`) and check no open `claim` issue already covers them.
+        A claim lapses after 30 days without a pull request. **Do not include an email address anywhere.**
+  - type: input
+    id: cells
+    attributes:
+      label: Grid cell ids
+      description: Comma-separated, e.g. ITM_578_782, ITM_579_782. Adjacent cells can form one batch.
+      placeholder: ITM_578_782
+    validations:
+      required: true
+  - type: input
+    id: area
+    attributes:
+      label: Area name
+      placeholder: "Glenballythomas, Co. Roscommon"
+    validations:
+      required: true
+  - type: dropdown
+    id: analyser
+    attributes:
+      label: Analyser
+      options:
+        - claude_code (my own Claude plan, /analyse)
+        - other (explain below)
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Anything relevant, e.g. known LiDAR gaps or why this area is interesting.
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Confirmations
+      options:
+        - label: I will use only open sources (GSI LiDAR, NMS SMR) and my own Claude plan; no Google/Bing/Esri imagery.
+          required: true
+        - label: I will not visit, dig or metal-detect at any candidate, and I understand candidates are unverified.
+          required: true
+        - label: My contribution is CC BY 4.0 and contains no email addresses or personal data.
+          required: true

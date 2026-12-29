@@ -4,6 +4,11 @@ on:
   push:
   pull_request:
 
+# Read-only: CI never deploys or writes to the repo. GitHub Pages is published
+# by hand from the gh-pages branch (see OPS.md).
+permissions:
+  contents: read
+
 jobs:
   backend:
     runs-on: ubuntu-latest
@@ -23,6 +28,26 @@ jobs:
       - name: Tests (pytest)
         run: uv run pytest -q
 
+  # Validates the committed data in data/ (batches, manifest, queue) and scores
+  # SMR recall per batch against the committed SMR index
+  # (data/reference/smr_index.csv.gz), so it is offline and deterministic.
+  # The score table is written to the job summary for reviewers of data PRs.
+  data:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: uv sync --extra dev
+      - name: Validate data/ and score SMR recall
+        run: uv run anomaly validate-data --summary "$GITHUB_STEP_SUMMARY"
+
   frontend:
     runs-on: ubuntu-latest
     defaults:
@@ -39,5 +64,7 @@ jobs:
         run: npm ci
       - name: Type-check
         run: npx tsc -b --noEmit
-      - name: Build
+      - name: Build (local full-stack mode)
         run: npm run build
+      - name: Build (static GitHub Pages mode)
+        run: npm run build:static

@@ -1,0 +1,194 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://joe2far.github.io/anomaly/data/schema/batch.schema.json",
+  "title": "Anomaly candidate batch",
+  "description": "A GeoJSON FeatureCollection of machine-generated candidate features for one or more whole 1 km ITM grid cells. Batch metadata is the foreign member `batch`. See data/README.md.",
+  "type": "object",
+  "required": ["type", "batch", "features"],
+  "properties": {
+    "type": { "const": "FeatureCollection" },
+    "batch": { "$ref": "#/$defs/batch" },
+    "features": { "type": "array", "items": { "$ref": "#/$defs/candidate" } }
+  },
+  "$defs": {
+    "batchId": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{2,79}$" },
+    "cellId": { "type": "string", "pattern": "^ITM_[0-9]{3}_[0-9]{3}$" },
+    "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+    "contributor": {
+      "description": "GitHub handle or name. Never an email address.",
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9 ._'-]{0,79}$"
+    },
+    "bboxItm": {
+      "type": "array",
+      "items": { "type": "number", "minimum": 0, "maximum": 1500000 },
+      "minItems": 4,
+      "maxItems": 4
+    },
+    "bboxWgs84": {
+      "type": "array",
+      "prefixItems": [
+        { "type": "number", "minimum": -11.5, "maximum": -5.0 },
+        { "type": "number", "minimum": 51.0, "maximum": 56.0 },
+        { "type": "number", "minimum": -11.5, "maximum": -5.0 },
+        { "type": "number", "minimum": 51.0, "maximum": 56.0 }
+      ],
+      "minItems": 4,
+      "maxItems": 4
+    },
+    "nullableString": { "type": ["string", "null"] },
+    "recallSummary": {
+      "type": "object",
+      "required": ["smr_records", "within_50m", "within_60m", "recall_50m", "recall_60m"],
+      "properties": {
+        "smr_records": { "type": "integer", "minimum": 0 },
+        "within_50m": { "type": "integer", "minimum": 0 },
+        "within_60m": { "type": "integer", "minimum": 0 },
+        "recall_50m": { "type": ["number", "null"], "minimum": 0, "maximum": 1 },
+        "recall_60m": { "type": ["number", "null"], "minimum": 0, "maximum": 1 },
+        "records": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["smrs", "monument_class", "distance_m", "nearest_candidate"],
+            "properties": {
+              "smrs": { "type": "string" },
+              "monument_class": { "type": "string" },
+              "distance_m": { "type": ["number", "null"], "minimum": 0 },
+              "nearest_candidate": { "type": ["string", "null"] }
+            }
+          }
+        }
+      }
+    },
+    "tile": {
+      "type": "object",
+      "required": ["id"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "bbox_itm": { "oneOf": [{ "$ref": "#/$defs/bboxItm" }, { "type": "null" }] },
+        "status": { "type": ["string", "null"] },
+        "skipped": { "type": "boolean" },
+        "skip_reason": { "type": ["string", "null"] },
+        "candidate_count": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "dataSource": {
+      "type": "object",
+      "required": ["id", "name", "licence", "attribution"],
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "licence": { "type": "string" },
+        "attribution": { "type": "string" },
+        "role": { "type": "string" }
+      }
+    },
+    "batch": {
+      "type": "object",
+      "required": [
+        "schema_version", "id", "area_name", "crs", "bbox_itm", "bbox_wgs84", "cells", "tiles",
+        "analyser", "model", "analysis_date", "contributor", "method_version", "source_run",
+        "data_sources", "candidate_count"
+      ],
+      "properties": {
+        "schema_version": { "const": 1 },
+        "id": { "$ref": "#/$defs/batchId" },
+        "area_name": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "crs": { "const": "EPSG:2157" },
+        "bbox_itm": { "$ref": "#/$defs/bboxItm" },
+        "bbox_wgs84": { "$ref": "#/$defs/bboxWgs84" },
+        "grid": {
+          "type": "object",
+          "properties": {
+            "cell_size_m": { "const": 1000 },
+            "tile_size_m": { "type": "number" },
+            "tolerance_m": { "type": "number" }
+          }
+        },
+        "cells": { "type": "array", "items": { "$ref": "#/$defs/cellId" }, "minItems": 1, "uniqueItems": true },
+        "tiles": { "type": "array", "items": { "$ref": "#/$defs/tile" } },
+        "analyser": { "enum": ["claude_code", "api", "local"] },
+        "model": { "$ref": "#/$defs/nullableString" },
+        "analyser_version": { "$ref": "#/$defs/nullableString" },
+        "analysis_date": { "$ref": "#/$defs/date" },
+        "contributor": { "$ref": "#/$defs/contributor" },
+        "method_version": { "type": "string", "minLength": 1 },
+        "prompt_sha256": { "type": ["string", "null"], "pattern": "^[0-9a-f]{64}$" },
+        "source_run": {
+          "type": "object",
+          "required": ["run_id"],
+          "properties": {
+            "run_id": { "type": "string", "minLength": 1 },
+            "label": { "type": ["string", "null"] },
+            "aoi_bbox_itm": { "oneOf": [{ "$ref": "#/$defs/bboxItm" }, { "type": "null" }] },
+            "created_at": { "type": ["string", "null"] },
+            "exported_from": { "enum": ["sqlite", "csv"] }
+          }
+        },
+        "data_sources": { "type": "array", "items": { "$ref": "#/$defs/dataSource" }, "minItems": 1 },
+        "blind": { "type": ["boolean", "null"] },
+        "notes": { "type": "string" },
+        "candidate_count": { "type": "integer", "minimum": 0 },
+        "smr_recall": { "oneOf": [{ "$ref": "#/$defs/recallSummary" }, { "type": "null" }] }
+      }
+    },
+    "nearestSmr": {
+      "type": "object",
+      "required": ["smrs", "monument_class", "distance_m"],
+      "properties": {
+        "smrs": { "type": "string", "minLength": 1 },
+        "monument_class": { "type": "string" },
+        "distance_m": { "type": "number", "minimum": 0, "maximum": 60 }
+      }
+    },
+    "candidate": {
+      "type": "object",
+      "required": ["type", "id", "geometry", "properties"],
+      "properties": {
+        "type": { "const": "Feature" },
+        "id": { "type": "string" },
+        "geometry": {
+          "type": "object",
+          "required": ["type", "coordinates"],
+          "properties": {
+            "type": { "const": "Point" },
+            "coordinates": {
+              "type": "array",
+              "prefixItems": [
+                { "type": "number", "minimum": -11.5, "maximum": -5.0 },
+                { "type": "number", "minimum": 51.0, "maximum": 56.0 }
+              ],
+              "minItems": 2,
+              "maxItems": 2
+            }
+          }
+        },
+        "properties": {
+          "type": "object",
+          "required": [
+            "id", "batch_id", "itm_e", "itm_n", "category", "confidence", "description",
+            "rationale", "tile_stack_id", "nearest_smr", "smr_matched"
+          ],
+          "properties": {
+            "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{2,79}-C[0-9]{2,4}$" },
+            "batch_id": { "$ref": "#/$defs/batchId" },
+            "itm_e": { "type": "number", "minimum": 0, "maximum": 1500000 },
+            "itm_n": { "type": "number", "minimum": 0, "maximum": 1500000 },
+            "bbox_itm": { "oneOf": [{ "$ref": "#/$defs/bboxItm" }, { "type": "null" }] },
+            "category": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+            "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+            "score": { "type": ["number", "null"], "minimum": 0 },
+            "description": { "type": "string" },
+            "rationale": { "type": "string" },
+            "best_evidence": { "type": ["string", "null"] },
+            "tile_stack_id": { "type": "string" },
+            "source_finding_id": { "type": "string" },
+            "nearest_smr": { "oneOf": [{ "$ref": "#/$defs/nearestSmr" }, { "type": "null" }] },
+            "smr_matched": { "type": "boolean" }
+          }
+        }
+      }
+    }
+  }
+}

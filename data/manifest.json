@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "description": "Index of Anomaly candidate batches. See data/README.md.",
+  "licence": "CC BY 4.0 (see data/LICENSE)",
+  "grid": {
+    "crs": "EPSG:2157",
+    "cell_size_m": 1000,
+    "tile_size_m": 512,
+    "cell_id_format": "ITM_<easting km>_<northing km>"
+  },
+  "batches": [
+    {
+      "id": "rathcroghan-itm578-782-2026-12-29",
+      "file": "batches/rathcroghan-itm578-782-2026-12-29.geojson",
+      "area_name": "Rathcroghan / Glenballythomas, Co. Roscommon",
+      "bbox_itm": [
+        578000.0,
+        782000.0,
+        579000.0,
+        783000.0
+      ],
+      "bbox_wgs84": [
+        -8.333920971628197,
+        53.78710254042563,
+        -8.318674894413196,
+        53.7961299405791
+      ],
+      "cells": [
+        "ITM_578_782"
+      ],
+      "tiles": [
+        "5939f9025493",
+        "77c1a17a20f3",
+        "d30c7781089e",
+        "def43e82d4af"
+      ],
+      "analyser": "claude_code",
+      "model": null,
+      "analysis_date": "2026-12-29",
+      "contributor": "joe2far",
+      "method_version": "anomaly-tile-analysis/1",
+      "source_run_id": "de25818d3db9",
+      "candidate_count": 33,
+      "smr_recall": {
+        "smr_records": 13,
+        "within_50m": 12,
+        "within_60m": 13,
+        "recall_50m": 0.9231,
+        "recall_60m": 1.0
+      }
+    }
+  ]
+}

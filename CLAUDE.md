@@ -74,6 +74,10 @@ Why: Irish open datasets publish in ITM. Reprojecting everything to Web
 Mercator loses precision at Irish latitudes and complicates distance maths
 (we want metres for distance thresholds like dedup and SMR match).
 
+## Static site and published data (29 Dec 2026)
+
+The published product is a static GitHub Pages map (`cd frontend && npm run build:static`; it outputs `frontend/dist-static/` with base `/anomaly/`, which `BASE_PATH` overrides). It has no backend, no API and no AI token. Its only data is the committed `data/manifest.json`, `data/batches/*.geojson` and `data/queue.csv` (format, and the 1 km ITM batch grid `ITM_<E km>_<N km>`, in `data/README.md`). The workflow: `uv run anomaly run-cell <cell>`, then `claude -p "/analyse <run_id>"`, then ingest, then `uv run anomaly export-batch <run_id> --batch-id ... --contributor <handle>`, then `uv run anomaly validate-data` (CI runs it too), then a PR (CONTRIBUTING.md). The code is in `backend/anomaly/publish/`, and the static UI is in `frontend/src/static/`. Joe decided on 29 Dec 2026 to **publish exact points for all candidates**, including unrecorded ones: don't blur, round or withhold them. Never put email addresses in data, docs or commits (identity: OPS.md). The site is **not deployed** and the repo is private. Any `gh-pages` push or going public needs Joe's approval (runbook in OPS.md).
+
 ## Map UI
 
 The UI uses MapLibre GL with an OpenStreetMap raster base layer, not Google
@@ -81,7 +85,7 @@ Maps. Do not add Google/Bing/Esri imagery for analysis (rule 2).
 
 ## Tests
 
-`cd backend && uv run pytest` runs the suite; `uv run ruff check anomaly tests` is the lint. CI (`.github/workflows/ci.yml`, on main since PR #4) runs both, plus frontend `tsc` and `npm run build`. Tests use small fixture AOIs;
+`cd backend && uv run pytest` runs the suite; `uv run ruff check anomaly tests` is the lint. CI (`.github/workflows/ci.yml`, on main since PR #4) runs both, plus frontend `tsc`, `npm run build` and `npm run build:static`, and the `data` job (`anomaly validate-data`, with the SMR recall table in the job summary). Tests use small fixture AOIs;
 no network required. `tests/conftest.py` sets `settings.offline` and installs
 an httpx transport that refuses every request. Tests for real sources mock HTTP
 via `anomaly.datasources._http._transport`; never let a test hit the network.

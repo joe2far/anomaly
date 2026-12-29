@@ -6,7 +6,7 @@ _Owner: Devsy. Created 14 Oct 2026. Updated 29 Dec 2026. Update after every PR._
 - **v1 = local.** Joe runs anomaly on his own machine: draws a box (AOI) on the map UI, the app pulls down the data for that area, a local Claude Code instance (`/analyse`) analyses the tiles, and Joe reviews the anomalies it finds and publishes them. Goal: prove the solution end to end on one machine. Covers M1, M2 and M3 below.
 - **v2 = hosted.** Same map UI, but analysis runs as backend jobs on a job queue, with Claude Code (or an equivalent) as the backend worker. Starts only after v1 is proven; reuses the same GUI. Not started; milestone M4 below.
 - **Map UI, as built:** MapLibre GL with an OpenStreetMap raster base layer (`frontend/src/components/Map.tsx`), not Google Maps. **Open item:** if Joe expects Google Maps as the base map, that needs a decision. CLAUDE.md rule 2 forbids Google/Bing/Esri imagery for analysis (ToS), so analysis imagery stays Tailte/GSI regardless; Google would only ever be a display base layer, and its terms would need checking first.
-- **"Publish":** no publish step exists in the code yet (findings are reviewed in the UI with interesting/noise/maybe labels). Needs defining in v1; remains subject to Joe's sign-off on sharing locations.
+- **"Publish" (defined 29 Dec 2026): a static GitHub Pages map.** It needs no AI token and no hosted API. Claude Code analyses 1 km ITM grid cells in batches offline (`anomaly run-cell`, then `claude -p "/analyse <run_id>"`). `anomaly export-batch` turns each completed run into `data/batches/<id>.geojson` plus `data/manifest.json` and `data/queue.csv`. These files are committed to git and the static site (`npm run build:static`) reads them. Others contribute the same way on their own Claude plan, through PRs that CI validates (`anomaly validate-data`, with an SMR recall score). **Joe decided (29 Dec 2026) to publish exact points for all candidates, including unrecorded ones.** The site is not deployed and the repo is private. Deploying or going public needs Joe's approval (runbook in OPS.md).
 
 ## Current state (29 Dec 2026)
 CI (GitHub Actions: ruff + pytest, frontend tsc + build) and the clean-install fix were merged to main in PR #4. **M2 real data was merged to main on 1 Nov 2026 (PR #5, merge commit 4c7d4cc).** **M3 definitive trial run 29 Dec 2026** with Claude Code as the worker (run `de25818d3db9`, blind, LiDAR-only) on branch `feat/m3-trial`, draft PR #6 (see `docs/m3/M3_TRIAL.md`): 4 tiles, 33 candidate anomalies, **12 of 13 SMR records have a candidate within 50 m (13 of 13 within 60 m); 7 of 8 distinct monuments within 50 m (8 of 8 within 60 m).** 8 candidates lie within 50 m of a record; the other 25 need labels, so precision is unknown. This supersedes the 16 Nov interim (9 of 13, worker not Claude Code). Joe approved finishing v1 privately on 28 Dec 2026; the repo stays private.
@@ -16,6 +16,15 @@ CI (GitHub Actions: ruff + pytest, frontend tsc + build) and the clean-install f
 - NMS SMR (open, CC BY 4.0): `make smr` downloads located records (`--bbox` for just an AOI; 13 in the trial AOI).
 
 **RGB orthophoto is still a stub**, because Tailte orthophotography is licensed (see Blocked on Joe). The analyser is effectively LiDAR-only until Tailte is licensed.
+
+## Static site (branch `feat/static-site`, 29 Dec 2026)
+Built, not deployed:
+- Data format: `data/manifest.json` and `data/batches/*.geojson` (schemas in `data/schema/`), plus `data/queue.csv` (19 starter cells around Rathcroghan, Brú na Bóinne, Tara, Carrowmore, Loughcrew and Dún Ailinne). The national 1 km ITM batch grid (`ITM_<E km>_<N km>`) is documented in `data/README.md`.
+- First batch: `rathcroghan-itm578-782-2026-12-29` (run `de25818d3db9`, contributor joe2far). 33 candidates; 12 of 13 SMR records within 50 m, 13 of 13 within 60 m (reproduces M3).
+- Tools: `anomaly run-cell`, `export-batch` (DB or `--from-csv`), `validate-data` and `build-smr-index`. `data/reference/smr_index.csv.gz` (about 1.4 MB, 140,429 records) makes the CI SMR score offline and deterministic.
+- CI: a new `data` job validates `data/` and writes the recall table to the job summary. The frontend job also runs `build:static`. All jobs are read-only.
+- Static UI: map, category/confidence/SMR filters, detail panel, coverage layers, first-visit disclaimer and About page. CONTRIBUTING.md and issue/PR templates are in place. LICENSE (MIT) and data/LICENSE (CC BY 4.0) are added.
+- Next (Joe): review the branch; decide when to go public and approve the first Pages deploy (OPS.md runbook). Deploys log: none yet.
 
 ## Blocked on Joe
 - **Tailte orthophoto licence.** No open Tailte ortho endpoint exists: the GeoHive INSPIRE view is access-limited, MapGenie needs credentials, and the GSI Tailte/Imagery folders need a token. A MapGenie/Tailte licence or credentials are needed to turn on real RGB. The client (WMS or ArcGIS export, basic auth or token) is built and tested; it only needs `ANOMALY_TAILTE_ORTHO_*` values in `.env`. Any cost needs Joe's approval.
@@ -32,7 +41,7 @@ CI (GitHub Actions: ruff + pytest, frontend tsc + build) and the clean-install f
 - GSI open LiDAR coverage is patchy. The Rathcroghan mound itself and Tara have no open DTM; outside coverage the LiDAR layers fall back to stubs.
 - OSi historic, LPS aerial (NI) and NI HER are still stubs or fixtures; there is no NI LiDAR.
 - `richdem` can't be used: it pins numpy<2. The `lidar` extra uses scipy instead, with an OpenCV fallback.
-- No publish step; map UI is MapLibre/OSM, not Google Maps (see Path).
+- Publishing is the static site (not deployed yet); map UI is MapLibre/OSM, not Google Maps (see Path).
 - `make` isn't installed on the agent machine; the Makefile recipes were verified by running their commands directly.
 
 ## M1: Quality baseline (v1-local) — done
@@ -58,4 +67,4 @@ CI (GitHub Actions: ruff + pytest, frontend tsc + build) and the clean-install f
 
 ## Later
 - More areas and sources (OSi historic maps, LPS aerial, NI HER).
-- Shareable outputs for others interested in Irish archaeology (needs Joe's approval; mind data licences and sensitive-site locations).
+- Shareable outputs: now the static site (see above); going public needs Joe's approval. Joe decided on 29 Dec 2026 to publish exact points.
