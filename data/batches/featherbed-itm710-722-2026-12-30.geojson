@@ -1,0 +1,1545 @@
+{
+  "type": "FeatureCollection",
+  "batch": {
+    "schema_version": 1,
+    "id": "featherbed-itm710-722-2026-12-30",
+    "area_name": "Featherbed Forest / Glenasmole northern fringe, Dublin Mountains, Co. Dublin",
+    "crs": "EPSG:2157",
+    "bbox_itm": [
+      710000.0,
+      722000.0,
+      715000.0,
+      724000.0
+    ],
+    "bbox_wgs84": [
+      -6.352169209451308,
+      53.23591866935156,
+      -6.276582195417147,
+      53.25494406575613
+    ],
+    "grid": {
+      "cell_size_m": 1000,
+      "tile_size_m": 512,
+      "tolerance_m": 10.0
+    },
+    "cells": [
+      "ITM_710_722",
+      "ITM_711_722",
+      "ITM_712_722",
+      "ITM_713_722",
+      "ITM_714_722",
+      "ITM_710_723",
+      "ITM_711_723",
+      "ITM_712_723",
+      "ITM_713_723",
+      "ITM_714_723"
+    ],
+    "tiles": [
+      {
+        "id": "04a158550cf1",
+        "bbox_itm": [
+          713071.9999999999,
+          722511.9999999997,
+          713583.9999999999,
+          723023.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "16cba281039d",
+        "bbox_itm": [
+          709999.9999999999,
+          722511.9999999997,
+          710511.9999999999,
+          723023.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 3
+      },
+      {
+        "id": "182d4b8417ec",
+        "bbox_itm": [
+          713583.9999999999,
+          722511.9999999997,
+          714095.9999999999,
+          723023.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 1
+      },
+      {
+        "id": "1a4c9b22af2b",
+        "bbox_itm": [
+          709999.9999999999,
+          723023.9999999997,
+          710511.9999999999,
+          723535.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 2
+      },
+      {
+        "id": "24d48d47990e",
+        "bbox_itm": [
+          709999.9999999999,
+          723535.9999999997,
+          710511.9999999999,
+          724000.0000000015
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 3
+      },
+      {
+        "id": "2a682c475e83",
+        "bbox_itm": [
+          712559.9999999999,
+          722511.9999999997,
+          713071.9999999999,
+          723023.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "3c7f79d79ea0",
+        "bbox_itm": [
+          711023.9999999999,
+          722511.9999999997,
+          711535.9999999999,
+          723023.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 1
+      },
+      {
+        "id": "4037db506191",
+        "bbox_itm": [
+          713583.9999999999,
+          723023.9999999997,
+          714095.9999999999,
+          723535.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 1
+      },
+      {
+        "id": "4294c69886d6",
+        "bbox_itm": [
+          714095.9999999999,
+          722511.9999999997,
+          714607.9999999999,
+          723023.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "4dfddab7b977",
+        "bbox_itm": [
+          713071.9999999999,
+          723023.9999999997,
+          713583.9999999999,
+          723535.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 1
+      },
+      {
+        "id": "5a7ef7db6ee0",
+        "bbox_itm": [
+          711023.9999999999,
+          723023.9999999997,
+          711535.9999999999,
+          723535.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "5d2361a0f887",
+        "bbox_itm": [
+          712047.9999999999,
+          722511.9999999997,
+          712559.9999999999,
+          723023.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "665fb90b5418",
+        "bbox_itm": [
+          712559.9999999999,
+          723535.9999999997,
+          713071.9999999999,
+          724000.0000000015
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 2
+      },
+      {
+        "id": "70dbf2faa648",
+        "bbox_itm": [
+          714095.9999999999,
+          723535.9999999997,
+          714607.9999999999,
+          724000.0000000015
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "7223fe792d21",
+        "bbox_itm": [
+          710511.9999999999,
+          723023.9999999997,
+          711023.9999999999,
+          723535.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "77402e07d7c6",
+        "bbox_itm": [
+          713071.9999999999,
+          721999.9999999997,
+          713583.9999999999,
+          722511.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "7c1690679d49",
+        "bbox_itm": [
+          712047.9999999999,
+          723023.9999999997,
+          712559.9999999999,
+          723535.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "7de234bc8c96",
+        "bbox_itm": [
+          711535.9999999999,
+          722511.9999999997,
+          712047.9999999999,
+          723023.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "7fbb1ad0a9f5",
+        "bbox_itm": [
+          712559.9999999999,
+          721999.9999999997,
+          713071.9999999999,
+          722511.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 1
+      },
+      {
+        "id": "8142cd2ecf03",
+        "bbox_itm": [
+          714607.9999999999,
+          722511.9999999997,
+          715000.0,
+          723023.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "81fbcfbfc071",
+        "bbox_itm": [
+          711023.9999999999,
+          723535.9999999997,
+          711535.9999999999,
+          724000.0000000015
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 1
+      },
+      {
+        "id": "8a6e25dacc8d",
+        "bbox_itm": [
+          714095.9999999999,
+          723023.9999999997,
+          714607.9999999999,
+          723535.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "8b9e51935e93",
+        "bbox_itm": [
+          710511.9999999999,
+          722511.9999999997,
+          711023.9999999999,
+          723023.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "8c489dd9cd27",
+        "bbox_itm": [
+          713583.9999999999,
+          723535.9999999997,
+          714095.9999999999,
+          724000.0000000015
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "8f0ad67eb5f0",
+        "bbox_itm": [
+          711535.9999999999,
+          723023.9999999997,
+          712047.9999999999,
+          723535.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "93245e677bd6",
+        "bbox_itm": [
+          714607.9999999999,
+          723535.9999999997,
+          715000.0,
+          724000.0000000015
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 1
+      },
+      {
+        "id": "951ceefab99b",
+        "bbox_itm": [
+          713071.9999999999,
+          723535.9999999997,
+          713583.9999999999,
+          724000.0000000015
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 2
+      },
+      {
+        "id": "9a30c8efc787",
+        "bbox_itm": [
+          714607.9999999999,
+          723023.9999999997,
+          715000.0,
+          723535.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 2
+      },
+      {
+        "id": "a4937eea31a5",
+        "bbox_itm": [
+          714607.9999999999,
+          721999.9999999997,
+          715000.0,
+          722511.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "ac8657506dba",
+        "bbox_itm": [
+          711023.9999999999,
+          721999.9999999997,
+          711535.9999999999,
+          722511.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "ae6c60249f35",
+        "bbox_itm": [
+          714095.9999999999,
+          721999.9999999997,
+          714607.9999999999,
+          722511.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "b92fe55056a8",
+        "bbox_itm": [
+          712559.9999999999,
+          723023.9999999997,
+          713071.9999999999,
+          723535.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 2
+      },
+      {
+        "id": "bb64676e4fdb",
+        "bbox_itm": [
+          711535.9999999999,
+          723535.9999999997,
+          712047.9999999999,
+          724000.0000000015
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "c698c6f34b0b",
+        "bbox_itm": [
+          710511.9999999999,
+          721999.9999999997,
+          711023.9999999999,
+          722511.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "cc48830bfba5",
+        "bbox_itm": [
+          713583.9999999999,
+          721999.9999999997,
+          714095.9999999999,
+          722511.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "e1e5d58ce452",
+        "bbox_itm": [
+          712047.9999999999,
+          723535.9999999997,
+          712559.9999999999,
+          724000.0000000015
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "f167952cae89",
+        "bbox_itm": [
+          709999.9999999999,
+          721999.9999999997,
+          710511.9999999999,
+          722511.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "f16fbbbf7874",
+        "bbox_itm": [
+          711535.9999999999,
+          721999.9999999997,
+          712047.9999999999,
+          722511.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "f5ecdd377ce3",
+        "bbox_itm": [
+          712047.9999999999,
+          721999.9999999997,
+          712559.9999999999,
+          722511.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "fb972e1b893a",
+        "bbox_itm": [
+          710511.9999999999,
+          723535.9999999997,
+          711023.9999999999,
+          724000.0000000015
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      }
+    ],
+    "analyser": "claude_code",
+    "model": null,
+    "analyser_version": "Claude Code 2.1.347",
+    "analysis_date": "2026-12-30",
+    "contributor": "joe2far",
+    "method_version": "anomaly-tile-analysis/1",
+    "prompt_sha256": "6d5efeec626b73d54cc214768922f65f681a4926f96215ff899addc4d9e87db1",
+    "source_run": {
+      "run_id": "b31fbd4f5ac9",
+      "label": "Featherbed Forest / Glenasmole fringe, Dublin",
+      "aoi_bbox_itm": [
+        709999.9999999999,
+        721999.9999999997,
+        715000.0,
+        724000.0000000015
+      ],
+      "created_at": "2026-12-30 18:49:39.895890",
+      "exported_from": "sqlite"
+    },
+    "data_sources": [
+      {
+        "id": "gsi_lidar",
+        "name": "Geological Survey Ireland LiDAR DTM (multi-azimuth hillshade and local relief model, computed locally)",
+        "licence": "CC BY 4.0",
+        "attribution": "Contains Irish Public Sector Data (Geological Survey Ireland) licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence.",
+        "role": "imagery analysed"
+      },
+      {
+        "id": "opw_nasc_lidar",
+        "name": "Office of Public Works NASC 2 m LiDAR DTM, distributed by Geological Survey Ireland",
+        "licence": "CC BY 4.0",
+        "attribution": "Copyright Government of Ireland. LiDAR DTM created for the Office of Public Works, distributed by Geological Survey Ireland, licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).",
+        "role": "imagery analysed"
+      },
+      {
+        "id": "nms_smr",
+        "name": "National Monuments Service Sites and Monuments Record (Archaeological Survey of Ireland)",
+        "licence": "CC BY 4.0",
+        "attribution": "© National Monuments Service, Government of Ireland",
+        "role": "scoring only (nearest record, SMR recall)"
+      }
+    ],
+    "blind": true,
+    "notes": "Blind run (nearby_smr stripped). LiDAR is 2 m OPW NASC DTM via the GSI LiDAR coverage layer; the southern part of the block has no open LiDAR and those tiles are STUB or partly no-data. RGB is a watermarked stub everywhere, so evidence is hillshade and LRM only. Operator review after analysis: 15 of 38 raw candidates rejected (quarries, landslips, forestry ploughing/compartments, modern tracks and farm structures, indistinct traces) and 4 downgraded; best_evidence set to combined for 19 kept candidates visible in both hillshade and LRM (the run prompt had wrongly forbidden combined). Candidates are unverified AI analysis of public data.",
+    "candidate_count": 23,
+    "smr_recall": {
+      "smr_records": 27,
+      "within_50m": 4,
+      "within_60m": 4,
+      "recall_50m": 0.1481,
+      "recall_60m": 0.1481,
+      "records": [
+        {
+          "smrs": "DU025-001001",
+          "monument_class": "Megalithic tomb - passage tomb",
+          "distance_m": 14.0,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C01"
+        },
+        {
+          "smrs": "DU025-001002",
+          "monument_class": "Megalithic tomb - passage tomb",
+          "distance_m": 22.1,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C01"
+        },
+        {
+          "smrs": "DU025-001003",
+          "monument_class": "House - 18th/19th century",
+          "distance_m": 11.9,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C01"
+        },
+        {
+          "smrs": "DU025-004",
+          "monument_class": "Cist",
+          "distance_m": 36.9,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C05"
+        },
+        {
+          "smrs": "DU025-005",
+          "monument_class": "Megalithic tomb - unclassified",
+          "distance_m": 338.7,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C21"
+        },
+        {
+          "smrs": "DU025-006",
+          "monument_class": "Megalithic tomb - portal tomb",
+          "distance_m": 321.4,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C20"
+        },
+        {
+          "smrs": "DU025-019001",
+          "monument_class": "Cairn - burial cairn",
+          "distance_m": 760.5,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C14"
+        },
+        {
+          "smrs": "DU025-019002",
+          "monument_class": "Cairn - unclassified",
+          "distance_m": 760.0,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C14"
+        },
+        {
+          "smrs": "DU025-019003",
+          "monument_class": "Cairn - unclassified",
+          "distance_m": 763.9,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C14"
+        },
+        {
+          "smrs": "DU025-019004",
+          "monument_class": "Cairn - unclassified",
+          "distance_m": 764.8,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C14"
+        },
+        {
+          "smrs": "DU025-019005",
+          "monument_class": "Cairn - unclassified",
+          "distance_m": 760.5,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C14"
+        },
+        {
+          "smrs": "DU025-019006",
+          "monument_class": "Cairn - unclassified",
+          "distance_m": 757.1,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C14"
+        },
+        {
+          "smrs": "DU025-019007",
+          "monument_class": "Cairn - unclassified",
+          "distance_m": 755.2,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C14"
+        },
+        {
+          "smrs": "DU025-019008",
+          "monument_class": "Cairn - unclassified",
+          "distance_m": 763.0,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C14"
+        },
+        {
+          "smrs": "DU025-019009",
+          "monument_class": "Habitation site",
+          "distance_m": 766.2,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C14"
+        },
+        {
+          "smrs": "DU025-019010",
+          "monument_class": "Habitation site",
+          "distance_m": 769.4,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C14"
+        },
+        {
+          "smrs": "DU025-019011",
+          "monument_class": "Habitation site",
+          "distance_m": 769.4,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C14"
+        },
+        {
+          "smrs": "DU025-019012",
+          "monument_class": "Habitation site",
+          "distance_m": 765.4,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C14"
+        },
+        {
+          "smrs": "DU025-019013",
+          "monument_class": "Habitation site",
+          "distance_m": 759.4,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C14"
+        },
+        {
+          "smrs": "DU025-019014",
+          "monument_class": "Habitation site",
+          "distance_m": 755.4,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C14"
+        },
+        {
+          "smrs": "DU025-020001",
+          "monument_class": "Enclosure",
+          "distance_m": 540.3,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C14"
+        },
+        {
+          "smrs": "DU025-020002",
+          "monument_class": "Enclosure",
+          "distance_m": 541.1,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C14"
+        },
+        {
+          "smrs": "DU025-021001",
+          "monument_class": "Standing stone",
+          "distance_m": 393.6,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C01"
+        },
+        {
+          "smrs": "DU025-021002",
+          "monument_class": "Enclosure",
+          "distance_m": 392.4,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C01"
+        },
+        {
+          "smrs": "DU025-022",
+          "monument_class": "Megalithic tomb - wedge tomb",
+          "distance_m": 583.3,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C03"
+        },
+        {
+          "smrs": "DU025-023001",
+          "monument_class": "Cairn - burial cairn",
+          "distance_m": 830.8,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C06"
+        },
+        {
+          "smrs": "DU025-023002",
+          "monument_class": "Inscribed stone",
+          "distance_m": 844.6,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C06"
+        }
+      ]
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "featherbed-itm710-722-2026-12-30-C01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.330108390021169,
+          53.25180788647672
+        ]
+      },
+      "properties": {
+        "id": "featherbed-itm710-722-2026-12-30-C01",
+        "batch_id": "featherbed-itm710-722-2026-12-30",
+        "itm_e": 711433.9999999999,
+        "itm_n": 723684.1718750002,
+        "bbox_itm": [
+          711403.9999999999,
+          723662.8750000001,
+          711463.9999999999,
+          723705.4687500003
+        ],
+        "category": "barrow",
+        "confidence": 0.4,
+        "score": 0.418,
+        "description": "Pair or trio of small conjoined rings, each ~15-20 m.",
+        "rationale": "Distinct small rings in the hillshade; in the LRM there is a positive ring with a negative centre. They are too large for feed rings. Possibly ring barrows or hut circles, but could be modern.",
+        "best_evidence": "combined",
+        "tile_stack_id": "81fbcfbfc071",
+        "source_finding_id": "eeefd4d4995f",
+        "nearest_smr": {
+          "smrs": "DU025-001003",
+          "monument_class": "House - 18th/19th century",
+          "distance_m": 11.9
+        },
+        "smr_matched": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "featherbed-itm710-722-2026-12-30-C02",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.280710199249238,
+          53.248807544318225
+        ]
+      },
+      "properties": {
+        "id": "featherbed-itm710-722-2026-12-30-C02",
+        "batch_id": "featherbed-itm710-722-2026-12-30",
+        "itm_e": 714738.1562499999,
+        "itm_n": 723428.4999999997,
+        "bbox_itm": [
+          714711.3593749999,
+          723400.9999999997,
+          714764.9531249999,
+          723455.9999999997
+        ],
+        "category": "enclosure",
+        "confidence": 0.35,
+        "score": 0.3657,
+        "description": "Sub-circular feature (~40 m) with a raised rim and a hollow interior beside the stream.",
+        "rationale": "A knoll with a dark interior shows in the hillshade; in the LRM there is a positive arc around a negative centre. It is shaped like a small enclosure or ringfort, but could be a natural knoll by the stream.",
+        "best_evidence": "combined",
+        "tile_stack_id": "9a30c8efc787",
+        "source_finding_id": "e5338aecdf1e",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "featherbed-itm710-722-2026-12-30-C03",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.308399363984518,
+          53.24897903715803
+        ]
+      },
+      "properties": {
+        "id": "featherbed-itm710-722-2026-12-30-C03",
+        "batch_id": "featherbed-itm710-722-2026-12-30",
+        "itm_e": 712889.9999999999,
+        "itm_n": 723403.4999999997,
+        "bbox_itm": [
+          712759.9999999999,
+          723295.9999999997,
+          713019.9999999999,
+          723510.9999999997
+        ],
+        "category": "structure",
+        "confidence": 0.35,
+        "score": 0.2695,
+        "description": "Cluster of small rectilinear and curvilinear enclosures and platforms around a crossroads.",
+        "rationale": "Several small banked plots, a rectangular feature and irregular curvilinear enclosures are crisp in the hillshade and echoed in the LRM. Could be a deserted farmstead or clachan, or a group of old farm buildings.",
+        "best_evidence": "combined",
+        "tile_stack_id": "b92fe55056a8",
+        "source_finding_id": "9541e27c8d5d",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "featherbed-itm710-722-2026-12-30-C04",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.3451214841707495,
+          53.24976419948224
+        ]
+      },
+      "properties": {
+        "id": "featherbed-itm710-722-2026-12-30-C04",
+        "batch_id": "featherbed-itm710-722-2026-12-30",
+        "itm_e": 710437.4999999999,
+        "itm_n": 723433.4999999997,
+        "bbox_itm": [
+          710404.9999999999,
+          723405.9999999997,
+          710469.9999999999,
+          723460.9999999997
+        ],
+        "category": "enclosure",
+        "confidence": 0.25,
+        "score": 0.2612,
+        "description": "Small rounded mound with a central hollow, ~45 m.",
+        "rationale": "Rounded raised feature with an internal depression in the hillshade, next to the road. Could be a small enclosure, spoil or a pond.",
+        "best_evidence": "combined",
+        "tile_stack_id": "1a4c9b22af2b",
+        "source_finding_id": "a2282cde3964",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "featherbed-itm710-722-2026-12-30-C05",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.299485576935084,
+          53.2519328977879
+        ]
+      },
+      "properties": {
+        "id": "featherbed-itm710-722-2026-12-30-C05",
+        "batch_id": "featherbed-itm710-722-2026-12-30",
+        "itm_e": 713476.9999999999,
+        "itm_n": 723746.2500000005,
+        "bbox_itm": [
+          713451.9999999999,
+          723723.5937500003,
+          713501.9999999999,
+          723768.9062500006
+        ],
+        "category": "enclosure",
+        "confidence": 0.25,
+        "score": 0.2612,
+        "description": "Small curved feature with a ring-like LRM signature.",
+        "rationale": "Curved shadow in the hillshade; in the LRM there is a positive arc around a negative centre. Next to farm tracks.",
+        "best_evidence": "combined",
+        "tile_stack_id": "951ceefab99b",
+        "source_finding_id": "5e8eb54ad496",
+        "nearest_smr": {
+          "smrs": "DU025-004",
+          "monument_class": "Cist",
+          "distance_m": 36.9
+        },
+        "smr_matched": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "featherbed-itm710-722-2026-12-30-C06",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.279100139717295,
+          53.24604289967186
+        ]
+      },
+      "properties": {
+        "id": "featherbed-itm710-722-2026-12-30-C06",
+        "batch_id": "featherbed-itm710-722-2026-12-30",
+        "itm_e": 714853.0,
+        "itm_n": 723123.4999999997,
+        "bbox_itm": [
+          714818.546875,
+          723090.9999999997,
+          714887.453125,
+          723155.9999999997
+        ],
+        "category": "enclosure",
+        "confidence": 0.25,
+        "score": 0.2612,
+        "description": "Oval curvilinear outline, ~70 m, S of the road.",
+        "rationale": "Oval line in both the hillshade and the LRM near a road junction. Possibly an old enclosure or paddock.",
+        "best_evidence": "combined",
+        "tile_stack_id": "9a30c8efc787",
+        "source_finding_id": "39a94f6b1620",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "featherbed-itm710-722-2026-12-30-C07",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.294165622553743,
+          53.24457868148558
+        ]
+      },
+      "properties": {
+        "id": "featherbed-itm710-722-2026-12-30-C07",
+        "batch_id": "featherbed-itm710-722-2026-12-30",
+        "itm_e": 713851.4999999999,
+        "itm_n": 722936.4999999997,
+        "bbox_itm": [
+          713833.9999999999,
+          722918.9999999997,
+          713868.9999999999,
+          722953.9999999997
+        ],
+        "category": "ground_impression",
+        "confidence": 0.3,
+        "score": 0.2475,
+        "description": "Small circular pit (~20 m) with a slight rim on open slope.",
+        "rationale": "Clear round depression in the hillshade; in the LRM it is a blue blob ringed in red, away from tracks. Possibly an extraction pit, a shooting butt or similar.",
+        "best_evidence": "combined",
+        "tile_stack_id": "182d4b8417ec",
+        "source_finding_id": "c3bce0ff2aba",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "featherbed-itm710-722-2026-12-30-C08",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.300497279805912,
+          53.253820803034685
+        ]
+      },
+      "properties": {
+        "id": "featherbed-itm710-722-2026-12-30-C08",
+        "batch_id": "featherbed-itm710-722-2026-12-30",
+        "itm_e": 713404.4999999999,
+        "itm_n": 723954.6875000014,
+        "bbox_itm": [
+          713376.9999999999,
+          723922.9687500012,
+          713431.9999999999,
+          723986.4062500015
+        ],
+        "category": "enclosure",
+        "confidence": 0.25,
+        "score": 0.2375,
+        "description": "Teardrop-shaped oval ring in the LRM.",
+        "rationale": "Positive oval ring with a negative interior in the LRM; very faint in the hillshade.",
+        "best_evidence": "lrm",
+        "tile_stack_id": "951ceefab99b",
+        "source_finding_id": "7e1a783d455c",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "featherbed-itm710-722-2026-12-30-C09",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.347029437122141,
+          53.249835615161174
+        ]
+      },
+      "properties": {
+        "id": "featherbed-itm710-722-2026-12-30-C09",
+        "batch_id": "featherbed-itm710-722-2026-12-30",
+        "itm_e": 710309.9999999999,
+        "itm_n": 723438.4999999997,
+        "bbox_itm": [
+          710219.9999999999,
+          723360.9999999997,
+          710399.9999999999,
+          723515.9999999997
+        ],
+        "category": "structure",
+        "confidence": 0.3,
+        "score": 0.231,
+        "description": "Several small rectangular raised platforms near a road.",
+        "rationale": "Three or four crisp rectangular platforms or hollows in the hillshade, with matching LRM highlights. Could be house platforms or old farm buildings. Modern sheds are also possible.",
+        "best_evidence": "combined",
+        "tile_stack_id": "1a4c9b22af2b",
+        "source_finding_id": "3b2282ae02ab",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "featherbed-itm710-722-2026-12-30-C10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.348781585858351,
+          53.24422434104367
+        ]
+      },
+      "properties": {
+        "id": "featherbed-itm710-722-2026-12-30-C10",
+        "batch_id": "featherbed-itm710-722-2026-12-30",
+        "itm_e": 710207.4999999999,
+        "itm_n": 722811.4999999997,
+        "bbox_itm": [
+          710149.9999999999,
+          722763.9999999997,
+          710264.9999999999,
+          722858.9999999997
+        ],
+        "category": "earthwork",
+        "confidence": 0.2,
+        "score": 0.198,
+        "description": "Elongated linear hollow between parallel banks, running SW-NE.",
+        "rationale": "Paired banks with a sunken centre in both layers; it doesn't line up with the modern field boundaries. Possibly a hollow way or a drainage cut.",
+        "best_evidence": "combined",
+        "tile_stack_id": "16cba281039d",
+        "source_finding_id": "41babb2e3bed",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "featherbed-itm710-722-2026-12-30-C11",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.349119869880735,
+          53.251979044420544
+        ]
+      },
+      "properties": {
+        "id": "featherbed-itm710-722-2026-12-30-C11",
+        "batch_id": "featherbed-itm710-722-2026-12-30",
+        "itm_e": 710164.9999999999,
+        "itm_n": 723673.7500000002,
+        "bbox_itm": [
+          710124.9999999999,
+          723651.0937500001,
+          710204.9999999999,
+          723696.4062500003
+        ],
+        "category": "earthwork",
+        "confidence": 0.2,
+        "score": 0.198,
+        "description": "Crescent-shaped curved bank or hollow.",
+        "rationale": "Curved negative feature in the LRM with a matching shadow in the hillshade. Could be a natural channel.",
+        "best_evidence": "combined",
+        "tile_stack_id": "24d48d47990e",
+        "source_finding_id": "be88214e8816",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "featherbed-itm710-722-2026-12-30-C12",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.307005518344711,
+          53.25201958294513
+        ]
+      },
+      "properties": {
+        "id": "featherbed-itm710-722-2026-12-30-C12",
+        "batch_id": "featherbed-itm710-722-2026-12-30",
+        "itm_e": 712974.9999999999,
+        "itm_n": 723743.9843750005,
+        "bbox_itm": [
+          712939.9999999999,
+          723710.0000000003,
+          713009.9999999999,
+          723777.9687500006
+        ],
+        "category": "structure",
+        "confidence": 0.25,
+        "score": 0.1925,
+        "description": "Hummocky patch with a small dark pit by a field bank.",
+        "rationale": "Irregular bumps and a small hollow in the hillshade, with red and blue LRM blobs. Possibly a ruined building.",
+        "best_evidence": "combined",
+        "tile_stack_id": "665fb90b5418",
+        "source_finding_id": "708429518483",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "featherbed-itm710-722-2026-12-30-C13",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.3015699375661365,
+          53.24944367652652
+        ]
+      },
+      "properties": {
+        "id": "featherbed-itm710-722-2026-12-30-C13",
+        "batch_id": "featherbed-itm710-722-2026-12-30",
+        "itm_e": 713344.4999999999,
+        "itm_n": 723465.9999999997,
+        "bbox_itm": [
+          713321.9999999999,
+          723445.9999999997,
+          713366.9999999999,
+          723485.9999999997
+        ],
+        "category": "structure",
+        "confidence": 0.25,
+        "score": 0.1925,
+        "description": "Small square hollow, ~30 m, on the plateau edge.",
+        "rationale": "Crisp square shape in the hillshade and a square blue LRM blob. Possibly a ruined building or reservoir.",
+        "best_evidence": "combined",
+        "tile_stack_id": "4dfddab7b977",
+        "source_finding_id": "1e173a12239a",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "featherbed-itm710-722-2026-12-30-C14",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.333341013926496,
+          53.24286343263098
+        ]
+      },
+      "properties": {
+        "id": "featherbed-itm710-722-2026-12-30-C14",
+        "batch_id": "featherbed-itm710-722-2026-12-30",
+        "itm_e": 711241.4999999999,
+        "itm_n": 722683.9999999997,
+        "bbox_itm": [
+          711203.9999999999,
+          722573.9999999997,
+          711278.9999999999,
+          722793.9999999997
+        ],
+        "category": "earthwork",
+        "confidence": 0.2,
+        "score": 0.18,
+        "description": "Faint broad curving bank inside a rectilinear field.",
+        "rationale": "Gentle arc visible in the hillshade, cutting across the regular field pattern, with a faint LRM trace. Could be an earlier boundary.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "3c7f79d79ea0",
+        "source_finding_id": "bdea41167dcb",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "featherbed-itm710-722-2026-12-30-C15",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.312027011157778,
+          53.23962433102122
+        ]
+      },
+      "properties": {
+        "id": "featherbed-itm710-722-2026-12-30-C15",
+        "batch_id": "featherbed-itm710-722-2026-12-30",
+        "itm_e": 712672.4999999999,
+        "itm_n": 722356.9999999997,
+        "bbox_itm": [
+          712649.9999999999,
+          722311.9999999997,
+          712694.9999999999,
+          722401.9999999997
+        ],
+        "category": "earthwork",
+        "confidence": 0.2,
+        "score": 0.18,
+        "description": "Faint curving bank on open hillside, W part of covered area.",
+        "rationale": "Short curvilinear line in hillshade that doesn't follow the straight field banks or tracks nearby, with a weak echo in the LRM. Probably an old field bank or a sheep track.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "7fbb1ad0a9f5",
+        "source_finding_id": "8af791a02617",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "featherbed-itm710-722-2026-12-30-C16",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.349490944140866,
+          53.24331288239531
+        ]
+      },
+      "properties": {
+        "id": "featherbed-itm710-722-2026-12-30-C16",
+        "batch_id": "featherbed-itm710-722-2026-12-30",
+        "itm_e": 710162.4999999999,
+        "itm_n": 722708.9999999997,
+        "bbox_itm": [
+          710139.9999999999,
+          722688.9999999997,
+          710184.9999999999,
+          722728.9999999997
+        ],
+        "category": "other",
+        "confidence": 0.3,
+        "score": 0.165,
+        "description": "Small cluster of bumps and hollows, ~40 m across, on open grassland.",
+        "rationale": "Compact group of small mounds and pits in the hillshade, with matching red/blue blobs in the LRM. Not on any boundary or track. Possibly a ruin, a clearance cairn group or a small pit cluster.",
+        "best_evidence": "combined",
+        "tile_stack_id": "16cba281039d",
+        "source_finding_id": "bdffff7fd289",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "featherbed-itm710-722-2026-12-30-C17",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.348285465494733,
+          53.25418713072749
+        ]
+      },
+      "properties": {
+        "id": "featherbed-itm710-722-2026-12-30-C17",
+        "batch_id": "featherbed-itm710-722-2026-12-30",
+        "itm_e": 710214.9999999999,
+        "itm_n": 723920.7031250012,
+        "bbox_itm": [
+          710174.9999999999,
+          723895.781250001,
+          710254.9999999999,
+          723945.6250000013
+        ],
+        "category": "ground_impression",
+        "confidence": 0.2,
+        "score": 0.165,
+        "description": "Tight cluster of small pits and hummocks.",
+        "rationale": "Several small hollows in the hillshade, with blue pits in the LRM, on open moor. Possibly extraction pits or a ruin.",
+        "best_evidence": "combined",
+        "tile_stack_id": "24d48d47990e",
+        "source_finding_id": "896dff06371d",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "featherbed-itm710-722-2026-12-30-C18",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.348557199866115,
+          53.25296907251044
+        ]
+      },
+      "properties": {
+        "id": "featherbed-itm710-722-2026-12-30-C18",
+        "batch_id": "featherbed-itm710-722-2026-12-30",
+        "itm_e": 710199.9999999999,
+        "itm_n": 723784.7656250007,
+        "bbox_itm": [
+          710154.9999999999,
+          723746.2500000005,
+          710244.9999999999,
+          723823.2812500008
+        ],
+        "category": "other",
+        "confidence": 0.3,
+        "score": 0.165,
+        "description": "Mound with internal hollows, ~60 m.",
+        "rationale": "A raised area with dark pits in the hillshade and a positive LRM blob with a negative core. Could be a disturbed mound or cairn, or spoil.",
+        "best_evidence": "combined",
+        "tile_stack_id": "24d48d47990e",
+        "source_finding_id": "dfc143bf18eb",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "featherbed-itm710-722-2026-12-30-C19",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.350814271841803,
+          53.24299414587173
+        ]
+      },
+      "properties": {
+        "id": "featherbed-itm710-722-2026-12-30-C19",
+        "batch_id": "featherbed-itm710-722-2026-12-30",
+        "itm_e": 710074.9999999999,
+        "itm_n": 722671.4999999997,
+        "bbox_itm": [
+          710054.9999999999,
+          722638.9999999997,
+          710094.9999999999,
+          722703.9999999997
+        ],
+        "category": "barrow",
+        "confidence": 0.15,
+        "score": 0.1568,
+        "description": "Low rounded rise near the W edge.",
+        "rationale": "Soft dome with a shadow on its lower side in the hillshade and a positive LRM blob. Could be natural.",
+        "best_evidence": "combined",
+        "tile_stack_id": "16cba281039d",
+        "source_finding_id": "e91b5efe1284",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "featherbed-itm710-722-2026-12-30-C20",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.277886027667694,
+          53.25056385507537
+        ]
+      },
+      "properties": {
+        "id": "featherbed-itm710-722-2026-12-30-C20",
+        "batch_id": "featherbed-itm710-722-2026-12-30",
+        "itm_e": 714921.90625,
+        "itm_n": 723628.4375,
+        "bbox_itm": [
+          714905.0625,
+          723603.0624999999,
+          714938.75,
+          723653.8125000001
+        ],
+        "category": "barrow",
+        "confidence": 0.15,
+        "score": 0.1568,
+        "description": "Elongated low mound, ~30 m.",
+        "rationale": "Raised oval with a clear shadow in the hillshade and a positive LRM response, next to a curving track. Could be spoil.",
+        "best_evidence": "combined",
+        "tile_stack_id": "93245e677bd6",
+        "source_finding_id": "d35f374bdb62",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "featherbed-itm710-722-2026-12-30-C21",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.29092304212024,
+          53.248864544674134
+        ]
+      },
+      "properties": {
+        "id": "featherbed-itm710-722-2026-12-30-C21",
+        "batch_id": "featherbed-itm710-722-2026-12-30",
+        "itm_e": 714056.4999999999,
+        "itm_n": 723418.4999999997,
+        "bbox_itm": [
+          714023.9999999999,
+          723390.9999999997,
+          714088.9999999999,
+          723445.9999999997
+        ],
+        "category": "structure",
+        "confidence": 0.2,
+        "score": 0.154,
+        "description": "Rectangular feature with two parallel long sides, ~50 m.",
+        "rationale": "Parallel linear banks forming a rectangle in the hillshade, with a strong red/blue pair in the LRM. Could be a building footing, a reservoir or a pen.",
+        "best_evidence": "combined",
+        "tile_stack_id": "4037db506191",
+        "source_finding_id": "71c720667de0",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "featherbed-itm710-722-2026-12-30-C22",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.306846056229816,
+          53.24751887171612
+        ]
+      },
+      "properties": {
+        "id": "featherbed-itm710-722-2026-12-30-C22",
+        "batch_id": "featherbed-itm710-722-2026-12-30",
+        "itm_e": 712997.4999999999,
+        "itm_n": 723243.4999999997,
+        "bbox_itm": [
+          712969.9999999999,
+          723215.9999999997,
+          713024.9999999999,
+          723270.9999999997
+        ],
+        "category": "structure",
+        "confidence": 0.2,
+        "score": 0.154,
+        "description": "Small rectangular banked feature.",
+        "rationale": "Rectilinear outline in the hillshade next to the stream. Possibly a ruined building or pen.",
+        "best_evidence": "combined",
+        "tile_stack_id": "b92fe55056a8",
+        "source_finding_id": "006cc716b1c3",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "featherbed-itm710-722-2026-12-30-C23",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.312493751684248,
+          53.252512832330936
+        ]
+      },
+      "properties": {
+        "id": "featherbed-itm710-722-2026-12-30-C23",
+        "batch_id": "featherbed-itm710-722-2026-12-30",
+        "itm_e": 712607.4999999999,
+        "itm_n": 723790.2031250007,
+        "bbox_itm": [
+          712594.9999999999,
+          723775.2500000006,
+          712619.9999999999,
+          723805.1562500007
+        ],
+        "category": "ground_impression",
+        "confidence": 0.2,
+        "score": 0.15,
+        "description": "Small round hollow in a field.",
+        "rationale": "Round negative LRM blob with a slight hillshade depression.",
+        "best_evidence": "lrm",
+        "tile_stack_id": "665fb90b5418",
+        "source_finding_id": "1cbcc81a07d3",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    }
+  ]
+}
