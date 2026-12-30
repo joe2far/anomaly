@@ -64,6 +64,8 @@ jobs:
         run: npm ci
       - name: Type-check
         run: npx tsc -b --noEmit
+      - name: Unit tests (node:test, no extra deps)
+        run: npm test
       - name: Build (local full-stack mode)
         run: npm run build
       - name: Build (static GitHub Pages mode)
