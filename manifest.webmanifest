@@ -1,0 +1,39 @@
+{
+  "id": "/anomaly/",
+  "name": "Anomaly · Ireland",
+  "short_name": "Anomaly",
+  "description": "AI-flagged landscape candidates from open Irish LiDAR. Unverified; not confirmed monuments.",
+  "lang": "en-IE",
+  "start_url": "/anomaly/",
+  "scope": "/anomaly/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0f172a",
+  "background_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/anomaly/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/anomaly/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/anomaly/icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/anomaly/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
