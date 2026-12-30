@@ -1,7 +1,7 @@
 // Old links: until 30 Dec 2026 the site lived at https://joe2far.github.io/anomaly/.
-// With the custom domain, GitHub redirects joe2far.github.io/anomaly/<path> to
-// https://anomalymap.org/anomaly/<path>, which does not exist. GitHub Pages serves
-// the site's root 404.html for it, and this page sends /anomaly/<path>?<query>#<hash>
+// With the custom domain, GitHub redirects joe2far.github.io/anomaly/<path> directly
+// to https://anomalymap.org/<path>. As a fallback for requests to
+// https://anomalymap.org/anomaly/<path>, GitHub Pages serves the root 404.html, which sends /anomaly/<path>?<query>#<hash>
 // on to /<path>?<query>#<hash> (shared candidate links are #/c/<id>, so they survive).
 // Any other missing path shows a short "not found" page linking to the map.
 //
