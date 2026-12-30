@@ -18,8 +18,9 @@ dumping, unusual geology.
 
 ## Static published map
 
-The results are also published as a static GitHub Pages map, which has no
-backend and no AI token. Claude Code analyses 1 km grid cells offline. Each
+The results are also published as a static GitHub Pages map at
+<https://anomalymap.org/>, which has no backend and no AI token (it counts
+visits with cookieless Cloudflare Web Analytics). Claude Code analyses 1 km grid cells offline. Each
 result becomes a batch file committed to `data/`, and anyone can contribute a
 batch from their own Claude plan through a PR (see
 [CONTRIBUTING.md](CONTRIBUTING.md), [data/README.md](data/README.md)). Build

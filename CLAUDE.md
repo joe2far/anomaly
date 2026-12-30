@@ -78,7 +78,11 @@ Mercator loses precision at Irish latitudes and complicates distance maths
 
 ## Static site and published data (29 Dec 2026)
 
-The published product is a static GitHub Pages map (`cd frontend && npm run build:static`; it outputs `frontend/dist-static/` with base `/anomaly/`, which `BASE_PATH` overrides). It has no backend, no API and no AI token. Its only data is the committed `data/manifest.json`, `data/batches/*.geojson` and `data/queue.csv` (format, and the 1 km ITM batch grid `ITM_<E km>_<N km>`, in `data/README.md`). The workflow: `uv run anomaly run-cell <cell>`, then `claude -p "/analyse <run_id>"`, then ingest, then `uv run anomaly export-batch <run_id> --batch-id ... --contributor <handle>`, then `uv run anomaly validate-data` (CI runs it too), then a PR (CONTRIBUTING.md). The code is in `backend/anomaly/publish/`, and the static UI is in `frontend/src/static/`. Joe decided on 29 Dec 2026 to **publish exact points for all candidates**, including unrecorded ones: don't blur, round or withhold them. Never put email addresses in data, docs or commits (identity: OPS.md). The site has been live at https://joe2far.github.io/anomaly/ since 29 Dec 2026 (gh-pages e28381a, built from main 88f2f27) and the repo is public; every `gh-pages` push needs Joe's approval (runbook in OPS.md). Later merges (e.g. PR #8, 129efc2) are not deployed until such a push.
+The published product is a static GitHub Pages map (`cd frontend && npm run build:static`; it outputs `frontend/dist-static/` with base `/`, which `BASE_PATH` overrides). It has no backend, no API and no AI token. Its only data is the committed `data/manifest.json`, `data/batches/*.geojson` and `data/queue.csv` (format, and the 1 km ITM batch grid `ITM_<E km>_<N km>`, in `data/README.md`). The workflow: `uv run anomaly run-cell <cell>`, then `claude -p "/analyse <run_id>"`, then ingest, then `uv run anomaly export-batch <run_id> --batch-id ... --contributor <handle>`, then `uv run anomaly validate-data` (CI runs it too), then a PR (CONTRIBUTING.md). The code is in `backend/anomaly/publish/`, and the static UI is in `frontend/src/static/`. Joe decided on 29 Dec 2026 to **publish exact points for all candidates**, including unrecorded ones: don't blur, round or withhold them. Never put email addresses in data, docs or commits (identity: OPS.md). The site has been live at https://joe2far.github.io/anomaly/ since 29 Dec 2026 (gh-pages e28381a, built from main 88f2f27) and the repo is public; every `gh-pages` push needs Joe's approval (runbook in OPS.md). Later merges (e.g. PR #8, 129efc2) are not deployed until such a push.
+
+## Custom domain and analytics (30 Dec 2026, prepared, not yet deployed)
+
+The site moves to **https://anomalymap.org/** (Cloudflare DNS, DNS only, pointing at GitHub Pages; records in OPS.md). The static base is `/`. `frontend/public/CNAME` (`anomalymap.org`) must stay in every static build so deploys keep the domain. Old `joe2far.github.io/anomaly/<path>` links are redirected by GitHub to `anomalymap.org/anomaly/<path>`, and the generated `404.html` (`scripts/legacy-redirect.mjs`) forwards them to `/<path>`. Cloudflare Web Analytics (free, cookieless) runs from the beacon snippet in `frontend/index.html`, whose site token is public by design; `scripts/analytics.mjs` strips it from everything except `npm run build:static`, so the local app never calls Cloudflare. Don't add cookies, other trackers or a consent banner, and keep the service worker away from `cloudflareinsights.com` (it ignores all cross-origin requests).
 
 ## Map UI
 
@@ -106,8 +110,9 @@ static mode only) emits `manifest.webmanifest` and `sw.js` (from
 `scripts/pwa-sw.js`) for the Vite base, icons are in `public/icons/`, and
 `src/static/pwa.ts` registers the worker in production builds only. The worker
 must never intercept cross-origin requests or cache OSM tiles (OSM tile usage
-policy), and may only delete caches named `anomaly-pwa:<base>:*` (GitHub Pages
-sites share the joe2far.github.io origin). No PWA dependencies.
+policy), and may only delete caches named `anomaly-pwa:<base>:*` (the origin may
+be shared, as joe2far.github.io was). No PWA dependencies. `CNAME` and
+`404.html` are never precached.
 
 Deployed 30 Dec 2026 with Joe's approval: PR #9 merged into main as `7f4ff88f4f7d85fdfa8e881ab3c95f8002158fa2`, published as gh-pages `450ec1780773efdafc5dc8b257968d76c7ab6e4d`. This deploy also published the Google Maps links from PR #8.
 

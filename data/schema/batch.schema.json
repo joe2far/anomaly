@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://joe2far.github.io/anomaly/data/schema/batch.schema.json",
+  "$id": "https://anomalymap.org/data/schema/batch.schema.json",
   "title": "Anomaly candidate batch",
   "description": "A GeoJSON FeatureCollection of machine-generated candidate features for one or more whole 1 km ITM grid cells. Batch metadata is the foreign member `batch`. See data/README.md.",
   "type": "object",
