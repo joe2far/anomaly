@@ -61,6 +61,7 @@ The static GitHub Pages site publishes the committed files in `data/`
 |---|---|---|
 | Candidate batches (`data/batches/*.geojson`), manifest, queue | CC BY 4.0 | "Anomaly contributors"; plus the GSI and NMS notices below |
 | GSI LiDAR (analysed imagery) | CC BY 4.0 | "Contains Irish Public Sector Data (Geological Survey Ireland) licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence." |
+| OPW NASC 2 m LiDAR (analysed imagery, Featherbed batch) | CC BY 4.0 | "Copyright Government of Ireland. LiDAR DTM created for the Office of Public Works, distributed by Geological Survey Ireland, licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)." |
 | NMS SMR (nearest-record fields, recall, `data/reference/smr_index.csv.gz`) | CC BY 4.0 | "© National Monuments Service, Government of Ireland" |
 | OpenStreetMap raster tiles (base map, display only) | ODbL 1.0 | "© OpenStreetMap contributors" |
 | MapLibre GL JS (bundled in the site) | BSD-3-Clause | MapLibre contributors |

@@ -76,6 +76,7 @@ export function StaticMap({
       attributionControl: {
         customAttribution: [
           'LiDAR: <a href="https://www.gsi.ie/" target="_blank" rel="noreferrer">Geological Survey Ireland</a> (CC BY 4.0)',
+          'OPW NASC LiDAR: © <a href="https://www.gov.ie/en/organisation/office-of-public-works/" target="_blank" rel="noreferrer">Office of Public Works</a> (CC BY 4.0)',
           'SMR: © <a href="https://www.archaeology.ie/" target="_blank" rel="noreferrer">National Monuments Service</a>, Government of Ireland (CC BY 4.0)',
           '<a href="https://maplibre.org/" target="_blank" rel="noreferrer">MapLibre</a>',
         ],

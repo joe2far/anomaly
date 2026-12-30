@@ -165,6 +165,11 @@ export function About({ manifest, mapHref }: { manifest: Manifest | null; mapHre
               International (CC BY 4.0)</A> licence.
             </li>
             <li>
+              OPW NASC 2 m LiDAR (northern Featherbed / Glenasmole fringe): copyright Government of Ireland,
+              created for the Office of Public Works, distributed by Geological Survey Ireland, licensed under{" "}
+              <A href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</A>.
+            </li>
+            <li>
               Sites and Monuments Record: © National Monuments Service, Government of Ireland, licensed under
               CC BY 4.0 (<A href="https://data.gov.ie/dataset/national-monuments-service-archaeological-survey-of-ireland">data.gov.ie</A>).
             </li>
