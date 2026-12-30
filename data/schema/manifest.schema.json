@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://joe2far.github.io/anomaly/data/schema/manifest.schema.json",
+  "$id": "https://anomalymap.org/data/schema/manifest.schema.json",
   "title": "Anomaly batch manifest",
   "description": "Index of the candidate batches in data/batches/. See data/README.md.",
   "type": "object",

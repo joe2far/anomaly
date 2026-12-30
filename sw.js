@@ -1,20 +1,24 @@
-self.__ANOMALY_SW__ = {"base":"/anomaly/","version":"ca47e505d148","precache":["","assets/StaticApp-CuCRB34y.css","assets/StaticApp-mG_hnqYB.js","assets/index-Tmc9y7-H.css","assets/index-dUC4B5Wk.js","favicon.svg","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-192.png","icons/icon-maskable-512.png","manifest.webmanifest"]};
+self.__ANOMALY_SW__ = {"base":"/","version":"649bc8b60853","precache":["","assets/StaticApp-CuCRB34y.css","assets/StaticApp-DgqgKAUA.js","assets/index-D17h9M42.js","assets/index-Tmc9y7-H.css","favicon.svg","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-192.png","icons/icon-maskable-512.png","manifest.webmanifest"]};
 /* Anomaly · Ireland service worker (static GitHub Pages site only).
  *
  * Source template: frontend/scripts/pwa-sw.js. The build (scripts/pwa.mjs)
  * prepends `self.__ANOMALY_SW__ = { base, version, precache }` and writes it
- * to <outDir>/sw.js, so the worker is scoped to the Vite base (default /anomaly/).
+ * to <outDir>/sw.js, so the worker is scoped to the Vite base (default /, the
+ * root of https://anomalymap.org/; BASE_PATH overrides it).
  *
  * - App shell (index.html, hashed JS/CSS, manifest, icons) is precached per build.
  * - Navigations are network-first, so a new deploy is picked up on the next load;
  *   offline they fall back to the cached shell.
  * - data/*.json, data/*.geojson and data/queue.csv are network-first with a cached
  *   fallback, so new batches show up as soon as they are deployed.
- * - Cross-origin requests (OpenStreetMap tiles, Google Maps links, ...) are never
- *   intercepted or cached here: the OSM tile usage policy forbids bulk caching or
- *   prefetching, so tiles get only the browser's normal HTTP caching.
- * - GitHub Pages user sites share one origin (joe2far.github.io), so every cache
- *   name carries this app's scope and only those caches are ever deleted.
+ * - Cross-origin requests (OpenStreetMap tiles, Google Maps links, the Cloudflare
+ *   Web Analytics beacon on static.cloudflareinsights.com and its reports to
+ *   cloudflareinsights.com, ...) are never intercepted or cached here: the OSM tile
+ *   usage policy forbids bulk caching or prefetching, so tiles get only the
+ *   browser's normal HTTP caching.
+ * - The site may share its origin with other apps (it used to live on the shared
+ *   joe2far.github.io origin; a BASE_PATH build still could), so every cache name
+ *   carries this app's scope and only those caches are ever deleted.
  */
 /* global self, caches, URL, Response */
 const CFG = self.__ANOMALY_SW__;
