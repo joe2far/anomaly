@@ -2,6 +2,23 @@
 
 _Owner: Devsy (until breakout; future operating officer: oo-anomaly). Updated 30 Dec 2026. Names only — never put secrets in this file or in git._
 
+## Featherbed batch and LiDAR coverage (30 Dec 2026)
+- **Batch `featherbed-itm710-722-2026-12-30`** (run `b31fbd4f5ac9`, blind): 10 cells, ITM_710_722 to ITM_714_722 and ITM_710_723 to ITM_714_723, on the northern fringe of Featherbed Forest / Glenasmole. Claude Code reported 38 candidates; after reviewing all of them against hillshade and LRM, 15 were rejected (quarries, landslips, forestry, modern features or indistinct traces) and 4 downgraded, leaving **23 candidates**. 19 of the 23 are marked `combined` because they show in both hillshade and LRM. **SMR recall: 4/27** within both 50 m and 60 m (14.8%). 3 of the 40 tiles had no LiDAR at all and others were only partly covered; the export marks all 10 cells analysed. Awaiting Joe's review; not merged or deployed.
+
+- **Parked: southern Featherbeds.** The southern Featherbeds (The Featherbeds locality, Featherbed Bog, southern Featherbed Forest, Glencree, Lough Bray, Kippure) has no open GSI LiDAR as of 30 Dec 2026. It is **parked until open coverage appears**.
+
+**OPW NASC 2 m coverage layer.** `https://gsi.geodata.gov.ie/server/rest/services/Lidar/IE_GSI_LiDAR_Coverage_OPW_NASC_IE26_ITM/FeatureServer/3` indexes the Office of Public Works 2 m DTM tiles distributed by GSI (`https://gsi.geodata.gov.ie/downloads/LiDAR/OPW_NASC/`). The downloaded tiles are licensed CC BY 4.0 and must also credit the Office of Public Works (LICENCES.md). It is not among the four defaults in `backend/anomaly/settings.py`. With the defaults the northern Featherbed / Glenasmole fringe had no downloadable LiDAR; adding this layer supplied 2 m data for part of the 10 cells. It does not cover the southern Featherbeds. The 2 m data is coarser than 1 m surveys, individual tiles can be only partly covered, and the tile outline can extend beyond the valid pixels.
+
+**Override.** Set `ANOMALY_GSI_LIDAR_COVERAGE_LAYERS` to a JSON list of layer URLs before creating the run with `anomaly run-cell`. The override **replaces** the default list, so repeat the four defaults and append the extra layer:
+
+```bash
+ANOMALY_GSI_LIDAR_COVERAGE_LAYERS='["https://gsi.geodata.gov.ie/server/rest/services/Lidar/IE_GSI_LiDAR_Coverage_GSI_DCHG_DP_IE26_ITM/FeatureServer/0","https://gsi.geodata.gov.ie/server/rest/services/Lidar/IE_GSI_LiDAR_Coverage_OPW_IE26_ITM/FeatureServer/3","https://gsi.geodata.gov.ie/server/rest/services/Lidar/IE_GSI_LiDAR_Coverage_TII_IE26_ITM/FeatureServer/0","https://gsi.geodata.gov.ie/server/rest/services/Lidar/IE_GSI_LiDAR_Coverage_WH_CoCo_IE26_ITM/FeatureServer/0","https://gsi.geodata.gov.ie/server/rest/services/Lidar/IE_GSI_LiDAR_Coverage_OPW_NASC_IE26_ITM/FeatureServer/3"]' uv run anomaly run-cell <cell ids...>
+```
+
+Run that from the usual working directory (`backend/`). Tiles are preferred by the resolution closest to the output cell size, then by layer order. The current exporter does not add the OPW credit by itself: for batches using this layer, add the Office of Public Works attribution to the batch's `data_sources` and run `uv run anomaly validate-data`.
+
+**Recommendation:** keep OPW NASC as an opt-in layer for now. It should become a default later, appended last, once overlap with existing layers is tested and OPW attribution is added automatically. No default was changed for this batch.
+
 ## Domain and analytics (30 Dec 2026)
 - **Domain:** https://anomalymap.org/ (live since 30 Dec 2026; Let's Encrypt certificate issued and HTTPS enforced; deploy recorded in ROADMAP.md). Registrar/DNS: Cloudflare, zone `anomalymap.org`. Every record is **DNS only (not proxied)**, so GitHub Pages serves TLS itself:
   - apex `A`: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
