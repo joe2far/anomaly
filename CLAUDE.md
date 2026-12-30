@@ -2,6 +2,8 @@
 
 Instructions for Claude Code working inside this repository.
 
+**Operating owner:** Anomaly is handed to its operating bot **oo-anomaly** as of 30 Dec 2026. Merges to main, deploys and paid services still need Joe's approval (OPS.md).
+
 ## What this project is
 
 A locally-runnable application (v1 is local-first: one machine, local Claude Code as the analyser; v2 is a hosted backend job queue behind the same UI, see ROADMAP.md) that uses AI vision models to surface
@@ -91,7 +93,7 @@ an outbound link the user clicks. It loads no Google tiles or imagery into
 the app, and nothing from Google is fetched or analysed, so rule 2 is not
 affected. Don't extend it into an embedded map, base layer or data source.
 
-## Disclaimer and installable app (30 Dec 2026, branch `feat/lighter-disclaimer-pwa`, not merged or deployed)
+## Disclaimer and installable app (30 Dec 2026, PR #9, live)
 
 Joe asked (from his phone) for less disclaimer repetition and an installable app.
 The full disclaimer lives in the first-visit dialog (`static/Disclaimer.tsx`,
@@ -106,6 +108,8 @@ static mode only) emits `manifest.webmanifest` and `sw.js` (from
 must never intercept cross-origin requests or cache OSM tiles (OSM tile usage
 policy), and may only delete caches named `anomaly-pwa:<base>:*` (GitHub Pages
 sites share the joe2far.github.io origin). No PWA dependencies.
+
+Deployed 30 Dec 2026 with Joe's approval: PR #9 merged into main as `7f4ff88f4f7d85fdfa8e881ab3c95f8002158fa2`, published as gh-pages `450ec1780773efdafc5dc8b257968d76c7ab6e4d`. This deploy also published the Google Maps links from PR #8.
 
 ## Tests
 
