@@ -76,7 +76,7 @@ Mercator loses precision at Irish latitudes and complicates distance maths
 
 ## Static site and published data (29 Dec 2026)
 
-The published product is a static GitHub Pages map (`cd frontend && npm run build:static`; it outputs `frontend/dist-static/` with base `/anomaly/`, which `BASE_PATH` overrides). It has no backend, no API and no AI token. Its only data is the committed `data/manifest.json`, `data/batches/*.geojson` and `data/queue.csv` (format, and the 1 km ITM batch grid `ITM_<E km>_<N km>`, in `data/README.md`). The workflow: `uv run anomaly run-cell <cell>`, then `claude -p "/analyse <run_id>"`, then ingest, then `uv run anomaly export-batch <run_id> --batch-id ... --contributor <handle>`, then `uv run anomaly validate-data` (CI runs it too), then a PR (CONTRIBUTING.md). The code is in `backend/anomaly/publish/`, and the static UI is in `frontend/src/static/`. Joe decided on 29 Dec 2026 to **publish exact points for all candidates**, including unrecorded ones: don't blur, round or withhold them. Never put email addresses in data, docs or commits (identity: OPS.md). The site is **not deployed** and the repo is private. Any `gh-pages` push or going public needs Joe's approval (runbook in OPS.md).
+The published product is a static GitHub Pages map (`cd frontend && npm run build:static`; it outputs `frontend/dist-static/` with base `/anomaly/`, which `BASE_PATH` overrides). It has no backend, no API and no AI token. Its only data is the committed `data/manifest.json`, `data/batches/*.geojson` and `data/queue.csv` (format, and the 1 km ITM batch grid `ITM_<E km>_<N km>`, in `data/README.md`). The workflow: `uv run anomaly run-cell <cell>`, then `claude -p "/analyse <run_id>"`, then ingest, then `uv run anomaly export-batch <run_id> --batch-id ... --contributor <handle>`, then `uv run anomaly validate-data` (CI runs it too), then a PR (CONTRIBUTING.md). The code is in `backend/anomaly/publish/`, and the static UI is in `frontend/src/static/`. Joe decided on 29 Dec 2026 to **publish exact points for all candidates**, including unrecorded ones: don't blur, round or withhold them. Never put email addresses in data, docs or commits (identity: OPS.md). The site has been live at https://joe2far.github.io/anomaly/ since 29 Dec 2026 (gh-pages e28381a, built from main 88f2f27) and the repo is public; every `gh-pages` push needs Joe's approval (runbook in OPS.md). Later merges (e.g. PR #8, 129efc2) are not deployed until such a push.
 
 ## Map UI
 
@@ -91,9 +91,25 @@ an outbound link the user clicks. It loads no Google tiles or imagery into
 the app, and nothing from Google is fetched or analysed, so rule 2 is not
 affected. Don't extend it into an embedded map, base layer or data source.
 
+## Disclaimer and installable app (30 Dec 2026, branch `feat/lighter-disclaimer-pwa`, not merged or deployed)
+
+Joe asked (from his phone) for less disclaimer repetition and an installable app.
+The full disclaimer lives in the first-visit dialog (`static/Disclaimer.tsx`,
+shown once, remembered in localStorage) and the About page; the header keeps a
+small "About & disclaimer" link and the candidate detail has one muted line.
+Don't bring back the map overlay banner or a persistent warning footer. Map
+credits (GSI, NMS SMR, OSM, MapLibre) are in MapLibre's attribution control;
+keep them there. The static build is a PWA: `scripts/pwa.mjs` (Vite plugin,
+static mode only) emits `manifest.webmanifest` and `sw.js` (from
+`scripts/pwa-sw.js`) for the Vite base, icons are in `public/icons/`, and
+`src/static/pwa.ts` registers the worker in production builds only. The worker
+must never intercept cross-origin requests or cache OSM tiles (OSM tile usage
+policy), and may only delete caches named `anomaly-pwa:<base>:*` (GitHub Pages
+sites share the joe2far.github.io origin). No PWA dependencies.
+
 ## Tests
 
-`cd backend && uv run pytest` runs the suite; `uv run ruff check anomaly tests` is the lint. CI (`.github/workflows/ci.yml`, on main since PR #4) runs both, plus frontend `tsc`, `npm test` (node:test, no extra deps; `scripts/gmaps.test.mjs` runs the real `src/lib/gmaps.ts`), `npm run build` and `npm run build:static`, and the `data` job (`anomaly validate-data`, with the SMR recall table in the job summary). Tests use small fixture AOIs;
+`cd backend && uv run pytest` runs the suite; `uv run ruff check anomaly tests` is the lint. CI (`.github/workflows/ci.yml`, on main since PR #4) runs both, plus frontend `tsc`, `npm test` (node:test, no extra deps; `scripts/gmaps.test.mjs` runs the real `src/lib/gmaps.ts`, `scripts/pwa.test.mjs` checks the manifest and the service worker's routing), `npm run build` and `npm run build:static`, and the `data` job (`anomaly validate-data`, with the SMR recall table in the job summary). Tests use small fixture AOIs;
 no network required. `tests/conftest.py` sets `settings.offline` and installs
 an httpx transport that refuses every request. Tests for real sources mock HTTP
 via `anomaly.datasources._http._transport`; never let a test hit the network.

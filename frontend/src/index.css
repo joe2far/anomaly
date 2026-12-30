@@ -17,3 +17,9 @@ html, body, #root {
 button {
   font-family: inherit;
 }
+
+/* MapLibre's attribution box is light; plain (non-link) credit text would otherwise
+   inherit the page's light text colour and vanish on the expanded desktop control. */
+.maplibregl-ctrl-attrib {
+  color: rgba(0, 0, 0, 0.75);
+}

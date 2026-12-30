@@ -5,7 +5,8 @@ import { About } from "./About";
 import { categoryColour, categoryLabel } from "./categories";
 import type { Candidate, SiteData } from "./data";
 import { loadSiteData } from "./data";
-import { FirstVisitDisclaimer, SHORT_DISCLAIMER } from "./Disclaimer";
+import { FirstVisitDisclaimer } from "./Disclaimer";
+import { useInstallPrompt } from "./pwa";
 import { StaticMap } from "./StaticMap";
 
 type SmrFilter = "all" | "matched" | "new";
@@ -85,25 +86,58 @@ export function StaticApp() {
   const nMatched = all.filter((c) => c.props.smr_matched).length;
 
   const isAbout = route === "/about";
+  const installPrompt = useInstallPrompt();
 
   return (
-    <div className="grid h-screen w-screen grid-rows-[48px_1fr_auto]">
+    // The disclaimer is shown in full once (first-visit dialog) and on the About page; the
+    // header link and one muted line in each candidate's details keep it in reach without
+    // repeating it over the map. Map attributions live in MapLibre's attribution control.
+    <div className="grid h-screen h-dvh w-screen grid-rows-[48px_minmax(0,1fr)]">
       <header className="flex items-center justify-between border-b border-slate-700 bg-slate-900 px-4">
         <div className="flex items-center gap-3">
           <div className="h-6 w-6 rounded-md bg-cyan-400" />
-          <a href={MAP_HREF} className="font-semibold">
+          <a href={MAP_HREF} className="whitespace-nowrap font-semibold">
             Anomaly · Ireland
           </a>
           <span className="hidden text-xs text-slate-400 sm:inline">
             AI-flagged landscape candidates from open LiDAR — unverified
           </span>
         </div>
-        <nav className="flex gap-4 text-sm">
-          <a href={MAP_HREF} className={!isAbout ? "text-cyan-300" : "text-slate-300 hover:text-white"}>
+        <nav className="flex items-center gap-3 text-sm sm:gap-4">
+          {installPrompt && (
+            <span className="flex items-center whitespace-nowrap rounded border border-slate-600 text-xs">
+              <button type="button" onClick={installPrompt.install} className="px-2 py-0.5 text-slate-200 hover:text-white">
+                Install<span className="hidden sm:inline"> app</span>
+              </button>
+              <button
+                type="button"
+                onClick={installPrompt.dismiss}
+                className="border-l border-slate-600 px-1.5 py-0.5 text-slate-400 hover:text-white"
+                aria-label="Hide install hint"
+              >
+                ✕
+              </button>
+            </span>
+          )}
+          {/* On a phone the brand already links to the map: make room for the install hint. */}
+          <a
+            href={MAP_HREF}
+            className={`${installPrompt ? "hidden sm:inline" : ""} ${!isAbout ? "text-cyan-300" : "text-slate-300 hover:text-white"}`}
+          >
             Map
           </a>
-          <a href={ABOUT_HREF} className={isAbout ? "text-cyan-300" : "text-slate-300 hover:text-white"}>
-            About &amp; disclaimer
+          <a
+            href={ABOUT_HREF}
+            aria-label="About & disclaimer"
+            className={`whitespace-nowrap ${isAbout ? "text-cyan-300" : "text-slate-300 hover:text-white"}`}
+          >
+            {installPrompt ? (
+              <>
+                About<span className="hidden sm:inline"> &amp; disclaimer</span>
+              </>
+            ) : (
+              <>About &amp; disclaimer</>
+            )}
           </a>
         </nav>
       </header>
@@ -126,12 +160,6 @@ export function StaticApp() {
               selectedId={selectedId}
               onSelect={select}
             />
-            <div className="pointer-events-none absolute left-1/2 top-3 -translate-x-1/2 rounded-md border border-amber-500/70 bg-slate-900/90 px-3 py-1.5 text-center text-[11px] text-amber-200">
-              Unverified AI candidates, not confirmed monuments.{" "}
-              <a href={ABOUT_HREF} className="pointer-events-auto underline">
-                Read before visiting any site
-              </a>
-            </div>
           </div>
 
           <aside ref={asideRef} className="flex min-h-0 flex-col overflow-auto border-t border-slate-700 md:border-l md:border-t-0 bg-slate-900 text-sm">
@@ -296,17 +324,6 @@ export function StaticApp() {
         </main>
       )}
 
-      <footer className="border-t border-slate-700 bg-slate-900 px-4 py-1.5 text-[11px] text-slate-400">
-        <span className="text-amber-300">{SHORT_DISCLAIMER}</span>{" "}
-        <a href={ABOUT_HREF} className="text-cyan-300 underline">
-          About &amp; disclaimer
-        </a>
-        <span className="block text-slate-500 sm:inline sm:pl-2">
-          LiDAR: Geological Survey Ireland (CC BY 4.0) · SMR: © National Monuments Service, Government of Ireland
-          (CC BY 4.0) · © OpenStreetMap contributors · MapLibre GL JS
-        </span>
-      </footer>
-
       <FirstVisitDisclaimer aboutHref={ABOUT_HREF} />
     </div>
   );
@@ -337,9 +354,8 @@ function Detail({ c, onClose }: { c: Candidate; onClose: () => void }) {
           ✕
         </button>
       </div>
-      <p className="mt-2 rounded border border-amber-600/60 bg-amber-500/10 px-2 py-1 text-[11px] text-amber-200">
-        Unverified machine-generated candidate, not a confirmed monument. Do not enter land without permission;
-        never dig or metal-detect.
+      <p className="mt-1 text-[11px] text-slate-400">
+        Unverified AI candidate. Don't enter land without permission; never dig.
       </p>
       <dl className="mt-2 text-xs">
         <Row k="Confidence">
