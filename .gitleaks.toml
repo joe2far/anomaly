@@ -1,0 +1,12 @@
+# Default rules, except the public Cloudflare Web Analytics beacon token in the
+# published index.html. This token is intentionally public and grants no API access.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Public Cloudflare Web Analytics beacon token"
+condition = "AND"
+regexTarget = "secret"
+targetRules = ["generic-api-key"]
+paths = ['''(^|/)index\.html$''']
+regexes = ['''^f3a1af094b424ac8a864fcd14ce6817f$''']

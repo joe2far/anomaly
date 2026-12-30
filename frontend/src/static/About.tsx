@@ -147,6 +147,7 @@ export function About({ manifest, mapHref }: { manifest: Manifest | null; mapHre
             <A href={dataUrl("queue.csv")}>queue of grid cells</A>. The data is licensed CC BY 4.0 (
             <A href={dataUrl("LICENSE")}>data licence</A>).
           </p>
+          <p>Page visits are counted with Cloudflare Web Analytics, which is cookieless and does not track you across sites.</p>
         </Section>
 
         <Section title="Contributing">

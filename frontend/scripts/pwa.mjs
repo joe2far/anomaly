@@ -22,7 +22,11 @@ export const SW_TEMPLATE = path.join(HERE, "pwa-sw.js");
 // Matches the dark UI (Tailwind slate-900, the page and header background).
 export const THEME_COLOUR = "#0f172a";
 
-/** The web app manifest for a site served under `base` (e.g. "/anomaly/"). */
+// Build outputs that are not part of the app shell: the GitHub Pages custom-domain
+// file (public/CNAME) and the not-found/old-link redirect page (legacy-redirect.mjs).
+export const NOT_PRECACHED = new Set(["CNAME", "404.html"]);
+
+/** The web app manifest for a site served under `base` (e.g. "/" or "/preview/"). */
 export function buildManifest(base) {
   return {
     id: base,
@@ -109,6 +113,7 @@ export function pwaPlugin() {
       for (const rel of listFiles(publicDir)) {
         files[rel] = fs.readFileSync(path.join(publicDir, rel));
       }
+      for (const rel of NOT_PRECACHED) delete files[rel];
       const sw = buildServiceWorker(base, files);
       this.emitFile({ type: "asset", fileName: "sw.js", source: sw.source });
     },
