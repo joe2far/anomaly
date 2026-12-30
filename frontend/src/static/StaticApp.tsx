@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { useEffect, useMemo, useRef, useState } from "react";
+import { GoogleMapsLink } from "../components/GoogleMapsLink";
 import { About } from "./About";
 import { categoryColour, categoryLabel } from "./categories";
 import type { Candidate, SiteData } from "./data";
@@ -350,8 +351,8 @@ function Detail({ c, onClose }: { c: Candidate; onClose: () => void }) {
         <Row k="ITM (EPSG:2157)">
           {fmt(p.itm_e)} E, {fmt(p.itm_n)} N
         </Row>
-        <Row k="Lat / lng">
-          {c.lat.toFixed(6)}, {c.lng.toFixed(6)}
+        <Row k="Lat / lon (WGS84)">
+          <GoogleMapsLink lat={c.lat} lon={c.lng} />
         </Row>
         <Row k="Nearest SMR">
           {p.nearest_smr ? (

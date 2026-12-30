@@ -83,9 +83,17 @@ The published product is a static GitHub Pages map (`cd frontend && npm run buil
 The UI uses MapLibre GL with an OpenStreetMap raster base layer, not Google
 Maps. Do not add Google/Bing/Esri imagery for analysis (rule 2).
 
+**Allowed exception (30 Dec 2026):** candidate coordinates (WGS84, 6 dp) in
+the static detail panel and the local Findings detail link out to
+`https://www.google.com/maps/search/?api=1&query=<lat>,<lon>` in a new tab
+(`frontend/src/lib/gmaps.ts`, `components/GoogleMapsLink.tsx`). This is only
+an outbound link the user clicks. It loads no Google tiles or imagery into
+the app, and nothing from Google is fetched or analysed, so rule 2 is not
+affected. Don't extend it into an embedded map, base layer or data source.
+
 ## Tests
 
-`cd backend && uv run pytest` runs the suite; `uv run ruff check anomaly tests` is the lint. CI (`.github/workflows/ci.yml`, on main since PR #4) runs both, plus frontend `tsc`, `npm run build` and `npm run build:static`, and the `data` job (`anomaly validate-data`, with the SMR recall table in the job summary). Tests use small fixture AOIs;
+`cd backend && uv run pytest` runs the suite; `uv run ruff check anomaly tests` is the lint. CI (`.github/workflows/ci.yml`, on main since PR #4) runs both, plus frontend `tsc`, `npm test` (node:test, no extra deps; `scripts/gmaps.test.mjs` runs the real `src/lib/gmaps.ts`), `npm run build` and `npm run build:static`, and the `data` job (`anomaly validate-data`, with the SMR recall table in the job summary). Tests use small fixture AOIs;
 no network required. `tests/conftest.py` sets `settings.offline` and installs
 an httpx transport that refuses every request. Tests for real sources mock HTTP
 via `anomaly.datasources._http._transport`; never let a test hit the network.

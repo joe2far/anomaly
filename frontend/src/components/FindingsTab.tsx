@@ -1,6 +1,7 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useState } from "react";
 import { api } from "../lib/api";
+import { GoogleMapsLink } from "./GoogleMapsLink";
 
 interface Props {
   runId: string | null;
@@ -116,7 +117,8 @@ export function FindingsTab({ runId, selectedFindingId, onSelect }: Props) {
           )}
           <div className="mt-2 text-[11px] text-slate-500">
             <div>
-              centroid: {selected.centroid_lat.toFixed(5)}, {selected.centroid_lng.toFixed(5)}
+              centroid (lat, lon):{" "}
+              <GoogleMapsLink lat={selected.centroid_lat} lon={selected.centroid_lng} />
             </div>
             <div>best evidence: {selected.best_evidence}</div>
             {selected.smr_match_classid && (
