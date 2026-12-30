@@ -2,9 +2,6 @@ import { useState } from "react";
 
 const STORAGE_KEY = "anomaly.disclaimer.v1";
 
-export const SHORT_DISCLAIMER =
-  "Automated AI analysis of open data. Candidates are unverified, machine-generated features, not confirmed monuments. Do not enter land without the landowner's permission, and never dig or metal-detect at any site.";
-
 function wasDismissed(): boolean {
   try {
     return window.localStorage.getItem(STORAGE_KEY) === "dismissed";

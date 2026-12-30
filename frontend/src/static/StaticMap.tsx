@@ -71,7 +71,15 @@ export function StaticMap({
       style: STYLE,
       center: INITIAL_CENTER,
       zoom: INITIAL_ZOOM,
-      attributionControl: { compact: false },
+      // Required credits for every layer shown. Compact (an ⓘ toggle) on narrow screens,
+      // expanded on wide ones; the About page repeats them in full.
+      attributionControl: {
+        customAttribution: [
+          'LiDAR: <a href="https://www.gsi.ie/" target="_blank" rel="noreferrer">Geological Survey Ireland</a> (CC BY 4.0)',
+          'SMR: © <a href="https://www.archaeology.ie/" target="_blank" rel="noreferrer">National Monuments Service</a>, Government of Ireland (CC BY 4.0)',
+          '<a href="https://maplibre.org/" target="_blank" rel="noreferrer">MapLibre</a>',
+        ],
+      },
     });
     m.addControl(new maplibregl.NavigationControl(), "top-left");
     m.addControl(new maplibregl.ScaleControl({ unit: "metric" }), "bottom-left");
