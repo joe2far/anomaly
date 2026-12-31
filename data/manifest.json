@@ -85,13 +85,13 @@
       "contributor": "joe2far",
       "method_version": "anomaly-tile-analysis/1",
       "source_run_id": "b31fbd4f5ac9",
-      "candidate_count": 23,
+      "candidate_count": 29,
       "smr_recall": {
         "smr_records": 27,
         "within_50m": 4,
-        "within_60m": 4,
+        "within_60m": 6,
         "recall_50m": 0.1481,
-        "recall_60m": 0.1481
+        "recall_60m": 0.2222
       }
     },
     {
@@ -160,7 +160,7 @@
       "contributor": "joe2far",
       "method_version": "anomaly-tile-analysis/1",
       "source_run_id": "1a65ef82e9fa",
-      "candidate_count": 4,
+      "candidate_count": 30,
       "smr_recall": {
         "smr_records": 14,
         "within_50m": 0,
@@ -253,13 +253,13 @@
       "contributor": "joe2far",
       "method_version": "anomaly-tile-analysis/1",
       "source_run_id": "3c76e9166b55",
-      "candidate_count": 4,
+      "candidate_count": 51,
       "smr_recall": {
         "smr_records": 17,
-        "within_50m": 1,
-        "within_60m": 1,
-        "recall_50m": 0.0588,
-        "recall_60m": 0.0588
+        "within_50m": 3,
+        "within_60m": 4,
+        "recall_50m": 0.1765,
+        "recall_60m": 0.2353
       }
     },
     {
@@ -388,13 +388,13 @@
       "contributor": "joe2far",
       "method_version": "anomaly-tile-analysis/1",
       "source_run_id": "6cbcc8cbff05",
-      "candidate_count": 8,
+      "candidate_count": 31,
       "smr_recall": {
         "smr_records": 28,
-        "within_50m": 7,
-        "within_60m": 7,
-        "recall_50m": 0.25,
-        "recall_60m": 0.25
+        "within_50m": 8,
+        "within_60m": 8,
+        "recall_50m": 0.2857,
+        "recall_60m": 0.2857
       }
     },
     {
@@ -502,13 +502,13 @@
       "contributor": "joe2far",
       "method_version": "anomaly-tile-analysis/1",
       "source_run_id": "0b5d4297586f",
-      "candidate_count": 5,
+      "candidate_count": 30,
       "smr_recall": {
         "smr_records": 48,
-        "within_50m": 2,
-        "within_60m": 2,
-        "recall_50m": 0.0417,
-        "recall_60m": 0.0417
+        "within_50m": 3,
+        "within_60m": 3,
+        "recall_50m": 0.0625,
+        "recall_60m": 0.0625
       }
     }
   ]

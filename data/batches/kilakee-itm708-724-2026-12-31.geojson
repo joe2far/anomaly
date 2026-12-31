@@ -70,7 +70,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "22c4a68f3558",
@@ -83,7 +83,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 2
       },
       {
         "id": "25689a70c4c9",
@@ -109,7 +109,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 2
       },
       {
         "id": "3478f1d97290",
@@ -122,7 +122,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 2
       },
       {
         "id": "3653a795040d",
@@ -148,7 +148,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "4021a72c1087",
@@ -239,7 +239,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 3
       },
       {
         "id": "780e249ffbb6",
@@ -252,7 +252,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 2
       },
       {
         "id": "7ad38ca39a34",
@@ -265,7 +265,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "7caff5f2db27",
@@ -278,7 +278,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "879c8896b877",
@@ -291,7 +291,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "a6cc1cc1177c",
@@ -304,7 +304,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 3
       },
       {
         "id": "acce325fb5d8",
@@ -330,7 +330,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 2
       },
       {
         "id": "c8bbf2c904cc",
@@ -343,7 +343,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "d00d2909ea28",
@@ -356,7 +356,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "d54da7dda4fe",
@@ -408,7 +408,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 1
+        "candidate_count": 2
       },
       {
         "id": "ef2eb955bb87",
@@ -434,7 +434,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "fe1eeadb241c",
@@ -447,7 +447,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       }
     ],
     "analyser": "claude_code",
@@ -493,8 +493,8 @@
       }
     ],
     "blind": true,
-    "notes": "Blind run (nearby_smr stripped). LiDAR is 2 m OPW NASC DTM; the OPW NASC coverage layer was put first in ANOMALY_GSI_LIDAR_COVERAGE_LAYERS because TII tiles here are almost all -99 no-data (not tagged as nodata) and would otherwise be preferred, and stale cached renders from an earlier bad run were moved aside before this run. All 32 tiles have real LiDAR. RGB is a watermarked stub everywhere, so evidence is hillshade and LRM only. Operator review after analysis: 19 of 23 raw candidates rejected (quarry pits and spoil, natural gullies and knolls, removed field boundaries or pipelines, modern square platforms and tanks, hummocky woodland/interpolation noise, indistinct traces) and 2 downgraded; best_evidence set to combined for all 4 kept candidates, which show in both hillshade and LRM. Candidates are unverified AI analysis of public data.",
-    "candidate_count": 4,
+    "notes": "Blind run (nearby_smr stripped). LiDAR is 2 m OPW NASC DTM; the OPW NASC coverage layer was put first in ANOMALY_GSI_LIDAR_COVERAGE_LAYERS because TII tiles here are almost all -99 no-data (not tagged as nodata) and would otherwise be preferred, and stale cached renders from an earlier bad run were moved aside before this run. All 32 tiles have real LiDAR. RGB is a watermarked stub everywhere, so evidence is hillshade and LRM only. Operator review after analysis: 19 of 23 raw candidates rejected (quarry pits and spoil, natural gullies and knolls, removed field boundaries or pipelines, modern square platforms and tanks, hummocky woodland/interpolation noise, indistinct traces) and 2 downgraded; best_evidence set to combined for all 4 kept candidates, which show in both hillshade and LRM. Candidates are unverified AI analysis of public data. Inclusive re-review (31 Dec 2026): candidates previously rejected as faint, ambiguous or low confidence (small hollows, pits, depressions, faint rings, mounds and ridges) were restored at low confidence (0.10-0.20), keeping only clearly modern or non-archaeological features rejected; 18 restored here, plus 3 from the overlapping Tibradden east run and 5 from the overlapping Kilakee west run that lie in this batch's cells (3 further Kilakee west findings there duplicated restored Kilakee north candidates within 6 m and were not added twice). Candidate count 4 -> 30. Existing candidate IDs are unchanged; restored candidates are appended.",
+    "candidate_count": 30,
     "smr_recall": {
       "smr_records": 14,
       "within_50m": 0,
@@ -505,86 +505,86 @@
         {
           "smrs": "DU022-027",
           "monument_class": "Ringfort - unclassified",
-          "distance_m": 1029.8,
-          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C03"
+          "distance_m": 71.2,
+          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C27"
         },
         {
           "smrs": "DU024-033",
           "monument_class": "Enclosure",
-          "distance_m": 2770.0,
-          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C03"
+          "distance_m": 399.4,
+          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C09"
         },
         {
           "smrs": "DU025-002",
           "monument_class": "Megalithic tomb - portal tomb",
-          "distance_m": 394.4,
-          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C04"
+          "distance_m": 324.7,
+          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C22"
         },
         {
           "smrs": "DU025-003",
           "monument_class": "Ecclesiastical site",
-          "distance_m": 434.7,
-          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C04"
+          "distance_m": 64.9,
+          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C13"
         },
         {
           "smrs": "DU025-003001",
           "monument_class": "Church",
-          "distance_m": 434.7,
-          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C04"
+          "distance_m": 64.9,
+          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C13"
         },
         {
           "smrs": "DU025-003002",
           "monument_class": "Font",
-          "distance_m": 425.4,
-          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C04"
+          "distance_m": 67.0,
+          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C13"
         },
         {
           "smrs": "DU025-003003",
           "monument_class": "Watchtower",
-          "distance_m": 418.3,
-          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C04"
+          "distance_m": 68.2,
+          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C13"
         },
         {
           "smrs": "DU025-003004",
           "monument_class": "Inscribed stone",
-          "distance_m": 425.5,
-          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C04"
+          "distance_m": 66.0,
+          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C13"
         },
         {
           "smrs": "DU025-003005",
           "monument_class": "Graveyard",
-          "distance_m": 426.5,
-          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C04"
+          "distance_m": 66.0,
+          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C13"
         },
         {
           "smrs": "DU025-007001",
           "monument_class": "Megalithic tomb - wedge tomb",
-          "distance_m": 1111.0,
-          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C01"
+          "distance_m": 315.3,
+          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C28"
         },
         {
           "smrs": "DU025-007003",
           "monument_class": "Cairn - unclassified",
-          "distance_m": 1111.4,
-          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C01"
+          "distance_m": 316.7,
+          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C28"
         },
         {
           "smrs": "DU025-057001",
           "monument_class": "Cist",
-          "distance_m": 887.4,
-          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C03"
+          "distance_m": 129.6,
+          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C14"
         },
         {
           "smrs": "DU025-057002",
           "monument_class": "Pit-burial",
-          "distance_m": 887.4,
-          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C03"
+          "distance_m": 129.6,
+          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C14"
         },
         {
           "smrs": "DU025-087",
           "monument_class": "Cursus",
-          "distance_m": 531.7,
-          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C02"
+          "distance_m": 382.2,
+          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C07"
         }
       ]
     }
@@ -718,6 +718,864 @@
         "best_evidence": "combined",
         "tile_stack_id": "3653a795040d",
         "source_finding_id": "bfd5ea769bf8",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C05",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.285646382609502,
+          53.2599623692481
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C05",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 714379.0,
+        "itm_n": 724661.6406249994,
+        "bbox_itm": [
+          714339.0,
+          724518.6718749987,
+          714419.0,
+          724804.6093750001
+        ],
+        "category": "earthwork",
+        "confidence": 0.15,
+        "score": 0.1485,
+        "description": "Narrow linear channel ~150 m long running roughly parallel to the main ravine, on the slope east of it. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "It is clear in the LRM as a continuous negative line and visible in the hillshade as a thin groove. It runs along the slope, unlike the natural gully lines, so it may be a former mill race (leat) or drain.",
+        "best_evidence": "combined",
+        "tile_stack_id": "22c4a68f3558",
+        "source_finding_id": "r0f1172a8491",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C06",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.28201379206764,
+          53.25896771325651
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C06",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 714624.0,
+        "itm_n": 724556.7968749988,
+        "bbox_itm": [
+          714592.0,
+          724518.6718749987,
+          714656.0,
+          724594.9218749991
+        ],
+        "category": "enclosure",
+        "confidence": 0.18,
+        "score": 0.171,
+        "description": "Faint curving bank segment running out of the SE tile edge. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "The hillshade shows a curved lit line forming part of an arc, and the LRM shows it only weakly. It may be part of a larger curvilinear enclosure continuing into the next tile, or a track. Low confidence.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "22c4a68f3558",
+        "source_finding_id": "r941ae89b7ef",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C07",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.319389831797043,
+          53.25570935521882
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C07",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 712139.0,
+        "itm_n": 724134.9999999987,
+        "bbox_itm": [
+          712114.0,
+          724109.9999999987,
+          712164.0,
+          724159.9999999987
+        ],
+        "category": "geometric_anomaly",
+        "confidence": 0.12,
+        "score": 0.096,
+        "description": "Small square raised platform ~20 m across against a field boundary. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "There is a crisp square outline in the hillshade with a matching edge in the LRM. It is most likely a building or shed footprint, a tank base or a pound, but it is an isolated geometric form worth a check.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "ee86fd4c79ad",
+        "source_finding_id": "rcfcb8c55163",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C08",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.3464214209504135,
+          53.26249144925975
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C08",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 710318.0,
+        "itm_n": 724847.5000000003,
+        "bbox_itm": [
+          710193.0,
+          724799.8437500001,
+          710443.0,
+          724895.1562500006
+        ],
+        "category": "earthwork",
+        "confidence": 0.15,
+        "score": 0.1485,
+        "description": "Straight low bank ~150 m long running diagonally across a field, ignoring the field boundaries. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "It is visible in the hillshade as a thin lit line and in the LRM as a continuous positive (red) linear feature. It is probably a removed field boundary or a buried service, but it is not part of the current field pattern.",
+        "best_evidence": "combined",
+        "tile_stack_id": "2112c7dec08e",
+        "source_finding_id": "ra98df0e4fb9",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C09",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.376818355584471,
+          53.26258368149834
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C09",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 708290.0,
+        "itm_n": 724811.2812500001,
+        "bbox_itm": [
+          708268.0,
+          724792.21875,
+          708312.0,
+          724830.3437500002
+        ],
+        "category": "ground_impression",
+        "confidence": 0.15,
+        "score": 0.1237,
+        "description": "Small isolated pit ~8-10 m across with a low mound beside it, in open pasture. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "The hillshade shows a dark pock with a bright mound immediately SE, and the LRM shows a strong negative spot with a faint positive halo. It could be a filled pit, a tree throw, a spoil heap or a small quarry. Isolated and unexplained.",
+        "best_evidence": "combined",
+        "tile_stack_id": "73e94b486253",
+        "source_finding_id": "r2e00706b263",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.374635048540526,
+          53.26185145839378
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C10",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 708437.5,
+        "itm_n": 724733.1249999998,
+        "bbox_itm": [
+          708395.0,
+          724642.5781249993,
+          708480.0,
+          724823.6718750002
+        ],
+        "category": "enclosure",
+        "confidence": 0.18,
+        "score": 0.171,
+        "description": "Faint sub-oval curvilinear line ~50 x 90 m in the eastern field, cutting across the modern field grain. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "The hillshade shows a faint curving narrow line forming a partial oval, with weak matching linear traces in the LRM. Other faint curving lines in the NE field make a golf-course or drainage origin plausible, so confidence is low, but the curvature is unlike the straight field boundaries.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "73e94b486253",
+        "source_finding_id": "rcfdf8f3e26b",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C11",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.346428969871045,
+          53.257633475517494
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C11",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 710330.0,
+        "itm_n": 724306.9999999987,
+        "bbox_itm": [
+          710310.0,
+          724283.9999999987,
+          710350.0,
+          724329.9999999987
+        ],
+        "category": "barrow",
+        "confidence": 0.18,
+        "score": 0.1881,
+        "description": "Small isolated sub-circular mound ~15-20 m across on the hillside. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "It stands out in the hillshade as a bright knoll with a shadowed lee, and the LRM shows a matching positive blob. There is no obvious modern explanation. It could be a natural knoll, a clearance cairn or a barrow.",
+        "best_evidence": "combined",
+        "tile_stack_id": "2e86d79ed68d",
+        "source_finding_id": "rbe8c8c4d492",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C12",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.349033654131981,
+          53.2575257693838
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C12",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 710156.5,
+        "itm_n": 724290.9999999987,
+        "bbox_itm": [
+          710120.0,
+          724259.9999999987,
+          710193.0,
+          724321.9999999987
+        ],
+        "category": "ground_impression",
+        "confidence": 0.15,
+        "score": 0.1237,
+        "description": "Cluster of 4-5 small circular hollows/mounds ~5-10 m each. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Seen in the hillshade as a tight group of pocks and in the LRM as dark (negative) blobs. Possibly small quarry or trial pits, or hut sites.",
+        "best_evidence": "combined",
+        "tile_stack_id": "2e86d79ed68d",
+        "source_finding_id": "rb2a43369f99",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C13",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.301678628478177,
+          53.256914408773255
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C13",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 713317.5,
+        "itm_n": 724296.9999999987,
+        "bbox_itm": [
+          713215.0,
+          724121.9999999987,
+          713420.0,
+          724471.9999999987
+        ],
+        "category": "structure",
+        "confidence": 0.12,
+        "score": 0.084,
+        "description": "A series of small rectangular terraced platforms and banks stepping down the western side of the ravine. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "The hillshade shows several flat rectangular steps and short straight scarps along the valley side, unlike the natural slope, with a mottled matching pattern in the LRM. Possibly old mill, quarry or garden terracing or former building plots. Moderate uncertainty because steep wooded ground makes the DTM noisy.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "fe1eeadb241c",
+        "source_finding_id": "r5c6e170afa0",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C14",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.353834661561792,
+          53.26072220688918
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C14",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 709828.0,
+        "itm_n": 724639.2421874993,
+        "bbox_itm": [
+          709798.0,
+          724607.3124999992,
+          709858.0,
+          724671.1718749995
+        ],
+        "category": "ground_impression",
+        "confidence": 0.15,
+        "score": 0.1237,
+        "description": "Small hummocky knoll with pits ~40 m across at the field/woodland edge. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "The hillshade shows an irregular raised knob with small hollows in it, and the LRM shows mixed positive and negative blobs. Possibly an old quarry scoop or spoil, or a rock outcrop. Low confidence because it is close to wooded ground where the DTM gets noisy.",
+        "best_evidence": "combined",
+        "tile_stack_id": "a6cc1cc1177c",
+        "source_finding_id": "rb4c165d9edc",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C15",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.353178127770799,
+          53.25869313097945
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C15",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 709877.0,
+        "itm_n": 724414.4999999987,
+        "bbox_itm": [
+          709706.0,
+          724316.9999999987,
+          710048.0,
+          724511.9999999987
+        ],
+        "category": "ground_impression",
+        "confidence": 0.15,
+        "score": 0.1237,
+        "description": "Broad band of dense irregular hummocks and hollows across the northern third of the tile. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a strongly pocked surface; the LRM shows matching intense positive/negative blobs. It is likely woodland ground with poor ground returns, or old quarry/spoil ground, but it stands out from the smooth slopes around it. The vertical line at x~465 is a processing seam and is ignored.",
+        "best_evidence": "combined",
+        "tile_stack_id": "367bd5e4a771",
+        "source_finding_id": "r6971c74f8a7",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C16",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.360827528800288,
+          53.25679871041284
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C16",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 709371.5,
+        "itm_n": 724191.9999999987,
+        "bbox_itm": [
+          709304.0,
+          724116.9999999987,
+          709439.0,
+          724266.9999999987
+        ],
+        "category": "ground_impression",
+        "confidence": 0.15,
+        "score": 0.1237,
+        "description": "Area of irregular small mounds and hollows ~60 m across inside a field corner next to a stream gully. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a pocked hummocky surface contrasting with the smooth field around it; the LRM shows a mottled positive/negative pattern. It could be old small-scale quarrying, spoil, scrub-covered ground or settlement remains.",
+        "best_evidence": "combined",
+        "tile_stack_id": "780e249ffbb6",
+        "source_finding_id": "r6681d501ef0",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C17",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.362240932606369,
+          53.25805400227316
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C17",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 709274.0,
+        "itm_n": 724329.4999999987,
+        "bbox_itm": [
+          709194.0,
+          724281.9999999987,
+          709354.0,
+          724376.9999999987
+        ],
+        "category": "earthwork",
+        "confidence": 0.15,
+        "score": 0.135,
+        "description": "Faint linear bank/scarp crossing the field diagonally, parallel to the NW boundary. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Visible as a paired light/dark linear pattern in the LRM and faintly in the hillshade. It is probably a removed field boundary but is worth a glance.",
+        "best_evidence": "lrm",
+        "tile_stack_id": "780e249ffbb6",
+        "source_finding_id": "r78ef7f9a66c",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C18",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.33958544768565,
+          53.26211372404667
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C18",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 710775.0,
+        "itm_n": 724816.0468750001,
+        "bbox_itm": [
+          710752.0,
+          724792.21875,
+          710798.0,
+          724839.8750000002
+        ],
+        "category": "ground_impression",
+        "confidence": 0.15,
+        "score": 0.1237,
+        "description": "Small sub-circular hollow ~15 m across beside the stream at a field edge. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "The LRM shows a distinct negative blob, and the hillshade shows a small pit with a lit rim. It could be a quarry scoop, a watering hollow or a disturbed area near the stream. Not a mound, so a fulacht fiadh is unlikely.",
+        "best_evidence": "combined",
+        "tile_stack_id": "7ad38ca39a34",
+        "source_finding_id": "reb11f57ae23",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C19",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.377137941185802,
+          53.2561230743961
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C19",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 708285.0,
+        "itm_n": 724091.9999999987,
+        "bbox_itm": [
+          708250.0,
+          724056.9999999987,
+          708320.0,
+          724126.9999999987
+        ],
+        "category": "earthwork",
+        "confidence": 0.15,
+        "score": 0.135,
+        "description": "Small rectilinear ditched outline ~25-30 m across beside a field corner. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "LRM shows a near-rectangular negative (ditch-like) outline with a faint matching edge in the hillshade. It sits against modern field lines, so it may just be a field corner, drain or old gateway, but its closed shape is slightly unusual.",
+        "best_evidence": "lrm",
+        "tile_stack_id": "3478f1d97290",
+        "source_finding_id": "rff5ce91aefb",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C20",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.374576301051735,
+          53.25608817144388
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C20",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 708456.0,
+        "itm_n": 724091.9999999987,
+        "bbox_itm": [
+          708400.0,
+          724041.9999999987,
+          708512.0,
+          724141.9999999987
+        ],
+        "category": "ground_impression",
+        "confidence": 0.15,
+        "score": 0.1125,
+        "description": "Cluster of small mounds and hollows in the SE corner. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows several small knolls and depressions near a boundary. They could be landscaping, spoil or garden ground on the suburban fringe. Low confidence.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "3478f1d97290",
+        "source_finding_id": "r55eda16c774",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C21",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.290893591355832,
+          53.26069308399995
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C21",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 714027.0,
+        "itm_n": 724734.5546874998,
+        "bbox_itm": [
+          714000.0,
+          724712.1562499997,
+          714054.0,
+          724756.9531249999
+        ],
+        "category": "geometric_anomaly",
+        "confidence": 0.12,
+        "score": 0.1056,
+        "description": "Square sunken feature ~20 m across with sharp edges in a field. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "The hillshade shows a crisp square with shadowed edges, and the LRM shows a negative rectangle with positive edges. It is most likely a modern tank, a building footprint or a filled pit, but it is an isolated geometric form.",
+        "best_evidence": "combined",
+        "tile_stack_id": "879c8896b877",
+        "source_finding_id": "rec790dcc9f4",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C22",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.314575327527504,
+          53.25979664715578
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C22",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 712449.5,
+        "itm_n": 724597.3046874991,
+        "bbox_itm": [
+          712291.0,
+          724566.328124999,
+          712608.0,
+          724628.2812499993
+        ],
+        "category": "earthwork",
+        "confidence": 0.15,
+        "score": 0.135,
+        "description": "Faint broad curving negative band ~150 m long across the southern fields. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Visible mainly in the LRM as a soft curving negative (ditch- or channel-like) band, and barely in the hillshade. It may be a palaeochannel or natural drainage line, or a removed boundary. Low confidence.",
+        "best_evidence": "lrm",
+        "tile_stack_id": "7caff5f2db27",
+        "source_finding_id": "r1af25e6bcc7",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C23",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.374709325228589,
+          53.26167158598221
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C23",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 708433.0,
+        "itm_n": 724712.9999999992,
+        "bbox_itm": [
+          708388.0,
+          724627.9999999992,
+          708478.0,
+          724797.9999999992
+        ],
+        "category": "earthwork",
+        "confidence": 0.15,
+        "score": 0.1485,
+        "description": "Curving linear bank/ditch crossing the eastern field, not on the modern boundaries. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a sinuous curving line running N-S and looping; LRM shows the same faint blue line. Could be an old field boundary, track or a natural palaeochannel.",
+        "best_evidence": "combined",
+        "tile_stack_id": "73e94b486253",
+        "source_finding_id": "re5b57e01250",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C24",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.371272044357464,
+          53.263763836202486
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C24",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 708657.0,
+        "itm_n": 724950.9999999992,
+        "bbox_itm": [
+          708642.0,
+          724935.9999999992,
+          708672.0,
+          724965.9999999992
+        ],
+        "category": "ground_impression",
+        "confidence": 0.15,
+        "score": 0.1237,
+        "description": "Small isolated round hollow ~10-15 m in an open field. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a small rounded pit with a lit rim; LRM a crisp blue spot. Could be a filled pond, a pit or a collapsed feature.",
+        "best_evidence": "combined",
+        "tile_stack_id": "c0e1abf5c28a",
+        "source_finding_id": "ra825deffa68",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C25",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.371933152222442,
+          53.26194828602656
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C25",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 708617.5,
+        "itm_n": 724747.9999999992,
+        "bbox_itm": [
+          708560.0,
+          724577.9999999992,
+          708675.0,
+          724917.9999999992
+        ],
+        "category": "earthwork",
+        "confidence": 0.15,
+        "score": 0.1485,
+        "description": "Faint long curving bank running N-S across the western field, not on modern boundaries. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a faint curving line; LRM shows a weak red arc along the same course. Possibly a removed field boundary or an old track.",
+        "best_evidence": "combined",
+        "tile_stack_id": "c0e1abf5c28a",
+        "source_finding_id": "r48b14d4888e",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C26",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.353417338196656,
+          53.261379386416166
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C26",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 709854.15625,
+        "itm_n": 724712.9999999992,
+        "bbox_itm": [
+          709734.3125,
+          724627.9999999992,
+          709974.0,
+          724797.9999999992
+        ],
+        "category": "earthwork",
+        "confidence": 0.15,
+        "score": 0.1485,
+        "description": "Long curving shallow hollow ~300 m crossing two fields, cutting across modern boundaries. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "LRM shows a continuous curving blue band with a red edge; hillshade shows a soft diagonal scarp on the same line. Could be a palaeochannel, an old road/hollow way or a removed boundary ditch.",
+        "best_evidence": "combined",
+        "tile_stack_id": "a6cc1cc1177c",
+        "source_finding_id": "r20465169d51",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C27",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.352080380779341,
+          53.26257430651097
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C27",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 709940.28125,
+        "itm_n": 724847.9999999992,
+        "bbox_itm": [
+          709880.5625,
+          724762.9999999992,
+          710000.0,
+          724932.9999999992
+        ],
+        "category": "other",
+        "confidence": 0.12,
+        "score": 0.06,
+        "description": "Patch of knobbly hummocky ground in the NE field. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows irregular small humps unlike the smooth fields; little coherent signal in the LRM. Probably scrub, rock or old disturbance.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "a6cc1cc1177c",
+        "source_finding_id": "rbb47125820e",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C28",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.274159641306788,
+          53.2600784790348
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C28",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 715144.9999999999,
+        "itm_n": 724692.999999999,
+        "bbox_itm": [
+          715119.9999999999,
+          724631.999999999,
+          715169.9999999999,
+          724753.999999999
+        ],
+        "category": "enclosure",
+        "confidence": 0.18,
+        "score": 0.171,
+        "description": "Narrow oval or D-shaped banked loop ~45x60 m with a linear bank running south from it. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a narrow elongated loop with low banks, which does not match the rectilinear ditched field pattern around it; LRM shows a faint positive outline. Could be a stock pen or an earlier small enclosure.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "d00d2909ea28",
+        "source_finding_id": "r45ecef0ad1c",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C29",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.262786255783367,
+          53.257580822708086
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C29",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 715910.4999999999,
+        "itm_n": 724433.499999999,
+        "bbox_itm": [
+          715886.9999999999,
+          724411.999999999,
+          715933.9999999999,
+          724454.999999999
+        ],
+        "category": "enclosure",
+        "confidence": 0.18,
+        "score": 0.171,
+        "description": "Small oval ring ~40x30 m in pasture. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a small oval bank outline in open field; LRM shows a faint ring. A ringfort is possible, but it is small and could be a feed area or a pond edge.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "c8bbf2c904cc",
+        "source_finding_id": "rcb49eac30ee",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C30",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.265891452210079,
+          53.25992702395449
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C30",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 715696.9999999999,
+        "itm_n": 724689.499999999,
+        "bbox_itm": [
+          715661.9999999999,
+          724626.999999999,
+          715731.9999999999,
+          724751.999999999
+        ],
+        "category": "other",
+        "confidence": 0.12,
+        "score": 0.066,
+        "description": "Column of 3-4 sub-circular rings, each ~20-35 m, on a slope. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a north-south line of raised rings and hollows; LRM shows matching bright-rim/blue-centre rings. Too regular to be natural. Could be landscaped (golf or garden features), but it is odd.",
+        "best_evidence": "combined",
+        "tile_stack_id": "fc3b230ce034",
+        "source_finding_id": "r6f16af76512",
         "nearest_smr": null,
         "smr_matched": false
       }

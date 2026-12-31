@@ -61,7 +61,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 3
       },
       {
         "id": "0a2ecb10afbd",
@@ -74,7 +74,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "1cbcc8f0d7de",
@@ -113,7 +113,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "267d7659f7fe",
@@ -152,7 +152,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "36f89712b45a",
@@ -217,7 +217,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "5a75394c126c",
@@ -230,7 +230,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "5e176062f2f2",
@@ -308,7 +308,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "7c019c365c6e",
@@ -321,7 +321,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 2
       },
       {
         "id": "7c998584efd0",
@@ -334,7 +334,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "7d691d39530b",
@@ -373,7 +373,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "88a73e5d2a8a",
@@ -386,7 +386,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 2
       },
       {
         "id": "8a6396d90a1d",
@@ -399,7 +399,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 2
       },
       {
         "id": "9322b7445bf8",
@@ -438,7 +438,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "9bd4c9d7da95",
@@ -464,7 +464,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 1
+        "candidate_count": 2
       },
       {
         "id": "a6715db56b93",
@@ -490,7 +490,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "afd390d5412d",
@@ -516,7 +516,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "b34bceaabdc8",
@@ -555,7 +555,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "d34d53a7eb61",
@@ -594,7 +594,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "e2ffa9b0356a",
@@ -705,32 +705,32 @@
       }
     ],
     "blind": true,
-    "notes": "Blind run (nearby_smr stripped). LiDAR is 2 m OPW NASC DTM; the OPW NASC coverage layer was put first in ANOMALY_GSI_LIDAR_COVERAGE_LAYERS because TII tiles here can be almost all -99 no-data (not tagged as nodata). 2 of 48 tiles in the south-west have no LiDAR (stub) and 6 are partly covered; features were only reported on real LiDAR terrain. The south-west corner borders Saggart Hill / Slievethoul, which has no open LiDAR. RGB is a watermarked stub everywhere, so evidence is hillshade and LRM only. Operator review after analysis: 26 of 34 raw candidates rejected (quarries, gravel workings and spoil, pits with spoil aprons, modern buildings, yards and roadside platforms, straight removed boundaries or service lines, reservoir edges, field boundaries, faint or indistinct rings and mounds), and confidences lowered on the kept candidates. Candidates are unverified AI analysis of public data.",
-    "candidate_count": 8,
+    "notes": "Blind run (nearby_smr stripped). LiDAR is 2 m OPW NASC DTM; the OPW NASC coverage layer was put first in ANOMALY_GSI_LIDAR_COVERAGE_LAYERS because TII tiles here can be almost all -99 no-data (not tagged as nodata). 2 of 48 tiles in the south-west have no LiDAR (stub) and 6 are partly covered; features were only reported on real LiDAR terrain. The south-west corner borders Saggart Hill / Slievethoul, which has no open LiDAR. RGB is a watermarked stub everywhere, so evidence is hillshade and LRM only. Operator review after analysis: 26 of 34 raw candidates rejected (quarries, gravel workings and spoil, pits with spoil aprons, modern buildings, yards and roadside platforms, straight removed boundaries or service lines, reservoir edges, field boundaries, faint or indistinct rings and mounds), and confidences lowered on the kept candidates. Candidates are unverified AI analysis of public data. Inclusive re-review (31 Dec 2026): candidates previously rejected as faint, ambiguous or low confidence (small hollows, pits, depressions, faint rings, mounds and ridges) were restored at low confidence (0.10-0.20), keeping only clearly modern or non-archaeological features rejected; 23 restored here. Candidate count 8 -> 31. Existing candidate IDs are unchanged; restored candidates are appended.",
+    "candidate_count": 31,
     "smr_recall": {
       "smr_records": 28,
-      "within_50m": 7,
-      "within_60m": 7,
-      "recall_50m": 0.25,
-      "recall_60m": 0.25,
+      "within_50m": 8,
+      "within_60m": 8,
+      "recall_50m": 0.2857,
+      "recall_60m": 0.2857,
       "records": [
         {
           "smrs": "DU021-041",
           "monument_class": "Ecclesiastical site",
-          "distance_m": 695.1,
-          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C08"
+          "distance_m": 281.6,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C09"
         },
         {
           "smrs": "DU021-042",
           "monument_class": "Chapel",
-          "distance_m": 679.4,
-          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C08"
+          "distance_m": 266.2,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C09"
         },
         {
           "smrs": "DU021-043",
           "monument_class": "Ritual site - holy well",
-          "distance_m": 1252.9,
-          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C01"
+          "distance_m": 300.5,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C19"
         },
         {
           "smrs": "DU021-047",
@@ -753,20 +753,20 @@
         {
           "smrs": "DU021-050",
           "monument_class": "Linear earthwork",
-          "distance_m": 1054.6,
-          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C01"
+          "distance_m": 580.6,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C19"
         },
         {
           "smrs": "DU024-006",
           "monument_class": "Mound",
-          "distance_m": 400.4,
-          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C08"
+          "distance_m": 146.6,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C16"
         },
         {
           "smrs": "DU024-007",
           "monument_class": "Barrow - ring-barrow",
-          "distance_m": 478.0,
-          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C07"
+          "distance_m": 240.1,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C12"
         },
         {
           "smrs": "DU024-008",
@@ -801,32 +801,32 @@
         {
           "smrs": "DU024-010",
           "monument_class": "Barrow - ring-barrow",
-          "distance_m": 810.1,
-          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C05"
+          "distance_m": 361.0,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C25"
         },
         {
           "smrs": "DU024-011",
           "monument_class": "Barrow - ring-barrow",
-          "distance_m": 496.4,
-          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C05"
+          "distance_m": 24.0,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C25"
         },
         {
           "smrs": "DU024-012001",
           "monument_class": "Ritual site - holy well",
-          "distance_m": 598.1,
-          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C03"
+          "distance_m": 539.6,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C13"
         },
         {
           "smrs": "DU024-012002",
           "monument_class": "Cross-inscribed stone",
-          "distance_m": 599.7,
-          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C03"
+          "distance_m": 542.1,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C13"
         },
         {
           "smrs": "DU024-013",
           "monument_class": "Standing stone",
-          "distance_m": 590.0,
-          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C04"
+          "distance_m": 201.4,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C13"
         },
         {
           "smrs": "DU024-014",
@@ -849,8 +849,8 @@
         {
           "smrs": "DU024-018",
           "monument_class": "Mound",
-          "distance_m": 604.9,
-          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C04"
+          "distance_m": 487.7,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C22"
         },
         {
           "smrs": "DU024-021",
@@ -873,14 +873,14 @@
         {
           "smrs": "DU024-036",
           "monument_class": "Mound",
-          "distance_m": 1459.7,
-          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C03"
+          "distance_m": 296.8,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C23"
         },
         {
           "smrs": "DU024-037",
           "monument_class": "Cairn - unclassified",
-          "distance_m": 965.6,
-          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C04"
+          "distance_m": 382.0,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C23"
         }
       ]
     }
@@ -1162,6 +1162,769 @@
         "best_evidence": "combined",
         "tile_stack_id": "a6715db56b93",
         "source_finding_id": "05a33553aea6",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C09",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.467588901368262,
+          53.26769678152954
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C09",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 702222.4999999999,
+        "itm_n": 725246.4999999997,
+        "bbox_itm": [
+          702189.9999999999,
+          725188.9999999997,
+          702254.9999999999,
+          725303.9999999997
+        ],
+        "category": "other",
+        "confidence": 0.12,
+        "score": 0.06,
+        "description": "Two adjacent smooth, flat oval areas (~55 x 55 m and ~45 x 40 m) with a curved bank on the north-east side. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Both read in the hillshade as unusually smooth, level ovals with crisp curved edges, and show weakly in the LRM. Next to roadside buildings, so ponds, landscaped lawns or a reclaimed hollow are likely; flagged because the shapes are distinctive.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "2bf12a8689bf",
+        "source_finding_id": "rcae0be64383",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.434671627802307,
+          53.27289139544877
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C10",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 704405.4999999999,
+        "itm_n": 725872.0312500008,
+        "bbox_itm": [
+          704312.9999999999,
+          725756.2500000003,
+          704497.9999999999,
+          725987.8125000013
+        ],
+        "category": "earthwork",
+        "confidence": 0.15,
+        "score": 0.1485,
+        "description": "Long straight raised linear ridge running NE-SW for ~300 m, crossing the open field diagonally. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Clear continuous ridge in the hillshade with a matching linear high in the LRM. It continues the line of a hedged boundary to the south-west, so a removed field boundary, track or buried service line is the most likely explanation; low interest.",
+        "best_evidence": "combined",
+        "tile_stack_id": "88a73e5d2a8a",
+        "source_finding_id": "r2ee29803f5c",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C11",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.434776430183174,
+          53.27104882864799
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C11",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 704402.9999999999,
+        "itm_n": 725666.875,
+        "bbox_itm": [
+          704347.9999999999,
+          725634.3749999999,
+          704457.9999999999,
+          725699.3750000001
+        ],
+        "category": "other",
+        "confidence": 0.12,
+        "score": 0.066,
+        "description": "Patch of irregular raised ground and small mounds ~100 m across. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Lumpy relief in the hillshade with a distinct raised platform in the LRM. Could be farm debris, spoil or the site of a former building; unclear.",
+        "best_evidence": "combined",
+        "tile_stack_id": "88a73e5d2a8a",
+        "source_finding_id": "r2bf6450812f",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C12",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.461106876229125,
+          53.260544247481974
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C12",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 702671.9999999999,
+        "itm_n": 724459.9999999997,
+        "bbox_itm": [
+          702657.9999999999,
+          724445.9999999997,
+          702685.9999999999,
+          724473.9999999997
+        ],
+        "category": "ground_impression",
+        "confidence": 0.15,
+        "score": 0.1237,
+        "description": "Circular pit ~10 m across with a raised spoil apron on its south-east side, in open heath. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "The hillshade shows a sharp dark hollow with a bright mound beside it; the LRM shows a round low (blue) inside a broad raised (red) apron. Possibly a trial pit, shaft, quarry scoop or swallow hole; it is isolated and not on a track.",
+        "best_evidence": "combined",
+        "tile_stack_id": "aa994fe3e9dc",
+        "source_finding_id": "red5a58bf32c",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C13",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.442451310417035,
+          53.25067580579748
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C13",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 703940.4999999999,
+        "itm_n": 723388.9999999997,
+        "bbox_itm": [
+          703911.9999999999,
+          723357.9999999997,
+          703968.9999999999,
+          723419.9999999997
+        ],
+        "category": "other",
+        "confidence": 0.12,
+        "score": 0.066,
+        "description": "Hook-shaped curving ditch/hollow ~50 m across partly enclosing a small raised area. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "The hillshade shows a sharp curved dark scarp forming a '?' shape; the LRM shows a curved low (blue) wrapping round a raised core. It could be a small quarry scoop with a worked face, a pond, or the remains of a ditched enclosure; unclear.",
+        "best_evidence": "combined",
+        "tile_stack_id": "7c019c365c6e",
+        "source_finding_id": "r6776ec1e75e",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C14",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.441234328161286,
+          53.25014308641144
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C14",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 704022.9999999999,
+        "itm_n": 723331.4999999997,
+        "bbox_itm": [
+          703999.9999999999,
+          723288.9999999997,
+          704045.9999999999,
+          723373.9999999997
+        ],
+        "category": "other",
+        "confidence": 0.12,
+        "score": 0.066,
+        "description": "Row of three steep-sided, crisp oval mounds, each ~10-20 m long, aligned N-S on the east edge. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Strong black shadows in the hillshade show steep relief, and the LRM shows three discrete high (red) blobs. The crispness suggests recent material (spoil, dumped soil or stockpiles) rather than ancient mounds; worth checking for dumping.",
+        "best_evidence": "combined",
+        "tile_stack_id": "7c019c365c6e",
+        "source_finding_id": "rf8f08a942b9",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C15",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.438501385923658,
+          53.25091174309401
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C15",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 704203.4999999999,
+        "itm_n": 723420.9999999997,
+        "bbox_itm": [
+          704183.9999999999,
+          723397.9999999997,
+          704222.9999999999,
+          723443.9999999997
+        ],
+        "category": "ground_impression",
+        "confidence": 0.15,
+        "score": 0.1237,
+        "description": "Pit/hollow ~15 m across with a raised spoil apron on its south side. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "The hillshade shows a crisp hollow with a bright rim; the LRM shows a strong round low next to a raised apron. Possibly a quarry scoop, trial pit or former lime-kiln or well site.",
+        "best_evidence": "combined",
+        "tile_stack_id": "7c998584efd0",
+        "source_finding_id": "r3075fe82cc9",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C16",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.469047352572444,
+          53.25981510032849
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C16",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 702143.9999999999,
+        "itm_n": 724367.4999999997,
+        "bbox_itm": [
+          702087.9999999999,
+          724324.9999999997,
+          702199.9999999999,
+          724409.9999999997
+        ],
+        "category": "structure",
+        "confidence": 0.12,
+        "score": 0.0924,
+        "description": "Cluster of crisp circular and figure-of-eight embanked hollows (~15-25 m each) beside a rectangular platform. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "The hillshade shows sharp-edged round rims with sunken interiors; the LRM shows round lows ringed by highs. The crisp geometry and position beside the farm road suggest modern tanks, ponds or demolished farm structures rather than archaeology; low priority.",
+        "best_evidence": "combined",
+        "tile_stack_id": "8a6396d90a1d",
+        "source_finding_id": "r32e5384bcd7",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C17",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.4696701532694325,
+          53.258744540917185
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C17",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 702104.9999999999,
+        "itm_n": 724247.4999999997,
+        "bbox_itm": [
+          702059.9999999999,
+          724189.9999999997,
+          702149.9999999999,
+          724304.9999999997
+        ],
+        "category": "other",
+        "confidence": 0.12,
+        "score": 0.066,
+        "description": "Elongated mound ~90 m long with small circular pits on its top. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Raised elongated body in both layers, with small pits in the hillshade. Probably spoil or dumped material; could be checked for dumping.",
+        "best_evidence": "combined",
+        "tile_stack_id": "8a6396d90a1d",
+        "source_finding_id": "ra0a89bc5d00",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C18",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.429083394734662,
+          53.27250752815496
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C18",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 704779.140625,
+        "itm_n": 725837.5000000007,
+        "bbox_itm": [
+          704736.1718749999,
+          725792.8125000005,
+          704822.109375,
+          725882.1875000008
+        ],
+        "category": "other",
+        "confidence": 0.12,
+        "score": 0.066,
+        "description": "Cluster of irregular hollows and scarps on the ravine's west lip, ~100 m across. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows angular scarps and pits; LRM shows several closed lows. Most likely disused small quarry or gravel digging; flagged only as a low-priority check.",
+        "best_evidence": "combined",
+        "tile_stack_id": "95c488a5a3a5",
+        "source_finding_id": "rb146aec15d1",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C19",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.447457496136161,
+          53.26948108255186
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C19",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 703560.9999999999,
+        "itm_n": 725473.9999999997,
+        "bbox_itm": [
+          703535.9999999999,
+          725447.9999999997,
+          703585.9999999999,
+          725499.9999999997
+        ],
+        "category": "structure",
+        "confidence": 0.12,
+        "score": 0.0924,
+        "description": "Small square banked feature ~40 x 40 m with internal divisions on the western field edge. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "The hillshade shows a crisp square outline with a cross-wall; the LRM shows raised corners/segments (red) around a low interior. Probably a ruined farmstead, a walled yard or a small enclosure; it is not part of the current field pattern and no modern buildings are visible.",
+        "best_evidence": "combined",
+        "tile_stack_id": "e044c2988af8",
+        "source_finding_id": "re13a27dcc37",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C20",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.430543783736109,
+          53.26429824563586
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C20",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 704701.796875,
+        "itm_n": 724921.9999999997,
+        "bbox_itm": [
+          704620.1562499999,
+          724831.9999999997,
+          704783.4375,
+          725011.9999999997
+        ],
+        "category": "earthwork",
+        "confidence": 0.15,
+        "score": 0.1485,
+        "description": "Bundle of three or four parallel curving banks and hollows ~200 m long running NW-SE towards the farm area. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "The hillshade shows several closely spaced parallel banks and sunken strips; the LRM shows alternating linear highs and lows. Most likely a hollow way or several superimposed lanes and boundaries; the multiple-bank form is a little unusual, so low-priority flag.",
+        "best_evidence": "combined",
+        "tile_stack_id": "86a5df218545",
+        "source_finding_id": "rbcd4fce4283",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C21",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.459137903147948,
+          53.2444303114388
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C21",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 702841.9999999999,
+        "itm_n": 722669.9999999997,
+        "bbox_itm": [
+          702829.9999999999,
+          722655.9999999997,
+          702853.9999999999,
+          722683.9999999997
+        ],
+        "category": "other",
+        "confidence": 0.12,
+        "score": 0.066,
+        "description": "Faint small ring ~15-20 m across in pasture just south of the farm yards. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "The hillshade shows a faint circular rim; the LRM shows a weak ring of slightly raised ground. Possibly a hut-site or small ring feature, but a former stack stand or animal feeding area is just as likely; low confidence.",
+        "best_evidence": "combined",
+        "tile_stack_id": "24514844e36b",
+        "source_finding_id": "rfc3042b684a",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C22",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.428114531081809,
+          53.24447460884442
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C22",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 704912.34375,
+        "itm_n": 722719.9999999997,
+        "bbox_itm": [
+          704895.15625,
+          722697.9999999997,
+          704929.53125,
+          722741.9999999997
+        ],
+        "category": "enclosure",
+        "confidence": 0.18,
+        "score": 0.1881,
+        "description": "Small circular bank ~25-30 m across enclosing a slightly dished interior, just north of the road and stream. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "The hillshade shows a fairly continuous curved rim with a darker interior; the LRM shows a weak ring of highs and a small central high. It is not part of the field-bank or track pattern. Possibly a small ringfort or hut enclosure, or a roadside pound or stack stand; moderate-low confidence.",
+        "best_evidence": "combined",
+        "tile_stack_id": "5a104bbe7223",
+        "source_finding_id": "r8f73c9e9128",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C23",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.451140600511701,
+          53.24431766734177
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C23",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 703375.9999999999,
+        "itm_n": 722668.9999999997,
+        "bbox_itm": [
+          703359.9999999999,
+          722651.9999999997,
+          703391.9999999999,
+          722685.9999999997
+        ],
+        "category": "ground_impression",
+        "confidence": 0.15,
+        "score": 0.1237,
+        "description": "Small round pit/hollow ~15-20 m across with a bright rim, on the slope above the reservoir. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "A sharp hollow in the hillshade and a discrete round low (blue) in the LRM. Could be a small pond, quarry scoop or spring hollow; low priority.",
+        "best_evidence": "combined",
+        "tile_stack_id": "0a2ecb10afbd",
+        "source_finding_id": "r6aaa07752c5",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C24",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.445443728702354,
+          53.273744354611864
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C24",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 703684.9999999999,
+        "itm_n": 725951.2500000012,
+        "bbox_itm": [
+          703663.9999999999,
+          725935.000000001,
+          703705.9999999999,
+          725967.5000000012
+        ],
+        "category": "barrow",
+        "confidence": 0.18,
+        "score": 0.1881,
+        "description": "Sub-circular raised mound ~18-20 m across on open hillside beside a field bank. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "The LRM shows a compact, clearly bounded high (red) blob; the hillshade shows a rounded knoll with a slightly uneven top, separate from the linear bank just south of it. Could be a barrow/cairn, but a natural knoll, rock outcrop or spoil heap is also plausible.",
+        "best_evidence": "combined",
+        "tile_stack_id": "77d37b503b09",
+        "source_finding_id": "r021ec49225a",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C25",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.433691217540659,
+          53.25869517130499
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C25",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 704505.4999999999,
+        "itm_n": 724293.9999999997,
+        "bbox_itm": [
+          704462.9999999999,
+          724267.9999999997,
+          704547.9999999999,
+          724319.9999999997
+        ],
+        "category": "fulacht_fiadh",
+        "confidence": 0.18,
+        "score": 0.1129,
+        "description": "Crescent/horseshoe-shaped mound ~35 x 15 m opening to the south-west, with a circular pit ~15 m across just west of it, beside a drainage gully. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "The hillshade shows a clear curved raised bank with a hollow on its concave side; the LRM shows a crescent high (red) and a separate round low (blue). Horseshoe form next to a watercourse fits a fulacht fiadh, though it is on the large side; a small quarry scoop with its spoil is the main alternative.",
+        "best_evidence": "combined",
+        "tile_stack_id": "b31b7a7308c5",
+        "source_finding_id": "rd0e3761ca07",
+        "nearest_smr": {
+          "smrs": "DU024-011",
+          "monument_class": "Barrow - ring-barrow",
+          "distance_m": 24.0
+        },
+        "smr_matched": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C26",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.462037565952873,
+          53.2419151705432
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C26",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 702654.4999999999,
+        "itm_n": 722385.9999999997,
+        "bbox_itm": [
+          702596.9999999999,
+          722327.9999999997,
+          702711.9999999999,
+          722443.9999999997
+        ],
+        "category": "enclosure",
+        "confidence": 0.18,
+        "score": 0.1881,
+        "description": "Large curvilinear ditch and bank, ~110 m across, forming the rounded southern and eastern side of an enclosed area. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "The LRM shows a continuous curved low (ditch) with a bank inside it; the hillshade shows the same smooth arc, with possible hedge or tree stumps along it. It lies on real LiDAR east of the no-data strip. The smooth curve differs from the straighter boundaries nearby, so it may be an early large enclosure, though a curving upland field boundary is equally likely.",
+        "best_evidence": "combined",
+        "tile_stack_id": "d169bc1ae842",
+        "source_finding_id": "r794f80ced82",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C27",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.461256621606024,
+          53.273073159858455
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C27",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 702631.9999999999,
+        "itm_n": 725853.7500000007,
+        "bbox_itm": [
+          702511.9999999999,
+          725723.7500000002,
+          702751.9999999999,
+          725983.7500000012
+        ],
+        "category": "earthwork",
+        "confidence": 0.15,
+        "score": 0.1485,
+        "description": "Long, faint curvilinear scarp/bank ~250 m long sweeping in an arc across the western field, not aligned with current boundaries. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Visible in the hillshade as a soft curved break of slope running from the stream side near the top down and west to the tile edge; a faint matching band shows in the LRM. Most likely a removed curvilinear field boundary or old headland, but the broad arc could also be part of a large enclosure; worth a second look.",
+        "best_evidence": "combined",
+        "tile_stack_id": "067f08d93d8e",
+        "source_finding_id": "ra17b773d4ac",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C28",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.457342949058002,
+          53.27349726190246
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C28",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 702891.9999999999,
+        "itm_n": 725906.5625000009,
+        "bbox_itm": [
+          702866.9999999999,
+          725882.1875000008,
+          702916.9999999999,
+          725930.937500001
+        ],
+        "category": "geometric_anomaly",
+        "confidence": 0.12,
+        "score": 0.1056,
+        "description": "Small rectangular embanked feature ~40 x 50 m with a sunken interior. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a crisp rectangular bank outline; the LRM shows a strong low (blue) interior. Could be a pond, sheepfold or ruined farm enclosure; not obviously a current field.",
+        "best_evidence": "combined",
+        "tile_stack_id": "067f08d93d8e",
+        "source_finding_id": "rca470e818d1",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C29",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.461084424109366,
+          53.27327541338275
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C29",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 702642.9999999999,
+        "itm_n": 725876.5000000008,
+        "bbox_itm": [
+          702633.9999999999,
+          725869.1875000008,
+          702651.9999999999,
+          725883.8125000008
+        ],
+        "category": "other",
+        "confidence": 0.12,
+        "score": 0.06,
+        "description": "Tiny isolated mound ~6-8 m across in open pasture. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Small raised dot in the hillshade, barely visible in LRM. Probably a stump, feed point or spoil, but isolated low mounds are worth a quick check.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "067f08d93d8e",
+        "source_finding_id": "r89fa7d07cb2",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C30",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.43485124159068,
+          53.254634343665444
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C30",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 704437.9999999999,
+        "itm_n": 723840.4999999997,
+        "bbox_itm": [
+          704352.9999999999,
+          723757.9999999997,
+          704522.9999999999,
+          723922.9999999997
+        ],
+        "category": "ground_impression",
+        "confidence": 0.15,
+        "score": 0.1237,
+        "description": "Scatter of four small circular pits (~8-15 m), one with a spoil mound beside it. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "The LRM shows several discrete round lows (blue); the hillshade shows sharp hollows with bright rims. Possibly trial pits, small quarry scoops or shake holes; the group is unusual in open pasture.",
+        "best_evidence": "combined",
+        "tile_stack_id": "a1bd4c35f33a",
+        "source_finding_id": "rab04c4b69b8",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C31",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.456618339652485,
+          53.26926297806009
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C31",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 702950.4999999999,
+        "itm_n": 725436.4999999997,
+        "bbox_itm": [
+          702916.9999999999,
+          725368.9999999997,
+          702983.9999999999,
+          725503.9999999997
+        ],
+        "category": "earthwork",
+        "confidence": 0.15,
+        "score": 0.1485,
+        "description": "Curving ditch forming a loop/arc ~45 x 120 m inside the north-east field, apparently cut by the modern internal field boundary. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "The LRM shows a clear curved low (blue) channel forming an arc that does not follow any current boundary; the hillshade shows the matching curved shadow. Because it seems to pass under the E-W hedge it may predate the field layout: possibly a former watercourse, an old boundary or part of an enclosure ditch.",
+        "best_evidence": "combined",
+        "tile_stack_id": "5a75394c126c",
+        "source_finding_id": "rc68f1b8ab20",
         "nearest_smr": null,
         "smr_matched": false
       }
