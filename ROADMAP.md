@@ -7,6 +7,9 @@ Joe approved the merge and redeploy on 30 Dec 2026 at 17:56 Dublin time. PR #9 w
 
 Anomaly is handed to its operating bot **oo-anomaly** as of 30 Dec 2026. Merges, deploys and paid services still need Joe's approval.
 
+## Kilakee west / Glenasmole batch (31 Dec 2026)
+- **Batch `kilakee-west-itm706-723-2026-12-31`** (run `3c76e9166b55`, blind): 10 cells, E 706000-710000, N 723000-726000, minus ITM_708_724 and ITM_709_724, which were already in the Kilakee north batch. All 48 tiles have real LiDAR. Claude Code reported 59 candidates; operator review rejected 55, leaving **4 candidates** (3 ringforts, 1 barrow). **SMR recall: 1/17** within 50 m and 60 m. Draft PR on `batch/kilakee-west`, stacked on `batch/saggart-lugg`, awaiting Joe's review; not merged or deployed. Later: Tibradden east.
+
 ## Saggart / Lugg batch (31 Dec 2026)
 - **Batch `saggart-lugg-itm702-722-2026-12-31`** (run `6cbcc8cbff05`, blind): 12 cells, E 702000-705000, N 722000-726000. 2 of 48 tiles have no LiDAR and 6 are partly covered. Claude Code reported 34 candidates; operator review rejected 26, leaving **8 candidates** (3 barrows, 3 enclosures, 1 ringfort, 1 cluster of small mounds). **SMR recall: 7/28** within 50 m and 60 m. Draft PR on `batch/saggart-lugg`, stacked on `batch/kilakee`, awaiting Joe's review; not merged or deployed. Next: Kilakee west / Glenasmole; later, Tibradden east.
 - **Saggart Hill / Slievethoul itself has no open LiDAR**, so it stays unanalysed.
