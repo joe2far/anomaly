@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import ts from "typescript";
+import { validateStyleMin } from "@maplibre/maplibre-gl-style-spec";
 
 const root = new URL("../", import.meta.url);
 
@@ -31,14 +32,15 @@ function evaluate(expr, props, zoom) {
   if (op === "interpolate") {
     const x = evaluate(args[1], props, zoom);
     const stops = args.slice(2);
-    if (x <= stops[0]) return stops[1];
+    const v = (i) => evaluate(stops[i], props, zoom);
+    if (x <= stops[0]) return v(1);
     for (let i = 2; i < stops.length; i += 2) {
       if (x <= stops[i]) {
         const t = (x - stops[i - 2]) / (stops[i] - stops[i - 2]);
-        return stops[i - 1] + t * (stops[i + 1] - stops[i - 1]);
+        return v(i - 1) + t * (v(i + 1) - v(i - 1));
       }
     }
-    return stops[stops.length - 1];
+    return v(stops.length - 1);
   }
   throw new Error("unsupported op " + op);
 }
@@ -59,4 +61,23 @@ test("static map uses the confidence styling on both candidate layers", () => {
   const src = readFileSync(new URL("src/static/StaticMap.tsx", root), "utf8");
   assert.equal((src.match(/candidateRadius\(\[\[6, 3\]/g) || []).length, 2);
   assert.equal((src.match(/"circle-opacity": CONFIDENCE_OPACITY/g) || []).length, 2);
+});
+
+test("candidate styling is valid MapLibre style", async () => {
+  const s = await load();
+  const style = {
+    version: 8,
+    sources: { candidates: { type: "geojson", data: { type: "FeatureCollection", features: [] } } },
+    layers: [{
+      id: "candidates-new",
+      type: "circle",
+      source: "candidates",
+      paint: {
+        "circle-radius": s.candidateRadius([[6, 3], [13, 6], [17, 10]]),
+        "circle-opacity": s.CONFIDENCE_OPACITY,
+        "circle-stroke-opacity": s.CONFIDENCE_OPACITY,
+      },
+    }],
+  };
+  assert.deepEqual(validateStyleMin(style).map((e) => e.message), []);
 });
