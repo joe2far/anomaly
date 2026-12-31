@@ -116,3 +116,6 @@ Built, merged and deployed:
 ## Later
 - More areas and sources (OSi historic maps, LPS aerial, NI HER).
 - Shareable outputs: now the static site (see above), live since 29 Dec 2026; redeploys need Joe's approval. Joe decided on 29 Dec 2026 to publish exact points.
+
+## Tibradden east batch (31 Dec 2026)
+- **Batch `tibradden-east-itm715-722-2026-12-31`** (run `0b5d4297586f`, blind): 15 cells, ITM E 715000-719000 x N 722000-726000, excluding ITM_715_724 (already published in Kilakee north). All 64 tiles have real LiDAR. Claude Code reported 35 candidates; 3 were in the already published cell, and operator review rejected 27 of the rest, leaving **5 candidates**: 2 enclosures, 2 barrows and 1 structure (confidences 0.40 x2, 0.25 x3). **SMR recall: 2/48** within 50 m and 60 m (4.2%). Draft PR on `batch/tibradden-east`, from main; not merged or deployed.
