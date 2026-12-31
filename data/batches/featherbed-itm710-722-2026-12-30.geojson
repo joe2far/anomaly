@@ -111,7 +111,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "3c7f79d79ea0",
@@ -215,7 +215,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "7223fe792d21",
@@ -241,7 +241,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "7c1690679d49",
@@ -267,7 +267,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "7fbb1ad0a9f5",
@@ -358,7 +358,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "93245e677bd6",
@@ -410,7 +410,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "ac8657506dba",
@@ -599,14 +599,14 @@
       }
     ],
     "blind": true,
-    "notes": "Blind run (nearby_smr stripped). LiDAR is 2 m OPW NASC DTM via the GSI LiDAR coverage layer; the southern part of the block has no open LiDAR and those tiles are STUB or partly no-data. RGB is a watermarked stub everywhere, so evidence is hillshade and LRM only. Operator review after analysis: 15 of 38 raw candidates rejected (quarries, landslips, forestry ploughing/compartments, modern tracks and farm structures, indistinct traces) and 4 downgraded; best_evidence set to combined for 19 kept candidates visible in both hillshade and LRM (the run prompt had wrongly forbidden combined). Candidates are unverified AI analysis of public data.",
-    "candidate_count": 23,
+    "notes": "Blind run (nearby_smr stripped). LiDAR is 2 m OPW NASC DTM via the GSI LiDAR coverage layer; the southern part of the block has no open LiDAR and those tiles are STUB or partly no-data. RGB is a watermarked stub everywhere, so evidence is hillshade and LRM only. Operator review after analysis: 15 of 38 raw candidates rejected (quarries, landslips, forestry ploughing/compartments, modern tracks and farm structures, indistinct traces) and 4 downgraded; best_evidence set to combined for 19 kept candidates visible in both hillshade and LRM (the run prompt had wrongly forbidden combined). Candidates are unverified AI analysis of public data. Inclusive re-review (31 Dec 2026): candidates previously rejected as faint, ambiguous or low confidence (small hollows, pits, depressions, faint rings, mounds and ridges) were restored at low confidence (0.10-0.20), keeping only clearly modern or non-archaeological features rejected; 6 restored here. Candidate count 23 -> 29. Existing candidate IDs are unchanged; restored candidates are appended.",
+    "candidate_count": 29,
     "smr_recall": {
       "smr_records": 27,
       "within_50m": 4,
-      "within_60m": 4,
+      "within_60m": 6,
       "recall_50m": 0.1481,
-      "recall_60m": 0.1481,
+      "recall_60m": 0.2222,
       "records": [
         {
           "smrs": "DU025-001001",
@@ -641,8 +641,8 @@
         {
           "smrs": "DU025-006",
           "monument_class": "Megalithic tomb - portal tomb",
-          "distance_m": 321.4,
-          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C20"
+          "distance_m": 197.4,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C29"
         },
         {
           "smrs": "DU025-019001",
@@ -731,26 +731,26 @@
         {
           "smrs": "DU025-020001",
           "monument_class": "Enclosure",
-          "distance_m": 540.3,
-          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C14"
+          "distance_m": 336.3,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C28"
         },
         {
           "smrs": "DU025-020002",
           "monument_class": "Enclosure",
-          "distance_m": 541.1,
-          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C14"
+          "distance_m": 335.9,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C28"
         },
         {
           "smrs": "DU025-021001",
           "monument_class": "Standing stone",
-          "distance_m": 393.6,
-          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C01"
+          "distance_m": 305.2,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C24"
         },
         {
           "smrs": "DU025-021002",
           "monument_class": "Enclosure",
-          "distance_m": 392.4,
-          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C01"
+          "distance_m": 293.0,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C24"
         },
         {
           "smrs": "DU025-022",
@@ -761,14 +761,14 @@
         {
           "smrs": "DU025-023001",
           "monument_class": "Cairn - burial cairn",
-          "distance_m": 830.8,
-          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C06"
+          "distance_m": 58.1,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C25"
         },
         {
           "smrs": "DU025-023002",
           "monument_class": "Inscribed stone",
-          "distance_m": 844.6,
-          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C06"
+          "distance_m": 58.5,
+          "nearest_candidate": "featherbed-itm710-722-2026-12-30-C25"
         }
       ]
     }
@@ -1537,6 +1537,208 @@
         "best_evidence": "lrm",
         "tile_stack_id": "665fb90b5418",
         "source_finding_id": "1cbcc81a07d3",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "featherbed-itm710-722-2026-12-30-C24",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.327593648280874,
+          53.25019366245404
+        ]
+      },
+      "properties": {
+        "id": "featherbed-itm710-722-2026-12-30-C24",
+        "batch_id": "featherbed-itm710-722-2026-12-30",
+        "itm_e": 711605.9999999999,
+        "itm_n": 723508.4999999997,
+        "bbox_itm": [
+          711570.9999999999,
+          723480.9999999997,
+          711640.9999999999,
+          723535.9999999997
+        ],
+        "category": "ground_impression",
+        "confidence": 0.15,
+        "score": 0.1125,
+        "description": "Sub-circular hollow with a raised rim near the top edge. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Negative LRM blob with a positive rim, matching a hollow in the hillshade. Probably a pit or small quarry.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "8f0ad67eb5f0",
+        "source_finding_id": "rabb7e4c93cb",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "featherbed-itm710-722-2026-12-30-C25",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.279643362273593,
+          53.23893655706726
+        ]
+      },
+      "properties": {
+        "id": "featherbed-itm710-722-2026-12-30-C25",
+        "batch_id": "featherbed-itm710-722-2026-12-30",
+        "itm_e": 714835.7734375,
+        "itm_n": 722331.9999999997,
+        "bbox_itm": [
+          714795.5781249999,
+          722256.9999999997,
+          714875.96875,
+          722406.9999999997
+        ],
+        "category": "ground_impression",
+        "confidence": 0.15,
+        "score": 0.0675,
+        "description": "Irregular dark hollows with a short curving bank. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Group of deep hollows in the hillshade next to a diagonal track, with a short curved bank on the SW side. Could be old turf or stone extraction pits.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "a4937eea31a5",
+        "source_finding_id": "r043f37d8a7e",
+        "nearest_smr": {
+          "smrs": "DU025-023001",
+          "monument_class": "Cairn - burial cairn",
+          "distance_m": 58.1
+        },
+        "smr_matched": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "featherbed-itm710-722-2026-12-30-C26",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.300411107254717,
+          53.239926629827615
+        ]
+      },
+      "properties": {
+        "id": "featherbed-itm710-722-2026-12-30-C26",
+        "batch_id": "featherbed-itm710-722-2026-12-30",
+        "itm_e": 713446.9999999999,
+        "itm_n": 722408.9999999997,
+        "bbox_itm": [
+          713421.9999999999,
+          722393.9999999997,
+          713471.9999999999,
+          722423.9999999997
+        ],
+        "category": "structure",
+        "confidence": 0.12,
+        "score": 0.084,
+        "description": "Small cluster of knobs at a track junction. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Several small raised bumps at the junction of two tracks in the hillshade. Could be a ruin, a gateway or spoil. Low confidence.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "77402e07d7c6",
+        "source_finding_id": "r30e8fa14ec0",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "featherbed-itm710-722-2026-12-30-C27",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.30891065771626,
+          53.242474350486056
+        ]
+      },
+      "properties": {
+        "id": "featherbed-itm710-722-2026-12-30-C27",
+        "batch_id": "featherbed-itm710-722-2026-12-30",
+        "itm_e": 712872.9999999999,
+        "itm_n": 722678.9999999997,
+        "bbox_itm": [
+          712837.9999999999,
+          722661.9999999997,
+          712907.9999999999,
+          722695.9999999997
+        ],
+        "category": "structure",
+        "confidence": 0.12,
+        "score": 0.084,
+        "description": "Small group of bumps beside the road. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Small hummocks next to the straight road in the hillshade. Could be a ruin, a lay-by or spoil.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "2a682c475e83",
+        "source_finding_id": "ra3d2f58acd7",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "featherbed-itm710-722-2026-12-30-C28",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.3252781995091025,
+          53.243289699127025
+        ]
+      },
+      "properties": {
+        "id": "featherbed-itm710-722-2026-12-30-C28",
+        "batch_id": "featherbed-itm710-722-2026-12-30",
+        "itm_e": 711778.4999999999,
+        "itm_n": 722743.9999999997,
+        "bbox_itm": [
+          711635.9999999999,
+          722578.9999999997,
+          711920.9999999999,
+          722908.9999999997
+        ],
+        "category": "field_system",
+        "confidence": 0.15,
+        "score": 0.075,
+        "description": "Blocks of short parallel ridges (~10-15 m spacing) inside banked compartments. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Clear corrugation in the hillshade, with alternating ridges and furrows in the LRM, set in discrete blocks bounded by banks. Could be cultivation ridges (lazy beds) or forestry ploughing. The short, blocked layout leans slightly towards cultivation ridges.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "7de234bc8c96",
+        "source_finding_id": "r57885140f87",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "featherbed-itm710-722-2026-12-30-C29",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.284004565297802,
+          53.25342159415927
+        ]
+      },
+      "properties": {
+        "id": "featherbed-itm710-722-2026-12-30-C29",
+        "batch_id": "featherbed-itm710-722-2026-12-30",
+        "itm_e": 714505.9999999999,
+        "itm_n": 723936.5625000013,
+        "bbox_itm": [
+          714470.9999999999,
+          723886.718750001,
+          714540.9999999999,
+          723986.4062500015
+        ],
+        "category": "structure",
+        "confidence": 0.12,
+        "score": 0.084,
+        "description": "Small rectilinear plots or platforms. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Faint rectangles in the hillshade upslope. Possibly old buildings or garden plots.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "70dbf2faa648",
+        "source_finding_id": "r64635fe74b8",
         "nearest_smr": null,
         "smr_matched": false
       }

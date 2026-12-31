@@ -59,7 +59,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "0dc490a9305f",
@@ -72,7 +72,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 2
       },
       {
         "id": "143e04bb9005",
@@ -85,7 +85,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 2
       },
       {
         "id": "164abb61ffff",
@@ -111,7 +111,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "1e5a867ff5d4",
@@ -124,7 +124,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 2
       },
       {
         "id": "23c30d5d5006",
@@ -137,7 +137,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 3
       },
       {
         "id": "2734229f05b0",
@@ -150,7 +150,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "2ad4d952e00e",
@@ -176,7 +176,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "3ba6255e95b4",
@@ -241,7 +241,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 1
+        "candidate_count": 2
       },
       {
         "id": "690db50f211f",
@@ -267,7 +267,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 2
       },
       {
         "id": "710e0249e1be",
@@ -332,7 +332,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 3
       },
       {
         "id": "780e45d71e92",
@@ -345,7 +345,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 2
       },
       {
         "id": "7c0a5306d8ec",
@@ -358,7 +358,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "7dce280dec79",
@@ -371,7 +371,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "7e19272cec54",
@@ -384,7 +384,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 3
       },
       {
         "id": "82148af717f4",
@@ -397,7 +397,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 1
       },
       {
         "id": "845f7477227f",
@@ -410,7 +410,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 3
       },
       {
         "id": "87bb8115d578",
@@ -449,7 +449,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 1
+        "candidate_count": 3
       },
       {
         "id": "9eba7783801e",
@@ -501,7 +501,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 3
       },
       {
         "id": "a273efff7883",
@@ -540,7 +540,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 2
       },
       {
         "id": "a9522104c904",
@@ -553,7 +553,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 2
       },
       {
         "id": "b588430649bd",
@@ -566,7 +566,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 2
       },
       {
         "id": "b98e33719588",
@@ -579,7 +579,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 2
       },
       {
         "id": "bfcbdca73d76",
@@ -618,7 +618,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 0
+        "candidate_count": 3
       },
       {
         "id": "df0d1eb44e8e",
@@ -657,7 +657,7 @@
         "status": "done",
         "skipped": false,
         "skip_reason": null,
-        "candidate_count": 2
+        "candidate_count": 3
       }
     ],
     "analyser": "claude_code",
@@ -703,98 +703,98 @@
       }
     ],
     "blind": true,
-    "notes": "Blind run (nearby_smr stripped). LiDAR is 2 m OPW NASC DTM; the OPW NASC coverage layer was put first in ANOMALY_GSI_LIDAR_COVERAGE_LAYERS because TII tiles here can be almost all -99 no-data (not tagged as nodata), and stale cached renders were cleared before the run. All 48 tiles have real LiDAR. The analysis run covered the 4 x 3 km rectangle E 706000-710000, N 723000-726000; cells ITM_708_724 and ITM_709_724 were already published in the Kilakee north batch and are left out of this batch. RGB is a watermarked stub everywhere, so evidence is hillshade and LRM only. Operator review after analysis: 55 of 59 raw candidates rejected (quarries and pits, spoil, natural gullies and knolls, field boundaries and strip fields, modern features, ponds or hollows, faint or indistinct traces), and confidences lowered on the kept candidates. Candidates are unverified AI analysis of public data.",
-    "candidate_count": 4,
+    "notes": "Blind run (nearby_smr stripped). LiDAR is 2 m OPW NASC DTM; the OPW NASC coverage layer was put first in ANOMALY_GSI_LIDAR_COVERAGE_LAYERS because TII tiles here can be almost all -99 no-data (not tagged as nodata), and stale cached renders were cleared before the run. All 48 tiles have real LiDAR. The analysis run covered the 4 x 3 km rectangle E 706000-710000, N 723000-726000; cells ITM_708_724 and ITM_709_724 were already published in the Kilakee north batch and are left out of this batch. RGB is a watermarked stub everywhere, so evidence is hillshade and LRM only. Operator review after analysis: 55 of 59 raw candidates rejected (quarries and pits, spoil, natural gullies and knolls, field boundaries and strip fields, modern features, ponds or hollows, faint or indistinct traces), and confidences lowered on the kept candidates. Candidates are unverified AI analysis of public data. Inclusive re-review (31 Dec 2026): candidates previously rejected as faint, ambiguous or low confidence (small hollows, pits, depressions, faint rings, mounds and ridges) were restored at low confidence (0.10-0.20), keeping only clearly modern or non-archaeological features rejected; 47 restored here. Candidate count 4 -> 51. Existing candidate IDs are unchanged; restored candidates are appended. Of the 55 restored Kilakee west findings, 8 lie in ITM_708_724 / ITM_709_724, which belong to the Kilakee north batch: 5 were added there and 3 duplicate restored Kilakee north candidates and were not added twice.",
+    "candidate_count": 51,
     "smr_recall": {
       "smr_records": 17,
-      "within_50m": 1,
-      "within_60m": 1,
-      "recall_50m": 0.0588,
-      "recall_60m": 0.0588,
+      "within_50m": 3,
+      "within_60m": 4,
+      "recall_50m": 0.1765,
+      "recall_60m": 0.2353,
       "records": [
         {
           "smrs": "DU021-055",
           "monument_class": "Ritual site - holy well",
-          "distance_m": 2071.3,
-          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C04"
+          "distance_m": 400.2,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C22"
         },
         {
           "smrs": "DU021-058",
           "monument_class": "Mound",
-          "distance_m": 1872.9,
-          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C04"
+          "distance_m": 154.6,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C22"
         },
         {
           "smrs": "DU021-059",
           "monument_class": "Enclosure",
-          "distance_m": 1715.4,
-          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C04"
+          "distance_m": 105.3,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C22"
         },
         {
           "smrs": "DU021-060001",
           "monument_class": "Church",
-          "distance_m": 1302.3,
-          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C04"
+          "distance_m": 172.1,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C29"
         },
         {
           "smrs": "DU021-060002",
           "monument_class": "Graveyard",
-          "distance_m": 1301.0,
-          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C04"
+          "distance_m": 173.1,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C29"
         },
         {
           "smrs": "DU021-061",
           "monument_class": "Church",
-          "distance_m": 1478.6,
-          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C04"
+          "distance_m": 415.5,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C39"
         },
         {
           "smrs": "DU022-025001",
           "monument_class": "Church",
-          "distance_m": 2532.9,
-          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C01"
+          "distance_m": 678.1,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C38"
         },
         {
           "smrs": "DU022-025002",
           "monument_class": "Graveyard",
-          "distance_m": 2532.9,
-          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C01"
+          "distance_m": 678.1,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C38"
         },
         {
           "smrs": "DU022-025003",
           "monument_class": "House - 16th/17th century",
-          "distance_m": 2527.2,
-          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C01"
+          "distance_m": 674.4,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C38"
         },
         {
           "smrs": "DU024-027001",
           "monument_class": "Cairn - unclassified",
-          "distance_m": 780.8,
-          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C02"
+          "distance_m": 80.9,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C32"
         },
         {
           "smrs": "DU024-027002",
           "monument_class": "Stone circle",
-          "distance_m": 780.8,
-          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C02"
+          "distance_m": 80.9,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C32"
         },
         {
           "smrs": "DU024-028",
           "monument_class": "Stone circle",
-          "distance_m": 740.5,
-          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C02"
+          "distance_m": 38.7,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C32"
         },
         {
           "smrs": "DU024-029",
           "monument_class": "Mound",
-          "distance_m": 702.6,
-          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C02"
+          "distance_m": 51.0,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C32"
         },
         {
           "smrs": "DU024-030",
           "monument_class": "Megalithic tomb - passage tomb",
-          "distance_m": 185.6,
-          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C02"
+          "distance_m": 22.1,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C40"
         },
         {
           "smrs": "DU024-031",
@@ -805,14 +805,14 @@
         {
           "smrs": "DU024-032",
           "monument_class": "Hut site",
-          "distance_m": 364.1,
-          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C02"
+          "distance_m": 188.1,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C27"
         },
         {
           "smrs": "DU024-043",
           "monument_class": "Mound",
-          "distance_m": 791.6,
-          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C03"
+          "distance_m": 275.8,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C51"
         }
       ]
     }
@@ -950,6 +950,1565 @@
         "best_evidence": "hillshade",
         "tile_stack_id": "5ea86d87bbe3",
         "source_finding_id": "d2819df9fa4d",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C05",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.393206067796978,
+          53.24870088989294
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C05",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 707231.5,
+        "itm_n": 723241.9999999992,
+        "bbox_itm": [
+          707199.0,
+          723196.9999999992,
+          707264.0,
+          723286.9999999992
+        ],
+        "category": "structure",
+        "confidence": 0.12,
+        "score": 0.0924,
+        "description": "Small cluster of rectilinear banks/footings ~20x60 m inside a field west of the long track. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows two or three small sharp-edged rectangular outlines beside a field wall; the LRM has a matching raised (red) spot with a hollow beside it. Too small and irregular for modern fieldwalls; could be a ruined cottage/outbuilding footprint or a stock pen.",
+        "best_evidence": "combined",
+        "tile_stack_id": "23c30d5d5006",
+        "source_finding_id": "rec657b4cb6e",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C06",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.389824575236662,
+          53.249958528629264
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C06",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 707454.0,
+        "itm_n": 723386.9999999992,
+        "bbox_itm": [
+          707404.0,
+          723301.9999999992,
+          707504.0,
+          723471.9999999992
+        ],
+        "category": "other",
+        "confidence": 0.12,
+        "score": 0.06,
+        "description": "Scatter of small discrete mounds/hollows on the slope east of the track. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows half a dozen small isolated bumps; LRM shows a few small red/blue spots. Could be clearance cairns, spoil from trial pits, or natural boulders.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "23c30d5d5006",
+        "source_finding_id": "r6f9dd1e14ab",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C07",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.394574654483044,
+          53.247168888507396
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C07",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 707144.0,
+        "itm_n": 723069.4999999992,
+        "bbox_itm": [
+          707079.0,
+          723041.9999999992,
+          707209.0,
+          723096.9999999992
+        ],
+        "category": "field_system",
+        "confidence": 0.15,
+        "score": 0.075,
+        "description": "Rectangular plot with fine parallel ridging in the SW. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a fenced rectangle with closely spaced ridges, typical of old spade cultivation (lazy beds). Low interest.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "23c30d5d5006",
+        "source_finding_id": "rcb10ffd0b54",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C08",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.3596533000047515,
+          53.25203683527925
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C08",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 709462.0,
+        "itm_n": 723663.9999999992,
+        "bbox_itm": [
+          709352.0,
+          723543.9999999992,
+          709572.0,
+          723783.9999999992
+        ],
+        "category": "field_system",
+        "confidence": 0.15,
+        "score": 0.0825,
+        "description": "Narrow parallel strip fields with internal ridges on the east-facing slope. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows long narrow strips with fine parallel ridges; the LRM repeats the striping. Probably old ridge cultivation in improved fields. Low interest unless the strip layout is early.",
+        "best_evidence": "combined",
+        "tile_stack_id": "35748824dbd7",
+        "source_finding_id": "r1c9433f4b30",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C09",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.407886977064039,
+          53.25710398455251
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C09",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 706231.0,
+        "itm_n": 724154.9999999992,
+        "bbox_itm": [
+          706210.0,
+          724135.9999999992,
+          706252.0,
+          724173.9999999992
+        ],
+        "category": "ground_impression",
+        "confidence": 0.15,
+        "score": 0.1237,
+        "description": "Small sub-circular pit ~15 m across with an upslope spoil lip, mid-field. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a sharp-edged hollow with a raised rim on its upslope side; LRM has a strong blue spot. Most likely a small quarry/marl pit or pond, but isolated and not tied to a drain.",
+        "best_evidence": "combined",
+        "tile_stack_id": "7e19272cec54",
+        "source_finding_id": "r822eb5f64f5",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.404398998765945,
+          53.256585474511006
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C10",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 706465.0,
+        "itm_n": 724102.4999999992,
+        "bbox_itm": [
+          706440.0,
+          724080.9999999992,
+          706490.0,
+          724123.9999999992
+        ],
+        "category": "ground_impression",
+        "confidence": 0.15,
+        "score": 0.1237,
+        "description": "Squarish dug hollow ~20 m with banked edges at a field corner. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a hollow with crisp straight edges; LRM blue core with red margins. Probably a pond or small pit.",
+        "best_evidence": "combined",
+        "tile_stack_id": "7e19272cec54",
+        "source_finding_id": "r2c5741f2d8a",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C11",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.409543741522862,
+          53.25628122502378
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C11",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 706122.5,
+        "itm_n": 724060.9999999992,
+        "bbox_itm": [
+          706095.0,
+          724030.9999999992,
+          706150.0,
+          724090.9999999992
+        ],
+        "category": "geometric_anomaly",
+        "confidence": 0.12,
+        "score": 0.096,
+        "description": "Pale rectangular level platform ~40x50 m in the SW corner. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a flat rectangle with straight edges different in texture from the slope around it; faint red in the LRM. Could be a levelled yard or building platform.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "7e19272cec54",
+        "source_finding_id": "r536c11025ef",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C12",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.392224520312626,
+          53.25389624251058
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C12",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 707284.0,
+        "itm_n": 723821.4999999992,
+        "bbox_itm": [
+          707259.0,
+          723798.9999999992,
+          707309.0,
+          723843.9999999992
+        ],
+        "category": "structure",
+        "confidence": 0.12,
+        "score": 0.0924,
+        "description": "Small rectangular footprint ~20x25 m with banked sides next to a field bank junction. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a sharp-edged rectangular feature; LRM shows a hollow interior (blue) with raised rims (red). Likely a ruined building, sheepfold or pen.",
+        "best_evidence": "combined",
+        "tile_stack_id": "9bfd380b8800",
+        "source_finding_id": "r76cb8bc1805",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C13",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.393662317135409,
+          53.252522476384726
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C13",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 707191.5,
+        "itm_n": 723666.4999999992,
+        "bbox_itm": [
+          707159.0,
+          723628.9999999992,
+          707224.0,
+          723703.9999999992
+        ],
+        "category": "earthwork",
+        "confidence": 0.15,
+        "score": 0.135,
+        "description": "Faint small rectilinear banks inside a field. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows faint short straight banks forming partial rectangles not aligned with the main field walls; little in the LRM. Could be former subdivisions or a building platform.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "9bfd380b8800",
+        "source_finding_id": "rc506728e942",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C14",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.397777422281057,
+          53.26151199179245
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C14",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 706894.5,
+        "itm_n": 724660.4999999992,
+        "bbox_itm": [
+          706872.0,
+          724637.9999999992,
+          706917.0,
+          724682.9999999992
+        ],
+        "category": "barrow",
+        "confidence": 0.18,
+        "score": 0.1881,
+        "description": "Small rounded mound ~15-20 m with a hollow beside it in rough ground. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a clear raised knoll with a shadowed side and a small dark hollow to the south; LRM shows a red/blue pair. Could be a natural knoll, clearance cairn or spoil heap, but its isolated rounded form is worth a check.",
+        "best_evidence": "combined",
+        "tile_stack_id": "ddb9f5380d6c",
+        "source_finding_id": "rb161007dee1",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C15",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.398846327694754,
+          53.26098707052844
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C15",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 706824.5,
+        "itm_n": 724600.4999999992,
+        "bbox_itm": [
+          706802.0,
+          724577.9999999992,
+          706847.0,
+          724622.9999999992
+        ],
+        "category": "ground_impression",
+        "confidence": 0.15,
+        "score": 0.1237,
+        "description": "Small sharp pit ~10 m with a mound beside it. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade dark hollow with a bright lip; LRM strong blue spot. Probably a trial pit or small quarry.",
+        "best_evidence": "combined",
+        "tile_stack_id": "ddb9f5380d6c",
+        "source_finding_id": "r6b05d520571",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C16",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.397434439837738,
+          53.26166467236794
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C16",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 706917.0,
+        "itm_n": 724677.9999999992,
+        "bbox_itm": [
+          706822.0,
+          724547.9999999992,
+          707012.0,
+          724807.9999999992
+        ],
+        "category": "field_system",
+        "confidence": 0.15,
+        "score": 0.075,
+        "description": "Rough ground with faint parallel ridges, SE quarter. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a hummocky field with faint parallel ridges running diagonally, likely old spade cultivation reverted to rough grazing.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "ddb9f5380d6c",
+        "source_finding_id": "rba4b62205a5",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C17",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.380915195312939,
+          53.266829800848
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C17",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 708006.0,
+        "itm_n": 725277.4999999992,
+        "bbox_itm": [
+          707966.0,
+          725239.9999999992,
+          708046.0,
+          725314.9999999992
+        ],
+        "category": "earthwork",
+        "confidence": 0.15,
+        "score": 0.1485,
+        "description": "Curving linear bank with a ditch on its upslope side, ~70 m long. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a sharp curving scarp; LRM shows a parallel red (bank) and blue (ditch) pair. Not on a mapped-looking boundary line; could be an old embankment, a quarry face or a millrace/leat.",
+        "best_evidence": "combined",
+        "tile_stack_id": "1e5a867ff5d4",
+        "source_finding_id": "rc33e201cfbc",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C18",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.382182912099824,
+          53.26700430241204
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C18",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 707921.0,
+        "itm_n": 725294.9999999992,
+        "bbox_itm": [
+          707906.0,
+          725279.9999999992,
+          707936.0,
+          725309.9999999992
+        ],
+        "category": "structure",
+        "confidence": 0.12,
+        "score": 0.0924,
+        "description": "Small squarish raised feature ~15 m. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a small raised square; LRM red spot. Could be a ruined building or a modern feature such as a tank.",
+        "best_evidence": "combined",
+        "tile_stack_id": "1e5a867ff5d4",
+        "source_finding_id": "r5b16b8cdb00",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C19",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.406535492074307,
+          53.27108128397125
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C19",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 706286.5,
+        "itm_n": 725712.109375,
+        "bbox_itm": [
+          706268.0,
+          725694.9218749999,
+          706305.0,
+          725729.296875
+        ],
+        "category": "barrow",
+        "confidence": 0.18,
+        "score": 0.1881,
+        "description": "Low rounded mound ~20-25 m across on the slope east of the ravine. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a soft dome with a shadowed rim; LRM shows a matching faint red patch. Could be natural, but its rounded isolated form fits a low mound.",
+        "best_evidence": "combined",
+        "tile_stack_id": "b98e33719588",
+        "source_finding_id": "re8d126c597a",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C20",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.4035210061879795,
+          53.270500268992464
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C20",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 706489.0,
+        "itm_n": 725651.9531249995,
+        "bbox_itm": [
+          706468.0,
+          725634.7656249995,
+          706510.0,
+          725669.1406249997
+        ],
+        "category": "ground_impression",
+        "confidence": 0.15,
+        "score": 0.1237,
+        "description": "Small oval hollow ~15 m with a raised rim. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a small rimmed oval; LRM blue centre with red rim. Possibly a pond or small pit.",
+        "best_evidence": "combined",
+        "tile_stack_id": "b98e33719588",
+        "source_finding_id": "r7d8b254545f",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C21",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.3738988729856505,
+          53.253400480800835
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C21",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 708508.0,
+        "itm_n": 723793.9999999992,
+        "bbox_itm": [
+          708473.0,
+          723773.9999999992,
+          708543.0,
+          723813.9999999992
+        ],
+        "category": "other",
+        "confidence": 0.12,
+        "score": 0.06,
+        "description": "Two small discrete rounded mounds on the east slope. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows two small bumps; faint red in the LRM. Could be clearance cairns, spoil or natural knolls.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "5ea86d87bbe3",
+        "source_finding_id": "r4fb9b2d8006",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C22",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.3929863960901425,
+          53.267554884444976
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C22",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 707199.0,
+        "itm_n": 725339.9999999992,
+        "bbox_itm": [
+          707114.0,
+          725259.9999999992,
+          707284.0,
+          725419.9999999992
+        ],
+        "category": "ground_impression",
+        "confidence": 0.15,
+        "score": 0.1237,
+        "description": "Patch of hummocky ground with irregular hollows and a linear groove, ~150 m across. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows uneven knobs and hollows inside fields; LRM shows a mottled red/blue patch with a NW-SE linear hollow. Likely old small-scale quarrying or rock outcrop, but unexplained.",
+        "best_evidence": "combined",
+        "tile_stack_id": "143e04bb9005",
+        "source_finding_id": "rae26438639e",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C23",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.395316493832619,
+          53.265384199163925
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C23",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 707049.0,
+        "itm_n": 725094.9999999992,
+        "bbox_itm": [
+          707029.0,
+          725064.9999999992,
+          707069.0,
+          725124.9999999992
+        ],
+        "category": "ground_impression",
+        "confidence": 0.15,
+        "score": 0.1237,
+        "description": "Pair of small round pits ~10 m each at a field edge. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows two small bright-rimmed hollows; LRM shows two strong blue spots. Probably small quarry pits or ponds.",
+        "best_evidence": "combined",
+        "tile_stack_id": "143e04bb9005",
+        "source_finding_id": "r8090c2748dc",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C24",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.3788929905598994,
+          53.24756333019114
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C24",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 708189.5,
+        "itm_n": 723136.9999999992,
+        "bbox_itm": [
+          708166.0,
+          723116.9999999992,
+          708213.0,
+          723156.9999999992
+        ],
+        "category": "enclosure",
+        "confidence": 0.18,
+        "score": 0.1881,
+        "description": "Small oval rimmed feature ~35x25 m in a field near the road. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows an oval outline with a raised edge; LRM shows a red crescent on its rim and a hollow centre. Could be a small enclosure, a hut site or a filled-in pond.",
+        "best_evidence": "combined",
+        "tile_stack_id": "845f7477227f",
+        "source_finding_id": "r5be9b27c0b5",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C25",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.378324926372636,
+          53.248319590736706
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C25",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 708225.5,
+        "itm_n": 723221.9999999992,
+        "bbox_itm": [
+          708208.0,
+          723206.9999999992,
+          708243.0,
+          723236.9999999992
+        ],
+        "category": "barrow",
+        "confidence": 0.18,
+        "score": 0.171,
+        "description": "Faint low round bump ~20 m across in a field. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a soft rounded dome; LRM has a weak red patch. Low confidence; could be natural.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "845f7477227f",
+        "source_finding_id": "r237823d071b",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C26",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.374362646966493,
+          53.24907454447899
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C26",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 708488.0,
+        "itm_n": 723311.9999999992,
+        "bbox_itm": [
+          708473.0,
+          723291.9999999992,
+          708503.0,
+          723331.9999999992
+        ],
+        "category": "other",
+        "confidence": 0.12,
+        "score": 0.066,
+        "description": "Small elongated mound ~20x30 m on the slope. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a bright raised oval; LRM shows a blue hollow next to it. Possibly spoil from a small pit, or a natural knoll.",
+        "best_evidence": "combined",
+        "tile_stack_id": "845f7477227f",
+        "source_finding_id": "rcc5a591c351",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C27",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.400206890996929,
+          53.24762661103672
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C27",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 706767.0,
+        "itm_n": 723111.9999999992,
+        "bbox_itm": [
+          706742.0,
+          723076.9999999992,
+          706792.0,
+          723146.9999999992
+        ],
+        "category": "ground_impression",
+        "confidence": 0.15,
+        "score": 0.1237,
+        "description": "Two small round pits beside a linear hollow running downslope. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows two small bright-rimmed holes; LRM shows strong blue spots beside a blue linear hollow. Probably drainage sumps or small pits along an old track.",
+        "best_evidence": "combined",
+        "tile_stack_id": "82148af717f4",
+        "source_finding_id": "rc3a92138c54",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C28",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.392360543888277,
+          53.26125930196682
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C28",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 707256.5,
+        "itm_n": 724640.4999999992,
+        "bbox_itm": [
+          707209.0,
+          724577.9999999992,
+          707304.0,
+          724702.9999999992
+        ],
+        "category": "ground_impression",
+        "confidence": 0.15,
+        "score": 0.1237,
+        "description": "Line/cluster of 8-10 small pits ~5-10 m each with spoil, running down a slope over ~120 m. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a string of small rimmed hollows; LRM shows a matching chain of strong blue spots with red rims. The pattern suggests old prospecting or small quarry pits (or turf/peat pits), not a natural feature. Unusual and worth a look.",
+        "best_evidence": "combined",
+        "tile_stack_id": "6e3822a3228d",
+        "source_finding_id": "raf07bc643c0",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C29",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.394139922144091,
+          53.26377747070685
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C29",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 707131.5,
+        "itm_n": 724917.9999999992,
+        "bbox_itm": [
+          707049.0,
+          724882.9999999992,
+          707214.0,
+          724952.9999999992
+        ],
+        "category": "earthwork",
+        "confidence": 0.15,
+        "score": 0.1485,
+        "description": "Elongated bank ~120 m with a hollow along its south side, NW of tile. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "LRM shows a long red band with blue on either side; hillshade shows a raised ridge with a pit at its west end. Could be an old field bank, a quarry face or an embankment.",
+        "best_evidence": "combined",
+        "tile_stack_id": "6e3822a3228d",
+        "source_finding_id": "r546312151ac",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C30",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.392559947734671,
+          53.25794090226163
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C30",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 707251.5,
+        "itm_n": 724270.9999999992,
+        "bbox_itm": [
+          707184.0,
+          724090.9999999992,
+          707319.0,
+          724450.9999999992
+        ],
+        "category": "other",
+        "confidence": 0.12,
+        "score": 0.066,
+        "description": "Band of irregular mounds and pits ~350 m long following the slope. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a strip of knobbly ground with discrete small mounds and hollows; LRM shows a dense mottle of red and blue spots in the same band. Could be outcropping rock, boulder spread or old quarry/spoil workings; unexplained.",
+        "best_evidence": "combined",
+        "tile_stack_id": "7dce280dec79",
+        "source_finding_id": "re9a04db9a18",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C31",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.355754359479431,
+          53.25205052578179
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C31",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 709722.125,
+        "itm_n": 723671.4999999992,
+        "bbox_itm": [
+          709584.0,
+          723518.9999999992,
+          709860.25,
+          723823.9999999992
+        ],
+        "category": "field_system",
+        "confidence": 0.15,
+        "score": 0.0825,
+        "description": "Series of parallel stepped terraces/lynchets across the slope. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows repeated parallel scarps running diagonally across the slope, broken by cross-boundaries; LRM shows faint matching banding. Probably cultivation terraces in old field strips. Low interest unless early.",
+        "best_evidence": "combined",
+        "tile_stack_id": "7c0a5306d8ec",
+        "source_finding_id": "r0eae03d40c5",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C32",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.404689396896573,
+          53.25381654711992
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C32",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 706452.5,
+        "itm_n": 723793.9999999992,
+        "bbox_itm": [
+          706420.0,
+          723758.9999999992,
+          706485.0,
+          723828.9999999992
+        ],
+        "category": "other",
+        "confidence": 0.12,
+        "score": 0.0396,
+        "description": "Cluster of small mounds and hollows on a knoll top, ~50 m across. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows several small bright knobs with dark pits on a rise; LRM shows a red patch with small blue hollows. On a hilltop this could be a disturbed cairn, a quarry/spoil cluster or outcrop; worth a look.",
+        "best_evidence": "combined",
+        "tile_stack_id": "2734229f05b0",
+        "source_finding_id": "rf7c29501e64",
+        "nearest_smr": {
+          "smrs": "DU024-028",
+          "monument_class": "Stone circle",
+          "distance_m": 38.7
+        },
+        "smr_matched": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C33",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.410055460640432,
+          53.24955600278854
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C33",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 706105.0,
+        "itm_n": 723311.9999999992,
+        "bbox_itm": [
+          706040.0,
+          723181.9999999992,
+          706170.0,
+          723441.9999999992
+        ],
+        "category": "field_system",
+        "confidence": 0.15,
+        "score": 0.0825,
+        "description": "Extensive short parallel ridges (lazy beds) on unenclosed rough ground. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows many short, closely spaced parallel ridges in blocks across the slope; LRM repeats the fine banding. Spade-cultivation ridges outside the modern fields suggest pre-Famine cultivation on now-abandoned ground. Moderately interesting for the upland edge.",
+        "best_evidence": "combined",
+        "tile_stack_id": "b588430649bd",
+        "source_finding_id": "rb1bcc91213c",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C34",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.407915134038281,
+          53.250695880748374
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C34",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 706245.0,
+        "itm_n": 723441.9999999992,
+        "bbox_itm": [
+          706170.0,
+          723391.9999999992,
+          706320.0,
+          723491.9999999992
+        ],
+        "category": "ground_impression",
+        "confidence": 0.15,
+        "score": 0.1237,
+        "description": "Three small sub-circular pits ~10-15 m each. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows sharply shadowed hollows; LRM shows strong blue spots. They sit near a faceted patch but are crisp and separate from it. Likely small quarry or turf pits.",
+        "best_evidence": "combined",
+        "tile_stack_id": "b588430649bd",
+        "source_finding_id": "r865fed0c296",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C35",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.396986669722876,
+          53.258607207273855
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C35",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 706954.5,
+        "itm_n": 724338.4999999992,
+        "bbox_itm": [
+          706927.0,
+          724310.9999999992,
+          706982.0,
+          724365.9999999992
+        ],
+        "category": "geometric_anomaly",
+        "confidence": 0.12,
+        "score": 0.1056,
+        "description": "Flat sub-rectangular level patch ~50 m across on rough slope. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a smooth flat area with straight edges cut into the slope; LRM shows it as a shallow blue basin. Could be a dried pond, a levelled platform or modern works.",
+        "best_evidence": "combined",
+        "tile_stack_id": "77327a2bb732",
+        "source_finding_id": "raa13f88a5f8",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C36",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.401817337209771,
+          53.25869454000181
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C36",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 706632.0,
+        "itm_n": 724340.9999999992,
+        "bbox_itm": [
+          706607.0,
+          724315.9999999992,
+          706657.0,
+          724365.9999999992
+        ],
+        "category": "structure",
+        "confidence": 0.12,
+        "score": 0.0924,
+        "description": "Small hollow with banked sides ~20-30 m where two banks meet. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a small sunken feature with bright banks; LRM blue core with red margins. Could be a ruined building, pen or pond.",
+        "best_evidence": "combined",
+        "tile_stack_id": "77327a2bb732",
+        "source_finding_id": "r6397cb83e2e",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C37",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.40000252551988,
+          53.260130753563196
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C37",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 706749.5,
+        "itm_n": 724503.4999999992,
+        "bbox_itm": [
+          706712.0,
+          724470.9999999992,
+          706787.0,
+          724535.9999999992
+        ],
+        "category": "ground_impression",
+        "confidence": 0.15,
+        "score": 0.1237,
+        "description": "Two or three small pits in rough ground at the top edge. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows small shadowed hollows; LRM shows strong blue spots. Probably small quarry or turf pits.",
+        "best_evidence": "combined",
+        "tile_stack_id": "77327a2bb732",
+        "source_finding_id": "r448ac13d599",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C38",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.356010797455559,
+          53.26759000643182
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C38",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 709665.25,
+        "itm_n": 725399.9999999992,
+        "bbox_itm": [
+          709584.0,
+          725344.9999999992,
+          709746.5,
+          725454.9999999992
+        ],
+        "category": "earthwork",
+        "confidence": 0.15,
+        "score": 0.1485,
+        "description": "Deep linear hollow with banks either side running ~200 m WNW-ESE. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a sunken channel with banks; LRM shows a strong paired red/blue band. Most likely an old sunken lane or hollow way, possibly predating the current field pattern.",
+        "best_evidence": "combined",
+        "tile_stack_id": "a9522104c904",
+        "source_finding_id": "r2649f6a8991",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C39",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.35606077220899,
+          53.26628742146848
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C39",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 709665.25,
+        "itm_n": 725254.9999999992,
+        "bbox_itm": [
+          709584.0,
+          725159.9999999992,
+          709746.5,
+          725349.9999999992
+        ],
+        "category": "field_system",
+        "confidence": 0.15,
+        "score": 0.0825,
+        "description": "Small rectangular plots with fine parallel ridging. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows tight parallel ridges inside small plots; LRM repeats the striping. Probably market-garden or spade cultivation; low interest.",
+        "best_evidence": "combined",
+        "tile_stack_id": "a9522104c904",
+        "source_finding_id": "rf8ef1e27ad1",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C40",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.397136798547492,
+          53.25218725603431
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C40",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 706960.5,
+        "itm_n": 723623.9999999992,
+        "bbox_itm": [
+          706944.0,
+          723608.9999999992,
+          706977.0,
+          723638.9999999992
+        ],
+        "category": "ground_impression",
+        "confidence": 0.15,
+        "score": 0.0742,
+        "description": "Small sharp pit ~10 m with a raised rim. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a dark hollow with a bright lip; LRM shows a blue core in a red patch. Near a faceted area but crisp and not facet-shaped. Probably a small quarry or turf pit.",
+        "best_evidence": "combined",
+        "tile_stack_id": "1a4f1c87b960",
+        "source_finding_id": "reac93cee1fb",
+        "nearest_smr": {
+          "smrs": "DU024-030",
+          "monument_class": "Megalithic tomb - passage tomb",
+          "distance_m": 22.1
+        },
+        "smr_matched": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C41",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.385250220375414,
+          53.27114247610857
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C41",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 707706.0,
+        "itm_n": 725750.78125,
+        "bbox_itm": [
+          707651.0,
+          725712.1093749999,
+          707761.0,
+          725789.4531250002
+        ],
+        "category": "earthwork",
+        "confidence": 0.15,
+        "score": 0.1485,
+        "description": "Group of small rectilinear banks and hollows ~100x80 m beside a curving lane. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows short straight banks forming small rectangles and platforms; LRM shows a matching cluster of red banks and blue hollows. Could be house platforms or yards of a deserted cluster, or modern spoil and pens.",
+        "best_evidence": "combined",
+        "tile_stack_id": "780e45d71e92",
+        "source_finding_id": "r392d7b813f3",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C42",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.38376475919677,
+          53.270774762371786
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C42",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 707806.0,
+        "itm_n": 725712.1093749999,
+        "bbox_itm": [
+          707761.0,
+          725669.1406249997,
+          707851.0,
+          725755.0781250001
+        ],
+        "category": "enclosure",
+        "confidence": 0.18,
+        "score": 0.171,
+        "description": "Faint curving arc ~80 m across in an open field. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a faint curved line forming part of a circle; LRM is very weak here. Low confidence; could be a levelled enclosure ditch or old vehicle ruts.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "780e45d71e92",
+        "source_finding_id": "ra1bd8e17937",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C43",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.3868254511993126,
+          53.26116205702069
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C43",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 707626.0,
+        "itm_n": 724637.9999999992,
+        "bbox_itm": [
+          707611.0,
+          724622.9999999992,
+          707641.0,
+          724652.9999999992
+        ],
+        "category": "ground_impression",
+        "confidence": 0.15,
+        "score": 0.1237,
+        "description": "Small round hollow ~10 m in a field. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a small dark pit; LRM a crisp blue spot. Probably a filled pond or pit.",
+        "best_evidence": "combined",
+        "tile_stack_id": "0dc490a9305f",
+        "source_finding_id": "re9f3d0c2a7c",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C44",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.382130110747311,
+          53.26244663571229
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C44",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 707936.0,
+        "itm_n": 724787.9999999992,
+        "bbox_itm": [
+          707836.0,
+          724607.9999999992,
+          708036.0,
+          724967.9999999992
+        ],
+        "category": "other",
+        "confidence": 0.12,
+        "score": 0.06,
+        "description": "Scatter of small isolated bumps across two fields. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows seven or eight small isolated knobs; weak in the LRM. Most likely removed tree boles or field clearance, low interest.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "0dc490a9305f",
+        "source_finding_id": "r7f01accdfdc",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C45",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.40413824452926,
+          53.267614807285206
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C45",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 706455.0,
+        "itm_n": 725329.9999999992,
+        "bbox_itm": [
+          706435.0,
+          725309.9999999992,
+          706475.0,
+          725349.9999999992
+        ],
+        "category": "enclosure",
+        "confidence": 0.18,
+        "score": 0.1881,
+        "description": "Small oval ring ~25-30 m with a hollow interior. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows an oval outline with a raised edge; LRM shows a blue ring and centre with red margins. Could be a small enclosure or hut site, or a pond/hollow.",
+        "best_evidence": "combined",
+        "tile_stack_id": "a0a0e03cca10",
+        "source_finding_id": "rcee2b997183",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C46",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.405700069595572,
+          53.26693913135893
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C46",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 706352.5,
+        "itm_n": 725252.4999999992,
+        "bbox_itm": [
+          706295.0,
+          725204.9999999992,
+          706410.0,
+          725299.9999999992
+        ],
+        "category": "barrow",
+        "confidence": 0.18,
+        "score": 0.171,
+        "description": "Three low oval mounds ~15-20 m each in a field east of the ravine. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows soft rounded humps; LRM shows faint red patches. Could be natural glacial knolls or spoil.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "a0a0e03cca10",
+        "source_finding_id": "r569154a4c99",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C47",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.40891574046797,
+          53.26916168895454
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C47",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 706132.5,
+        "itm_n": 725494.9999999992,
+        "bbox_itm": [
+          706055.0,
+          725444.9999999992,
+          706210.0,
+          725544.9999999992
+        ],
+        "category": "other",
+        "confidence": 0.12,
+        "score": 0.06,
+        "description": "Cluster of five small round knobs ~8-10 m in a field. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows several small discrete rounded bumps; weak signal in the LRM. Could be clearance cairns, tree boles or spoil.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "a0a0e03cca10",
+        "source_finding_id": "r619e4b03be1",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C48",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.354814407054123,
+          53.24925573220436
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C48",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 709792.0,
+        "itm_n": 723361.9999999992,
+        "bbox_itm": [
+          709584.0,
+          723211.9999999992,
+          710000.0,
+          723511.9999999992
+        ],
+        "category": "field_system",
+        "confidence": 0.15,
+        "score": 0.0825,
+        "description": "Long narrow parallel strip fields with internal ridging over the whole plateau. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows long parallel strips separated by low banks with fine ridging inside; LRM repeats the striping. Possibly an older strip layout; low interest on its own.",
+        "best_evidence": "combined",
+        "tile_stack_id": "f9f68adadebb",
+        "source_finding_id": "r7e9d15bbe96",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C49",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.397380351530723,
+          53.26711969079378
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C49",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 706907.0,
+        "itm_n": 725284.9999999992,
+        "bbox_itm": [
+          706857.0,
+          725259.9999999992,
+          706957.0,
+          725309.9999999992
+        ],
+        "category": "structure",
+        "confidence": 0.12,
+        "score": 0.0924,
+        "description": "Two small rectangular hollows with spoil banks, ~25 m each, beside a farm lane. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows two sharp-edged sunken rectangles; LRM shows blue cores with red rims. Could be ruined buildings, dug ponds or silage/slurry pits (modern).",
+        "best_evidence": "combined",
+        "tile_stack_id": "a7ea984d5292",
+        "source_finding_id": "r71294fb346e",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C50",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.39987317999925,
+          53.26560273848938
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C50",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 706744.5,
+        "itm_n": 725112.4999999992,
+        "bbox_itm": [
+          706722.0,
+          725089.9999999992,
+          706767.0,
+          725134.9999999992
+        ],
+        "category": "ground_impression",
+        "confidence": 0.15,
+        "score": 0.1237,
+        "description": "Small round hollow with a raised rim ~15 m in a field. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "LRM shows a blue spot with a red rim; hillshade shows a faint dimple. Probably a pond or pit.",
+        "best_evidence": "combined",
+        "tile_stack_id": "a7ea984d5292",
+        "source_finding_id": "r09ee78c8bbb",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C51",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.362290762648549,
+          53.24870705428827
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C51",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 709294.5,
+        "itm_n": 723289.4999999992,
+        "bbox_itm": [
+          709272.0,
+          723266.9999999992,
+          709317.0,
+          723311.9999999992
+        ],
+        "category": "barrow",
+        "confidence": 0.18,
+        "score": 0.1881,
+        "description": "Low rounded mound ~30 m across on the slope west of the road. (Restored at low confidence in the inclusive review: faint or ambiguous, but could be archaeological.)",
+        "rationale": "Hillshade shows a soft dome with a shadowed lower edge; LRM shows a matching red patch. Could be a natural knoll or spoil, but its isolated round form fits a low mound.",
+        "best_evidence": "combined",
+        "tile_stack_id": "067d748e8a69",
+        "source_finding_id": "r53094214e5a",
         "nearest_smr": null,
         "smr_matched": false
       }

@@ -2,6 +2,7 @@ import maplibregl from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import { useEffect, useRef, useState } from "react";
 import { categoryColourExpression } from "./categories";
+import { CONFIDENCE_OPACITY, candidateRadius } from "./candidateStyle";
 import type { Candidate, ManifestBatch, QueueRow } from "./data";
 import { cellBbox, itmBboxRing } from "./itm";
 
@@ -116,11 +117,12 @@ export function StaticMap({
         source: "candidates",
         filter: ["==", ["get", "smr_matched"], false],
         paint: {
-          "circle-radius": ["interpolate", ["linear"], ["zoom"], 6, 3, 13, 6, 17, 10],
+          "circle-radius": candidateRadius([[6, 3], [13, 6], [17, 10]]) as any,
           "circle-color": "#dc2626",
           "circle-stroke-color": "#0f172a",
           "circle-stroke-width": 1.5,
-          "circle-opacity": 0.95,
+          "circle-opacity": CONFIDENCE_OPACITY as any,
+          "circle-stroke-opacity": CONFIDENCE_OPACITY as any,
         },
       });
       // Near a recorded SMR monument (≤60 m): dot with a thick white ring.
@@ -130,11 +132,12 @@ export function StaticMap({
         source: "candidates",
         filter: ["==", ["get", "smr_matched"], true],
         paint: {
-          "circle-radius": ["interpolate", ["linear"], ["zoom"], 6, 3, 13, 6, 17, 10],
+          "circle-radius": candidateRadius([[6, 3], [13, 6], [17, 10]]) as any,
           "circle-color": "#dc2626",
           "circle-stroke-color": "#ffffff",
           "circle-stroke-width": 3,
-          "circle-opacity": 0.95,
+          "circle-opacity": CONFIDENCE_OPACITY as any,
+          "circle-stroke-opacity": CONFIDENCE_OPACITY as any,
         },
       });
       m.addLayer({

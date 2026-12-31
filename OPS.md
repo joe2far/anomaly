@@ -2,6 +2,10 @@
 
 _Owner: Devsy (until breakout; future operating officer: oo-anomaly). Updated 31 Dec 2026. Names only — never put secrets in this file or in git._
 
+## Inclusive re-review of the Dublin mountain batches (31 Dec 2026)
+Draft PR #16 (`data/inclusive-review`), not merged or deployed; merging and deploying need Joe's OK.
+The five Dublin mountain batches were re-reviewed under the inclusive policy (see CLAUDE.md): previously rejected hollows, pits, depressions, faint rings, mounds and ridges were restored at low confidence (0.10-0.20). Counts: Featherbed 23 -> 29, Kilakee north 4 -> 30, Saggart / Lugg 8 -> 31, Kilakee west / Glenasmole 4 -> 51, Tibradden east 5 -> 30 (44 -> 171; 204 including Rathcroghan's 33). Three rejected Tibradden east findings in ITM_715_724 went to Kilakee north, as did 5 restored Kilakee west findings in ITM_708_724 / ITM_709_724; 3 more Kilakee west findings there duplicated restored Kilakee north candidates and were not added twice. Existing candidate IDs are unchanged and restored candidates are appended. SMR recall within 60 m: Featherbed 4 -> 6 of 27, Kilakee north 0 of 14, Saggart / Lugg 7 -> 8 of 28, Kilakee west 1 -> 4 of 17, Tibradden east 2 -> 3 of 48. The map now draws low-confidence candidates smaller and fainter. The About page already says not to dig, so no line was added.
+
 ## About page category legend and credits (31 Dec 2026)
 Merged locally and deployed on 31 Dec 2026 (PR #14; main `5501cf9`, gh-pages `783928a`).
 The About legend (frontend/src/static/legend.ts) explains the candidate categories and uses the same colours as the public map. When adding a category, add its explanation there too; frontend/scripts/legend.test.mjs checks coverage. The OPW NASC credit text and map attribution wrapping were also updated.

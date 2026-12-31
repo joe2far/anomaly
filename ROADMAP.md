@@ -2,6 +2,10 @@
 
 _Owner: oo-anomaly (handed over by Devsy on 30 Dec 2026). Created 14 Oct 2026. Updated 31 Dec 2026. Update after every PR._
 
+## Inclusive re-review of the Dublin mountain batches (31 Dec 2026)
+Draft PR #16 (`data/inclusive-review`), not merged or deployed; merging and deploying need Joe's OK.
+The five Dublin mountain batches were re-reviewed under the inclusive policy (see CLAUDE.md): previously rejected hollows, pits, depressions, faint rings, mounds and ridges were restored at low confidence (0.10-0.20). Counts: Featherbed 23 -> 29, Kilakee north 4 -> 30, Saggart / Lugg 8 -> 31, Kilakee west / Glenasmole 4 -> 51, Tibradden east 5 -> 30 (44 -> 171; 204 including Rathcroghan's 33). Three rejected Tibradden east findings in ITM_715_724 went to Kilakee north, as did 5 restored Kilakee west findings in ITM_708_724 / ITM_709_724; 3 more Kilakee west findings there duplicated restored Kilakee north candidates and were not added twice. Existing candidate IDs are unchanged and restored candidates are appended. SMR recall within 60 m: Featherbed 4 -> 6 of 27, Kilakee north 0 of 14, Saggart / Lugg 7 -> 8 of 28, Kilakee west 1 -> 4 of 17, Tibradden east 2 -> 3 of 48. The map now draws low-confidence candidates smaller and fainter. The About page already says not to dig, so no line was added.
+
 ## About page category legend and credits (31 Dec 2026)
 Merged locally and deployed on 31 Dec 2026 (PR #14; main `5501cf9`, gh-pages `783928a`).
 Added a table to the About page explaining all 15 main candidate categories, with the public map's marker colours and an explanation of confidence. The sidebar's Layers & legend section links to it. The About page's OPW NASC credit now covers the Dublin Mountains generally (Featherbed, Kilakee, Glenasmole and Lugg), and the map's attribution bar wraps so all credits remain readable without covering the scale.
