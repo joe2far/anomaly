@@ -29,6 +29,16 @@ UX is optimised for sifting findings fast.
    crimes, biometric/plate ID, private-residence targeting, unauthorised
    excavation).
 
+## Inclusive review policy for candidate batches (from 31 Dec 2026)
+
+Joe asked on 31 Dec 2026 that small depressions, hollows and faint traces that could show something buried be kept, even at low confidence. When reviewing raw analyser output before export:
+
+- **Keep, at honest low confidence (about 0.10-0.20), with the doubt stated in the description** (for example "could be an extraction pit"): hollows, pits (including pits with small spoil aprons, unless clearly a large or modern quarry), ground impressions, faint rings or mounds, faint traces, small mounds, ambiguous natural-looking features that could plausibly be archaeological, and ambiguous ridges or lazy beds.
+- **Reject only clearly modern or non-archaeological features:** buildings, yards and clearly modern farm platforms, roads, tracks and turning areas, forestry ploughing and compartment edges, clearly modern reservoirs and ponds, large or obvious quarry faces and gravel workings, ravines and stream gullies, clear landslip scars, and modern service lines or pipelines.
+- Publish exact points for all candidates. Keep the disclaimer that candidates are unverified AI analysis of public data.
+- When re-exporting a published batch, keep existing candidate IDs stable (match by `source_finding_id`) and append new candidates after them.
+- Put each candidate in the batch whose grid cells contain its point; skip it if the same feature is already published there.
+
 ## How to run
 
 ```bash
