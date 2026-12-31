@@ -1,0 +1,1394 @@
+{
+  "type": "FeatureCollection",
+  "batch": {
+    "schema_version": 1,
+    "id": "tibradden-east-itm715-722-2026-12-31",
+    "area_name": "Tibradden east, Dublin Mountains, Co. Dublin",
+    "crs": "EPSG:2157",
+    "bbox_itm": [
+      715000.0,
+      722000.0,
+      719000.0,
+      726000.0
+    ],
+    "bbox_wgs84": [
+      -6.277304077302723,
+      53.23503788450736,
+      -6.215920748012035,
+      53.27185066083573
+    ],
+    "grid": {
+      "cell_size_m": 1000,
+      "tile_size_m": 512,
+      "tolerance_m": 10.0
+    },
+    "cells": [
+      "ITM_715_722",
+      "ITM_715_723",
+      "ITM_715_725",
+      "ITM_716_722",
+      "ITM_716_723",
+      "ITM_716_724",
+      "ITM_716_725",
+      "ITM_717_722",
+      "ITM_717_723",
+      "ITM_717_724",
+      "ITM_717_725",
+      "ITM_718_722",
+      "ITM_718_723",
+      "ITM_718_724",
+      "ITM_718_725"
+    ],
+    "tiles": [
+      {
+        "id": "11d2abeb38aa",
+        "bbox_itm": [
+          718583.9999999999,
+          725583.999999999,
+          719000.0,
+          726000.0000000013
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "132a4b2d4328",
+        "bbox_itm": [
+          718071.9999999999,
+          725071.999999999,
+          718583.9999999999,
+          725583.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "13a78cb67da8",
+        "bbox_itm": [
+          716023.9999999999,
+          722511.999999999,
+          716535.9999999999,
+          723023.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "1774263e8bd3",
+        "bbox_itm": [
+          714999.9999999999,
+          723535.999999999,
+          715511.9999999999,
+          724047.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "227e79be744e",
+        "bbox_itm": [
+          717559.9999999999,
+          723023.999999999,
+          718071.9999999999,
+          723535.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "233006526031",
+        "bbox_itm": [
+          717047.9999999999,
+          723023.999999999,
+          717559.9999999999,
+          723535.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "266f9f0b7300",
+        "bbox_itm": [
+          715511.9999999999,
+          725583.999999999,
+          716023.9999999999,
+          726000.0000000013
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "2b1122ee152d",
+        "bbox_itm": [
+          715511.9999999999,
+          722511.999999999,
+          716023.9999999999,
+          723023.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "2bd0da948ba8",
+        "bbox_itm": [
+          718583.9999999999,
+          724047.999999999,
+          719000.0,
+          724559.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "308528548933",
+        "bbox_itm": [
+          717047.9999999999,
+          724559.999999999,
+          717559.9999999999,
+          725071.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "37c7b5378052",
+        "bbox_itm": [
+          718071.9999999999,
+          724559.999999999,
+          718583.9999999999,
+          725071.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "3aba7a241c58",
+        "bbox_itm": [
+          714999.9999999999,
+          725071.999999999,
+          715511.9999999999,
+          725583.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "3c387a36fe93",
+        "bbox_itm": [
+          716535.9999999999,
+          722511.999999999,
+          717047.9999999999,
+          723023.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "44e0fd1f78e5",
+        "bbox_itm": [
+          714999.9999999999,
+          723023.999999999,
+          715511.9999999999,
+          723535.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 1
+      },
+      {
+        "id": "477d3a97c185",
+        "bbox_itm": [
+          718071.9999999999,
+          723535.999999999,
+          718583.9999999999,
+          724047.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "50b6029bfde3",
+        "bbox_itm": [
+          717047.9999999999,
+          725071.999999999,
+          717559.9999999999,
+          725583.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "539332f806c3",
+        "bbox_itm": [
+          715511.9999999999,
+          725071.999999999,
+          716023.9999999999,
+          725583.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "5e205390462c",
+        "bbox_itm": [
+          716535.9999999999,
+          725583.999999999,
+          717047.9999999999,
+          726000.0000000013
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "5e486a8ce6fc",
+        "bbox_itm": [
+          716535.9999999999,
+          725071.999999999,
+          717047.9999999999,
+          725583.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "5fe03c660ba6",
+        "bbox_itm": [
+          718583.9999999999,
+          724559.999999999,
+          719000.0,
+          725071.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "60e09110b186",
+        "bbox_itm": [
+          718071.9999999999,
+          723023.999999999,
+          718583.9999999999,
+          723535.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "6d0cff2c81a8",
+        "bbox_itm": [
+          715511.9999999999,
+          721999.999999999,
+          716023.9999999999,
+          722511.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "70ea35a11c29",
+        "bbox_itm": [
+          716535.9999999999,
+          724559.999999999,
+          717047.9999999999,
+          725071.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 1
+      },
+      {
+        "id": "745d9af533dc",
+        "bbox_itm": [
+          717559.9999999999,
+          725583.999999999,
+          718071.9999999999,
+          726000.0000000013
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "766a33ad4c97",
+        "bbox_itm": [
+          716023.9999999999,
+          725071.999999999,
+          716535.9999999999,
+          725583.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "812138ad4876",
+        "bbox_itm": [
+          716023.9999999999,
+          724559.999999999,
+          716535.9999999999,
+          725071.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "871102f7ca6f",
+        "bbox_itm": [
+          717047.9999999999,
+          721999.999999999,
+          717559.9999999999,
+          722511.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 2
+      },
+      {
+        "id": "88d2cf7b6d46",
+        "bbox_itm": [
+          717559.9999999999,
+          721999.999999999,
+          718071.9999999999,
+          722511.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "89a133a283b3",
+        "bbox_itm": [
+          718071.9999999999,
+          721999.999999999,
+          718583.9999999999,
+          722511.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "8caff4d57331",
+        "bbox_itm": [
+          715511.9999999999,
+          723535.999999999,
+          716023.9999999999,
+          724047.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "8d84a67c358c",
+        "bbox_itm": [
+          717559.9999999999,
+          722511.999999999,
+          718071.9999999999,
+          723023.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "908d575c0069",
+        "bbox_itm": [
+          718583.9999999999,
+          722511.999999999,
+          719000.0,
+          723023.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 1
+      },
+      {
+        "id": "9384d8cc78f9",
+        "bbox_itm": [
+          716023.9999999999,
+          725583.999999999,
+          716535.9999999999,
+          726000.0000000013
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "94563510ddac",
+        "bbox_itm": [
+          717047.9999999999,
+          723535.999999999,
+          717559.9999999999,
+          724047.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "99abcc4bf27d",
+        "bbox_itm": [
+          714999.9999999999,
+          722511.999999999,
+          715511.9999999999,
+          723023.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "9a006fd26555",
+        "bbox_itm": [
+          718583.9999999999,
+          723535.999999999,
+          719000.0,
+          724047.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "9cd3dc879358",
+        "bbox_itm": [
+          716023.9999999999,
+          723023.999999999,
+          716535.9999999999,
+          723535.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "9da3a17eadc8",
+        "bbox_itm": [
+          714999.9999999999,
+          724047.999999999,
+          715511.9999999999,
+          724559.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "a03f33a92950",
+        "bbox_itm": [
+          715511.9999999999,
+          723023.999999999,
+          716023.9999999999,
+          723535.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "ac640b3fc4d4",
+        "bbox_itm": [
+          717559.9999999999,
+          724559.999999999,
+          718071.9999999999,
+          725071.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "ada7e7492a8e",
+        "bbox_itm": [
+          718071.9999999999,
+          725583.999999999,
+          718583.9999999999,
+          726000.0000000013
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "af7db3b47312",
+        "bbox_itm": [
+          716535.9999999999,
+          721999.999999999,
+          717047.9999999999,
+          722511.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "b340794f521a",
+        "bbox_itm": [
+          717047.9999999999,
+          724047.999999999,
+          717559.9999999999,
+          724559.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "bbe5547697c4",
+        "bbox_itm": [
+          715511.9999999999,
+          724047.999999999,
+          716023.9999999999,
+          724559.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "bc2f4a50cec4",
+        "bbox_itm": [
+          715511.9999999999,
+          724559.999999999,
+          716023.9999999999,
+          725071.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "bc54c82e412c",
+        "bbox_itm": [
+          717047.9999999999,
+          722511.999999999,
+          717559.9999999999,
+          723023.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "bd2839b545b0",
+        "bbox_itm": [
+          718583.9999999999,
+          721999.999999999,
+          719000.0,
+          722511.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "c2afa5052c15",
+        "bbox_itm": [
+          718583.9999999999,
+          725071.999999999,
+          719000.0,
+          725583.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "c5dea1bdf22a",
+        "bbox_itm": [
+          716023.9999999999,
+          721999.999999999,
+          716535.9999999999,
+          722511.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "cbe3839c7bf4",
+        "bbox_itm": [
+          718583.9999999999,
+          723023.999999999,
+          719000.0,
+          723535.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "ce9ee35298c0",
+        "bbox_itm": [
+          716535.9999999999,
+          724047.999999999,
+          717047.9999999999,
+          724559.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "d18b965da451",
+        "bbox_itm": [
+          716023.9999999999,
+          724047.999999999,
+          716535.9999999999,
+          724559.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "d57bcc54f797",
+        "bbox_itm": [
+          716535.9999999999,
+          723023.999999999,
+          717047.9999999999,
+          723535.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "d59fcfdc3400",
+        "bbox_itm": [
+          716023.9999999999,
+          723535.999999999,
+          716535.9999999999,
+          724047.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "dcd1c214285f",
+        "bbox_itm": [
+          717559.9999999999,
+          724047.999999999,
+          718071.9999999999,
+          724559.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "dd5f172a5ffe",
+        "bbox_itm": [
+          717047.9999999999,
+          725583.999999999,
+          717559.9999999999,
+          726000.0000000013
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "e13bd88f8810",
+        "bbox_itm": [
+          718071.9999999999,
+          724047.999999999,
+          718583.9999999999,
+          724559.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "e2af0fab51e1",
+        "bbox_itm": [
+          714999.9999999999,
+          721999.999999999,
+          715511.9999999999,
+          722511.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "e395e382ec91",
+        "bbox_itm": [
+          717559.9999999999,
+          723535.999999999,
+          718071.9999999999,
+          724047.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "e8f3b8604333",
+        "bbox_itm": [
+          717559.9999999999,
+          725071.999999999,
+          718071.9999999999,
+          725583.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "f59d4f5ce1c1",
+        "bbox_itm": [
+          714999.9999999999,
+          724559.999999999,
+          715511.9999999999,
+          725071.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "f657609be1fb",
+        "bbox_itm": [
+          714999.9999999999,
+          725583.999999999,
+          715511.9999999999,
+          726000.0000000013
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "fb134fce0835",
+        "bbox_itm": [
+          716535.9999999999,
+          723535.999999999,
+          717047.9999999999,
+          724047.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "fb7b7e8f0eb9",
+        "bbox_itm": [
+          718071.9999999999,
+          722511.999999999,
+          718583.9999999999,
+          723023.999999999
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      }
+    ],
+    "analyser": "claude_code",
+    "model": null,
+    "analyser_version": "Claude Code 2.1.347",
+    "analysis_date": "2026-12-31",
+    "contributor": "joe2far",
+    "method_version": "anomaly-tile-analysis/1",
+    "prompt_sha256": "6d5efeec626b73d54cc214768922f65f681a4926f96215ff899addc4d9e87db1",
+    "source_run": {
+      "run_id": "0b5d4297586f",
+      "label": "Tibradden east, Dublin Mountains, Co. Dublin",
+      "aoi_bbox_itm": [
+        714999.9999999999,
+        721999.999999999,
+        719000.0,
+        726000.0000000013
+      ],
+      "created_at": "2026-12-31 05:09:11.376245",
+      "exported_from": "sqlite"
+    },
+    "data_sources": [
+      {
+        "id": "gsi_lidar",
+        "name": "Geological Survey Ireland LiDAR DTM (multi-azimuth hillshade and local relief model, computed locally)",
+        "licence": "CC BY 4.0",
+        "attribution": "Contains Irish Public Sector Data (Geological Survey Ireland) licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence.",
+        "role": "imagery analysed"
+      },
+      {
+        "id": "opw_nasc_lidar",
+        "name": "Office of Public Works NASC 2 m LiDAR DTM, distributed by Geological Survey Ireland",
+        "licence": "CC BY 4.0",
+        "attribution": "Copyright Government of Ireland. LiDAR DTM created for the Office of Public Works, distributed by Geological Survey Ireland, licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).",
+        "role": "imagery analysed"
+      },
+      {
+        "id": "nms_smr",
+        "name": "National Monuments Service Sites and Monuments Record (Archaeological Survey of Ireland)",
+        "licence": "CC BY 4.0",
+        "attribution": "© National Monuments Service, Government of Ireland",
+        "role": "scoring only (nearest record, SMR recall)"
+      }
+    ],
+    "blind": true,
+    "notes": "Blind run (nearby_smr stripped). LiDAR is 2 m OPW NASC DTM; the OPW NASC coverage layer was put first in ANOMALY_GSI_LIDAR_COVERAGE_LAYERS, and stale cached renders were cleared before the run. All 64 tiles have real LiDAR. The analysis run covered the 4 x 4 km rectangle E 715000-719000, N 722000-726000; cell ITM_715_724 was already published in the Kilakee north batch and is left out of this batch. RGB is a watermarked stub everywhere, so evidence is hillshade and LRM only. Operator review after analysis: of 35 raw candidates, 3 were in the already published cell and were excluded, and 27 were rejected (quarries, pits and spoil, natural outcrops and knolls, field boundaries and cultivation, modern buildings, platforms and landscaping, ponds, faint or indistinct traces). Confidences were lowered on the kept candidates. Candidates are unverified AI analysis of public data.",
+    "candidate_count": 5,
+    "smr_recall": {
+      "smr_records": 48,
+      "within_50m": 2,
+      "within_60m": 2,
+      "recall_50m": 0.0417,
+      "recall_60m": 0.0417,
+      "records": [
+        {
+          "smrs": "DU022-032",
+          "monument_class": "Ritual site - holy well",
+          "distance_m": 1383.5,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C01"
+        },
+        {
+          "smrs": "DU022-033",
+          "monument_class": "Megalithic tomb - portal tomb",
+          "distance_m": 1320.7,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C01"
+        },
+        {
+          "smrs": "DU022-034",
+          "monument_class": "Church",
+          "distance_m": 1272.8,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C01"
+        },
+        {
+          "smrs": "DU022-035",
+          "monument_class": "Ritual site - holy well",
+          "distance_m": 383.0,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C01"
+        },
+        {
+          "smrs": "DU022-057",
+          "monument_class": "Cross-slab (present location)",
+          "distance_m": 1422.2,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C01"
+        },
+        {
+          "smrs": "DU022-064",
+          "monument_class": "Linear earthwork",
+          "distance_m": 1608.2,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C01"
+        },
+        {
+          "smrs": "DU022-068",
+          "monument_class": "House - 16th/17th century",
+          "distance_m": 1460.0,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C01"
+        },
+        {
+          "smrs": "DU022-069",
+          "monument_class": "Designed landscape - tree-ring",
+          "distance_m": 1952.1,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C01"
+        },
+        {
+          "smrs": "DU022-110",
+          "monument_class": "Fulacht fia",
+          "distance_m": 1602.7,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C01"
+        },
+        {
+          "smrs": "DU025-008001",
+          "monument_class": "Field system",
+          "distance_m": 647.2,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C04"
+        },
+        {
+          "smrs": "DU025-008002",
+          "monument_class": "Enclosure",
+          "distance_m": 638.6,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C04"
+        },
+        {
+          "smrs": "DU025-008003",
+          "monument_class": "Enclosure",
+          "distance_m": 636.3,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C04"
+        },
+        {
+          "smrs": "DU025-008004",
+          "monument_class": "House - 18th/19th century",
+          "distance_m": 631.3,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C04"
+        },
+        {
+          "smrs": "DU025-009",
+          "monument_class": "Ringfort - cashel",
+          "distance_m": 5.1,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C04"
+        },
+        {
+          "smrs": "DU025-011",
+          "monument_class": "Ringfort - unclassified",
+          "distance_m": 1009.6,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C01"
+        },
+        {
+          "smrs": "DU025-012",
+          "monument_class": "Enclosure",
+          "distance_m": 1168.9,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C01"
+        },
+        {
+          "smrs": "DU025-013",
+          "monument_class": "Well",
+          "distance_m": 1104.8,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C01"
+        },
+        {
+          "smrs": "DU025-014",
+          "monument_class": "Enclosure",
+          "distance_m": 1117.1,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C01"
+        },
+        {
+          "smrs": "DU025-015",
+          "monument_class": "Enclosure",
+          "distance_m": 843.9,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU025-016",
+          "monument_class": "Ecclesiastical site",
+          "distance_m": 1540.7,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU025-016001",
+          "monument_class": "Church",
+          "distance_m": 1543.7,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU025-016002",
+          "monument_class": "Graveyard",
+          "distance_m": 1540.7,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU025-016003",
+          "monument_class": "Cross-slab",
+          "distance_m": 1546.0,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU025-016004",
+          "monument_class": "Graveslab",
+          "distance_m": 1545.8,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU025-016005",
+          "monument_class": "Graveslab",
+          "distance_m": 1544.2,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU025-016007",
+          "monument_class": "Cross",
+          "distance_m": 1543.3,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU025-016008",
+          "monument_class": "Architectural fragment",
+          "distance_m": 1548.6,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU025-016011",
+          "monument_class": "Cross - High cross",
+          "distance_m": 1581.0,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU025-016012",
+          "monument_class": "Bullaun stone",
+          "distance_m": 1580.7,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU025-025",
+          "monument_class": "Megalithic tomb - passage tomb",
+          "distance_m": 6.4,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C02"
+        },
+        {
+          "smrs": "DU025-026",
+          "monument_class": "Enclosure",
+          "distance_m": 793.0,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C02"
+        },
+        {
+          "smrs": "DU025-027001",
+          "monument_class": "Enclosure",
+          "distance_m": 966.2,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C02"
+        },
+        {
+          "smrs": "DU025-027002",
+          "monument_class": "Enclosure",
+          "distance_m": 935.9,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C02"
+        },
+        {
+          "smrs": "DU025-028001",
+          "monument_class": "Enclosure",
+          "distance_m": 640.5,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU025-028002",
+          "monument_class": "Ringfort - unclassified",
+          "distance_m": 627.4,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU025-028003",
+          "monument_class": "Enclosure",
+          "distance_m": 594.4,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU025-029001",
+          "monument_class": "Ringfort - unclassified",
+          "distance_m": 501.5,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU025-029002",
+          "monument_class": "Enclosure",
+          "distance_m": 444.3,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU025-030",
+          "monument_class": "Ringfort - unclassified",
+          "distance_m": 247.8,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU025-031001",
+          "monument_class": "Enclosure",
+          "distance_m": 519.4,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU025-031002",
+          "monument_class": "Hut site",
+          "distance_m": 519.7,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU025-032",
+          "monument_class": "Enclosure",
+          "distance_m": 325.1,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU025-066002",
+          "monument_class": "Graveslab",
+          "distance_m": 1416.8,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C01"
+        },
+        {
+          "smrs": "DU025-081",
+          "monument_class": "Pit-burial",
+          "distance_m": 1756.3,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU025-082",
+          "monument_class": "Cross-inscribed stone",
+          "distance_m": 1048.3,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU025-094",
+          "monument_class": "Cupmarked stone",
+          "distance_m": 1332.0,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU025-095",
+          "monument_class": "Booley hut",
+          "distance_m": 766.7,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C02"
+        },
+        {
+          "smrs": "DU026-161",
+          "monument_class": "Burnt mound",
+          "distance_m": 2117.4,
+          "nearest_candidate": "tibradden-east-itm715-722-2026-12-31-C05"
+        }
+      ]
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "tibradden-east-itm715-722-2026-12-31-C01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.24986181979457,
+          53.260065762797154
+        ]
+      },
+      "properties": {
+        "id": "tibradden-east-itm715-722-2026-12-31-C01",
+        "batch_id": "tibradden-east-itm715-722-2026-12-31",
+        "itm_e": 716765.9999999999,
+        "itm_n": 724730.999999999,
+        "bbox_itm": [
+          716705.9999999999,
+          724689.999999999,
+          716825.9999999999,
+          724771.999999999
+        ],
+        "category": "enclosure",
+        "confidence": 0.4,
+        "score": 0.418,
+        "description": "Oval banked enclosure ~110x70 m with an irregular, disturbed interior.",
+        "rationale": "LRM shows a clear continuous oval positive ring (bank) with negative interior patches. Hillshade shows the same outline as a faint angular oval with internal texture. It cuts across the field pattern and is not a modern boundary. A strong candidate for an early enclosure. Operator review: the interior is disturbed and there are quarrying traces nearby, so confidence is reduced.",
+        "best_evidence": "combined",
+        "tile_stack_id": "70ea35a11c29",
+        "source_finding_id": "c94322f47ac9",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tibradden-east-itm715-722-2026-12-31-C02",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.2451111245940645,
+          53.239170100316976
+        ]
+      },
+      "properties": {
+        "id": "tibradden-east-itm715-722-2026-12-31-C02",
+        "batch_id": "tibradden-east-itm715-722-2026-12-31",
+        "itm_e": 717139.9999999999,
+        "itm_n": 722413.999999999,
+        "bbox_itm": [
+          717119.9999999999,
+          722393.999999999,
+          717159.9999999999,
+          722433.999999999
+        ],
+        "category": "barrow",
+        "confidence": 0.4,
+        "score": 0.418,
+        "description": "Round mound ~25 m at junction of boundary banks.",
+        "rationale": "Hillshade shows a distinct domed mound with a shadow and LRM a strong circular positive anomaly. Its position at a boundary junction on open moorland is typical of a cairn or barrow (or a boundary marker).",
+        "best_evidence": "combined",
+        "tile_stack_id": "871102f7ca6f",
+        "source_finding_id": "d4e8dcc73843",
+        "nearest_smr": {
+          "smrs": "DU025-025",
+          "monument_class": "Megalithic tomb - passage tomb",
+          "distance_m": 6.4
+        },
+        "smr_matched": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tibradden-east-itm715-722-2026-12-31-C03",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.241494214569881,
+          53.236213567665075
+        ]
+      },
+      "properties": {
+        "id": "tibradden-east-itm715-722-2026-12-31-C03",
+        "batch_id": "tibradden-east-itm715-722-2026-12-31",
+        "itm_e": 717389.4999999999,
+        "itm_n": 722090.999999999,
+        "bbox_itm": [
+          717365.9999999999,
+          722069.999999999,
+          717412.9999999999,
+          722111.999999999
+        ],
+        "category": "barrow",
+        "confidence": 0.25,
+        "score": 0.2612,
+        "description": "Mound ~20 m with an adjacent hollow on moorland.",
+        "rationale": "Hillshade shows a mound with a pit beside it; LRM shows paired positive/negative blobs. This could be a disturbed cairn or a quarried mound.",
+        "best_evidence": "combined",
+        "tile_stack_id": "871102f7ca6f",
+        "source_finding_id": "5be253e17021",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tibradden-east-itm715-722-2026-12-31-C04",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.2755934930875314,
+          53.24791120295328
+        ]
+      },
+      "properties": {
+        "id": "tibradden-east-itm715-722-2026-12-31-C04",
+        "batch_id": "tibradden-east-itm715-722-2026-12-31",
+        "itm_e": 715081.9999999999,
+        "itm_n": 723336.999999999,
+        "bbox_itm": [
+          715061.9999999999,
+          723317.999999999,
+          715101.9999999999,
+          723355.999999999
+        ],
+        "category": "enclosure",
+        "confidence": 0.25,
+        "score": 0.2612,
+        "description": "Faint small ring ~35 m in upland pasture.",
+        "rationale": "Hillshade shows a faint circular outline; LRM is weak. Could be a small enclosure or hut circle. Operator review: the LRM also shows a faint matching ring.",
+        "best_evidence": "combined",
+        "tile_stack_id": "44e0fd1f78e5",
+        "source_finding_id": "0ce31d0b00d0",
+        "nearest_smr": {
+          "smrs": "DU025-009",
+          "monument_class": "Ringfort - cashel",
+          "distance_m": 5.1
+        },
+        "smr_matched": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tibradden-east-itm715-722-2026-12-31-C05",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.221877134905378,
+          53.24251091258087
+        ]
+      },
+      "properties": {
+        "id": "tibradden-east-itm715-722-2026-12-31-C05",
+        "batch_id": "tibradden-east-itm715-722-2026-12-31",
+        "itm_e": 718681.4999999999,
+        "itm_n": 722823.999999999,
+        "bbox_itm": [
+          718665.2499999999,
+          722803.999999999,
+          718697.7499999999,
+          722843.999999999
+        ],
+        "category": "structure",
+        "confidence": 0.25,
+        "score": 0.175,
+        "description": "Small rectangular footprint ~30 m in field.",
+        "rationale": "Hillshade shows a small rectilinear raised outline isolated in pasture; LRM is weak. Possibly a ruined building.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "908d575c0069",
+        "source_finding_id": "5bfce6ec3f42",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    }
+  ]
+}

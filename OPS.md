@@ -39,6 +39,9 @@ Run that from the usual working directory (`backend/`). Tiles are preferred by t
 
 **Recommendation:** keep OPW NASC as an opt-in layer for now. It should become a default later, appended last, once overlap with existing layers is tested and OPW attribution is added automatically. No default was changed for this batch.
 
+## Tibradden east batch (31 Dec 2026)
+- **Batch `tibradden-east-itm715-722-2026-12-31`** (run `0b5d4297586f`, blind): 15 cells, ITM E 715000-719000 x N 722000-726000, excluding ITM_715_724 (already published in Kilakee north). All 64 tiles have real LiDAR. Claude Code reported 35 candidates; 3 were in the already published cell, and operator review rejected 27 of the rest, leaving **5 candidates**: 2 enclosures, 2 barrows and 1 structure (confidences 0.40 x2, 0.25 x3). **SMR recall: 2/48** within 50 m and 60 m (4.2%). Run with OPW NASC first after clearing stale cached renders; OPW NASC credit added to the batch `data_sources`. Draft PR on `batch/tibradden-east`, from main; not merged or deployed.
+
 ## Domain and analytics (30 Dec 2026)
 - **Domain:** https://anomalymap.org/ (live since 30 Dec 2026; Let's Encrypt certificate issued and HTTPS enforced; deploy recorded in ROADMAP.md). Registrar/DNS: Cloudflare, zone `anomalymap.org`. Every record is **DNS only (not proxied)**, so GitHub Pages serves TLS itself:
   - apex `A`: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
