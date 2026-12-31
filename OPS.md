@@ -2,11 +2,14 @@
 
 _Owner: Devsy (until breakout; future operating officer: oo-anomaly). Updated 31 Dec 2026. Names only — never put secrets in this file or in git._
 
+## Inclusive re-review deployment (31 Dec 2026)
+Joe explicitly approved merging and deploying PR #16. Merged locally into main as `29cef49ec3127971e25c683dc6d2a54d9d026b98`, plus the MapLibre candidate radius fix. Deployed from main `42220febb4054610138840a7242448bd1157b69b` to https://anomalymap.org/ as gh-pages `d3f4e2abd26f896334d46da37e9eda67566c379c`, keeping the CNAME for anomalymap.org and HTTPS enforcement. Before and after deployment, Chrome at desktop (1440 px) and mobile (390 px) widths rendered all 204 candidates with no console errors; low-confidence points were visibly smaller and fainter. All 28 published files matched the build byte for byte, and all six batch GeoJSON files loaded. PR #16 shows as merged.
+
 ## Candidate radius style fix (31 Dec 2026)
-Before publishing PR #16, MapLibre's style validator rejected the new candidate radius expression: zoom must be the input to a top-level interpolate/step expression. `frontend/src/static/candidateStyle.ts` now uses a top-level zoom interpolation, and `frontend/scripts/style.test.mjs` checks the result with MapLibre's validator. Prepared on `fix/candidate-radius-style`; not merged or deployed.
+Before publishing PR #16, MapLibre's style validator rejected the new candidate radius expression: zoom must be the input to a top-level interpolate/step expression. `frontend/src/static/candidateStyle.ts` now uses a top-level zoom interpolation, and `frontend/scripts/style.test.mjs` checks the result with MapLibre's validator. Included in main and deployed on 31 Dec 2026.
 
 ## Inclusive re-review of the Dublin mountain batches (31 Dec 2026)
-Draft PR #16 (`data/inclusive-review`), not merged or deployed; merging and deploying need Joe's OK.
+PR #16 (`data/inclusive-review`), merged locally and deployed on 31 Dec 2026 (see the inclusive re-review deployment above).
 The five Dublin mountain batches were re-reviewed under the inclusive policy (see CLAUDE.md): previously rejected hollows, pits, depressions, faint rings, mounds and ridges were restored at low confidence (0.10-0.20). Counts: Featherbed 23 -> 29, Kilakee north 4 -> 30, Saggart / Lugg 8 -> 31, Kilakee west / Glenasmole 4 -> 51, Tibradden east 5 -> 30 (44 -> 171; 204 including Rathcroghan's 33). Three rejected Tibradden east findings in ITM_715_724 went to Kilakee north, as did 5 restored Kilakee west findings in ITM_708_724 / ITM_709_724; 3 more Kilakee west findings there duplicated restored Kilakee north candidates and were not added twice. Existing candidate IDs are unchanged and restored candidates are appended. SMR recall within 60 m: Featherbed 4 -> 6 of 27, Kilakee north 0 of 14, Saggart / Lugg 7 -> 8 of 28, Kilakee west 1 -> 4 of 17, Tibradden east 2 -> 3 of 48. The map now draws low-confidence candidates smaller and fainter. The About page already says not to dig, so no line was added.
 
 ## About page category legend and credits (31 Dec 2026)
