@@ -1,0 +1,1170 @@
+{
+  "type": "FeatureCollection",
+  "batch": {
+    "schema_version": 1,
+    "id": "saggart-lugg-itm702-722-2026-12-31",
+    "area_name": "Saggart / Lugg, Dublin Mountains, Co. Dublin",
+    "crs": "EPSG:2157",
+    "bbox_itm": [
+      702000.0,
+      722000.0,
+      705000.0,
+      726000.0
+    ],
+    "bbox_wgs84": [
+      -6.471962949449875,
+      53.23798902707634,
+      -6.425719851798082,
+      53.27450891281794
+    ],
+    "grid": {
+      "cell_size_m": 1000,
+      "tile_size_m": 512,
+      "tolerance_m": 10.0
+    },
+    "cells": [
+      "ITM_702_722",
+      "ITM_703_722",
+      "ITM_704_722",
+      "ITM_702_723",
+      "ITM_703_723",
+      "ITM_704_723",
+      "ITM_702_724",
+      "ITM_703_724",
+      "ITM_704_724",
+      "ITM_702_725",
+      "ITM_703_725",
+      "ITM_704_725"
+    ],
+    "tiles": [
+      {
+        "id": "04aa608e8cc9",
+        "bbox_itm": [
+          704559.9999999999,
+          725071.9999999997,
+          705000.0,
+          725583.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "067f08d93d8e",
+        "bbox_itm": [
+          702511.9999999999,
+          725583.9999999997,
+          703023.9999999999,
+          726000.0000000013
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "0a2ecb10afbd",
+        "bbox_itm": [
+          703023.9999999999,
+          722511.9999999997,
+          703535.9999999999,
+          723023.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "1cbcc8f0d7de",
+        "bbox_itm": [
+          703023.9999999999,
+          721999.9999999997,
+          703535.9999999999,
+          722511.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "1dba66b878b6",
+        "bbox_itm": [
+          703535.9999999999,
+          721999.9999999997,
+          704047.9999999999,
+          722511.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "24514844e36b",
+        "bbox_itm": [
+          702511.9999999999,
+          722511.9999999997,
+          703023.9999999999,
+          723023.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "267d7659f7fe",
+        "bbox_itm": [
+          704559.9999999999,
+          723535.9999999997,
+          705000.0,
+          724047.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 1
+      },
+      {
+        "id": "29c4a0d4cfeb",
+        "bbox_itm": [
+          703023.9999999999,
+          724047.9999999997,
+          703535.9999999999,
+          724559.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "2bf12a8689bf",
+        "bbox_itm": [
+          701999.9999999999,
+          725071.9999999997,
+          702511.9999999999,
+          725583.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "36f89712b45a",
+        "bbox_itm": [
+          701999.9999999999,
+          722511.9999999997,
+          702511.9999999999,
+          723023.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "375d07340df4",
+        "bbox_itm": [
+          703023.9999999999,
+          723023.9999999997,
+          703535.9999999999,
+          723535.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "451ebc5d0906",
+        "bbox_itm": [
+          703023.9999999999,
+          724559.9999999997,
+          703535.9999999999,
+          725071.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 1
+      },
+      {
+        "id": "50c4cb3c50b1",
+        "bbox_itm": [
+          702511.9999999999,
+          724559.9999999997,
+          703023.9999999999,
+          725071.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 1
+      },
+      {
+        "id": "5a104bbe7223",
+        "bbox_itm": [
+          704559.9999999999,
+          722511.9999999997,
+          705000.0,
+          723023.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "5a75394c126c",
+        "bbox_itm": [
+          702511.9999999999,
+          725071.9999999997,
+          703023.9999999999,
+          725583.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "5e176062f2f2",
+        "bbox_itm": [
+          703535.9999999999,
+          723535.9999999997,
+          704047.9999999999,
+          724047.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "668633e4763f",
+        "bbox_itm": [
+          704047.9999999999,
+          724559.9999999997,
+          704559.9999999999,
+          725071.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "6f2ae5466320",
+        "bbox_itm": [
+          704047.9999999999,
+          722511.9999999997,
+          704559.9999999999,
+          723023.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "70702e6a6392",
+        "bbox_itm": [
+          704559.9999999999,
+          723023.9999999997,
+          705000.0,
+          723535.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "71ad9ae17816",
+        "bbox_itm": [
+          702511.9999999999,
+          723535.9999999997,
+          703023.9999999999,
+          724047.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "77d37b503b09",
+        "bbox_itm": [
+          703535.9999999999,
+          725583.9999999997,
+          704047.9999999999,
+          726000.0000000013
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "7c019c365c6e",
+        "bbox_itm": [
+          703535.9999999999,
+          723023.9999999997,
+          704047.9999999999,
+          723535.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "7c998584efd0",
+        "bbox_itm": [
+          704047.9999999999,
+          723023.9999999997,
+          704559.9999999999,
+          723535.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "7d691d39530b",
+        "bbox_itm": [
+          704559.9999999999,
+          724047.9999999997,
+          705000.0,
+          724559.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "8588e8f97819",
+        "bbox_itm": [
+          704559.9999999999,
+          721999.9999999997,
+          705000.0,
+          722511.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "86a5df218545",
+        "bbox_itm": [
+          704559.9999999999,
+          724559.9999999997,
+          705000.0,
+          725071.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "88a73e5d2a8a",
+        "bbox_itm": [
+          704047.9999999999,
+          725583.9999999997,
+          704559.9999999999,
+          726000.0000000013
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "8a6396d90a1d",
+        "bbox_itm": [
+          701999.9999999999,
+          724047.9999999997,
+          702511.9999999999,
+          724559.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "9322b7445bf8",
+        "bbox_itm": [
+          703535.9999999999,
+          722511.9999999997,
+          704047.9999999999,
+          723023.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "9381d1c58759",
+        "bbox_itm": [
+          703023.9999999999,
+          725583.9999999997,
+          703535.9999999999,
+          726000.0000000013
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "95c488a5a3a5",
+        "bbox_itm": [
+          704559.9999999999,
+          725583.9999999997,
+          705000.0,
+          726000.0000000013
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "9bd4c9d7da95",
+        "bbox_itm": [
+          703023.9999999999,
+          723535.9999999997,
+          703535.9999999999,
+          724047.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 1
+      },
+      {
+        "id": "a1bd4c35f33a",
+        "bbox_itm": [
+          704047.9999999999,
+          723535.9999999997,
+          704559.9999999999,
+          724047.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 1
+      },
+      {
+        "id": "a6715db56b93",
+        "bbox_itm": [
+          701999.9999999999,
+          724559.9999999997,
+          702511.9999999999,
+          725071.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 1
+      },
+      {
+        "id": "aa994fe3e9dc",
+        "bbox_itm": [
+          702511.9999999999,
+          724047.9999999997,
+          703023.9999999999,
+          724559.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "afd390d5412d",
+        "bbox_itm": [
+          701999.9999999999,
+          723023.9999999997,
+          702511.9999999999,
+          723535.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "b31b7a7308c5",
+        "bbox_itm": [
+          704047.9999999999,
+          724047.9999999997,
+          704559.9999999999,
+          724559.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "b34bceaabdc8",
+        "bbox_itm": [
+          702511.9999999999,
+          723023.9999999997,
+          703023.9999999999,
+          723535.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "b7c96d1c57f2",
+        "bbox_itm": [
+          701999.9999999999,
+          725583.9999999997,
+          702511.9999999999,
+          726000.0000000013
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "d169bc1ae842",
+        "bbox_itm": [
+          702511.9999999999,
+          721999.9999999997,
+          703023.9999999999,
+          722511.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "d34d53a7eb61",
+        "bbox_itm": [
+          703535.9999999999,
+          724559.9999999997,
+          704047.9999999999,
+          725071.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "d73c63985418",
+        "bbox_itm": [
+          703023.9999999999,
+          725071.9999999997,
+          703535.9999999999,
+          725583.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "e044c2988af8",
+        "bbox_itm": [
+          703535.9999999999,
+          725071.9999999997,
+          704047.9999999999,
+          725583.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "e2ffa9b0356a",
+        "bbox_itm": [
+          704047.9999999999,
+          725071.9999999997,
+          704559.9999999999,
+          725583.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "eae537dea141",
+        "bbox_itm": [
+          703535.9999999999,
+          724047.9999999997,
+          704047.9999999999,
+          724559.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "ec65713df2a0",
+        "bbox_itm": [
+          704047.9999999999,
+          721999.9999999997,
+          704559.9999999999,
+          722511.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "fc077b515930",
+        "bbox_itm": [
+          701999.9999999999,
+          721999.9999999997,
+          702511.9999999999,
+          722511.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "fe9472659d9a",
+        "bbox_itm": [
+          701999.9999999999,
+          723535.9999999997,
+          702511.9999999999,
+          724047.9999999997
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 2
+      }
+    ],
+    "analyser": "claude_code",
+    "model": null,
+    "analyser_version": "Claude Code 2.1.347",
+    "analysis_date": "2026-12-31",
+    "contributor": "joe2far",
+    "method_version": "anomaly-tile-analysis/1",
+    "prompt_sha256": "6d5efeec626b73d54cc214768922f65f681a4926f96215ff899addc4d9e87db1",
+    "source_run": {
+      "run_id": "6cbcc8cbff05",
+      "label": "Saggart / Lugg, Dublin Mountains",
+      "aoi_bbox_itm": [
+        701999.9999999999,
+        721999.9999999997,
+        705000.0,
+        726000.0000000013
+      ],
+      "created_at": "2026-12-31 00:24:15.749142",
+      "exported_from": "sqlite"
+    },
+    "data_sources": [
+      {
+        "id": "gsi_lidar",
+        "name": "Geological Survey Ireland LiDAR DTM (multi-azimuth hillshade and local relief model, computed locally)",
+        "licence": "CC BY 4.0",
+        "attribution": "Contains Irish Public Sector Data (Geological Survey Ireland) licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence.",
+        "role": "imagery analysed"
+      },
+      {
+        "id": "opw_nasc_lidar",
+        "name": "Office of Public Works NASC 2 m LiDAR DTM, distributed by Geological Survey Ireland",
+        "licence": "CC BY 4.0",
+        "attribution": "Copyright Government of Ireland. LiDAR DTM created for the Office of Public Works, distributed by Geological Survey Ireland, licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).",
+        "role": "imagery analysed"
+      },
+      {
+        "id": "nms_smr",
+        "name": "National Monuments Service Sites and Monuments Record (Archaeological Survey of Ireland)",
+        "licence": "CC BY 4.0",
+        "attribution": "© National Monuments Service, Government of Ireland",
+        "role": "scoring only (nearest record, SMR recall)"
+      }
+    ],
+    "blind": true,
+    "notes": "Blind run (nearby_smr stripped). LiDAR is 2 m OPW NASC DTM; the OPW NASC coverage layer was put first in ANOMALY_GSI_LIDAR_COVERAGE_LAYERS because TII tiles here can be almost all -99 no-data (not tagged as nodata). 2 of 48 tiles in the south-west have no LiDAR (stub) and 6 are partly covered; features were only reported on real LiDAR terrain. The south-west corner borders Saggart Hill / Slievethoul, which has no open LiDAR. RGB is a watermarked stub everywhere, so evidence is hillshade and LRM only. Operator review after analysis: 26 of 34 raw candidates rejected (quarries, gravel workings and spoil, pits with spoil aprons, modern buildings, yards and roadside platforms, straight removed boundaries or service lines, reservoir edges, field boundaries, faint or indistinct rings and mounds), and confidences lowered on the kept candidates. Candidates are unverified AI analysis of public data.",
+    "candidate_count": 8,
+    "smr_recall": {
+      "smr_records": 28,
+      "within_50m": 7,
+      "within_60m": 7,
+      "recall_50m": 0.25,
+      "recall_60m": 0.25,
+      "records": [
+        {
+          "smrs": "DU021-041",
+          "monument_class": "Ecclesiastical site",
+          "distance_m": 695.1,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C08"
+        },
+        {
+          "smrs": "DU021-042",
+          "monument_class": "Chapel",
+          "distance_m": 679.4,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C08"
+        },
+        {
+          "smrs": "DU021-043",
+          "monument_class": "Ritual site - holy well",
+          "distance_m": 1252.9,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C01"
+        },
+        {
+          "smrs": "DU021-047",
+          "monument_class": "Cairn - unclassified",
+          "distance_m": 43.6,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C07"
+        },
+        {
+          "smrs": "DU021-048",
+          "monument_class": "Bridge",
+          "distance_m": 608.0,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C01"
+        },
+        {
+          "smrs": "DU021-049",
+          "monument_class": "Cairn - unclassified",
+          "distance_m": 676.1,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C01"
+        },
+        {
+          "smrs": "DU021-050",
+          "monument_class": "Linear earthwork",
+          "distance_m": 1054.6,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C01"
+        },
+        {
+          "smrs": "DU024-006",
+          "monument_class": "Mound",
+          "distance_m": 400.4,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C08"
+        },
+        {
+          "smrs": "DU024-007",
+          "monument_class": "Barrow - ring-barrow",
+          "distance_m": 478.0,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C07"
+        },
+        {
+          "smrs": "DU024-008",
+          "monument_class": "Barrow - ring-barrow",
+          "distance_m": 25.5,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C01"
+        },
+        {
+          "smrs": "DU024-009001",
+          "monument_class": "Enclosure",
+          "distance_m": 17.4,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C03"
+        },
+        {
+          "smrs": "DU024-009002",
+          "monument_class": "Barrow - ring-barrow",
+          "distance_m": 19.5,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C03"
+        },
+        {
+          "smrs": "DU024-009003",
+          "monument_class": "Barrow - ring-barrow",
+          "distance_m": 19.5,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C03"
+        },
+        {
+          "smrs": "DU024-009004",
+          "monument_class": "Barrow - ring-barrow",
+          "distance_m": 19.5,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C03"
+        },
+        {
+          "smrs": "DU024-010",
+          "monument_class": "Barrow - ring-barrow",
+          "distance_m": 810.1,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU024-011",
+          "monument_class": "Barrow - ring-barrow",
+          "distance_m": 496.4,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU024-012001",
+          "monument_class": "Ritual site - holy well",
+          "distance_m": 598.1,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C03"
+        },
+        {
+          "smrs": "DU024-012002",
+          "monument_class": "Cross-inscribed stone",
+          "distance_m": 599.7,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C03"
+        },
+        {
+          "smrs": "DU024-013",
+          "monument_class": "Standing stone",
+          "distance_m": 590.0,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C04"
+        },
+        {
+          "smrs": "DU024-014",
+          "monument_class": "Barrow - ring-barrow",
+          "distance_m": 85.3,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU024-015",
+          "monument_class": "Barrow - unclassified",
+          "distance_m": 31.2,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU024-016",
+          "monument_class": "Mound",
+          "distance_m": 236.4,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C04"
+        },
+        {
+          "smrs": "DU024-018",
+          "monument_class": "Mound",
+          "distance_m": 604.9,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C04"
+        },
+        {
+          "smrs": "DU024-021",
+          "monument_class": "Barrow - ring-barrow",
+          "distance_m": 343.8,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU024-022",
+          "monument_class": "Barrow - ring-barrow",
+          "distance_m": 307.3,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU024-023",
+          "monument_class": "Mound",
+          "distance_m": 452.8,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C05"
+        },
+        {
+          "smrs": "DU024-036",
+          "monument_class": "Mound",
+          "distance_m": 1459.7,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C03"
+        },
+        {
+          "smrs": "DU024-037",
+          "monument_class": "Cairn - unclassified",
+          "distance_m": 965.6,
+          "nearest_candidate": "saggart-lugg-itm702-722-2026-12-31-C04"
+        }
+      ]
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.4540962802207265,
+          53.26166691850194
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C01",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 703136.9999999999,
+        "itm_n": 724594.9999999997,
+        "bbox_itm": [
+          703107.9999999999,
+          724569.9999999997,
+          703165.9999999999,
+          724619.9999999997
+        ],
+        "category": "barrow",
+        "confidence": 0.55,
+        "score": 0.5747,
+        "description": "Circular bank and ditch ring ~40 m across, with a small central mound/ring ~10 m across.",
+        "rationale": "Crisp in the hillshade as a circular bank with a central raised ring, and the LRM shows the same concentric pattern: a curved low (ditch) on the west arc and a small central ring. It sits in rough upland grazing away from tracks and boundaries. Most consistent with a ring barrow or embanked burial-type monument, possibly a small enclosure; high-priority check.",
+        "best_evidence": "combined",
+        "tile_stack_id": "451ebc5d0906",
+        "source_finding_id": "d6d589d2e5eb",
+        "nearest_smr": {
+          "smrs": "DU024-008",
+          "monument_class": "Barrow - ring-barrow",
+          "distance_m": 25.5
+        },
+        "smr_matched": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C02",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.4698778084079445,
+          53.25586656199904
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C02",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 702097.9999999999,
+        "itm_n": 723926.9999999997,
+        "bbox_itm": [
+          702063.9999999999,
+          723895.9999999997,
+          702131.9999999999,
+          723957.9999999997
+        ],
+        "category": "ringfort",
+        "confidence": 0.45,
+        "score": 0.495,
+        "description": "Sub-circular raised platform ~50 m across with a surrounding ditch arc and a small central hollow.",
+        "rationale": "The LRM shows a raised (red) disc ringed by lows (blue) on the north, east and south, with a small central low; the hillshade shows the matching rounded platform and enclosing scarp. It lies on real LiDAR terrain east of the straight no-data edge. Form and size fit a ringfort/rath; a farm platform is the main alternative.",
+        "best_evidence": "combined",
+        "tile_stack_id": "fe9472659d9a",
+        "source_finding_id": "2b27c5c3f85d",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C03",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.455339322380322,
+          53.25545885124672
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C03",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 703068.9999999999,
+        "itm_n": 723902.4999999997,
+        "bbox_itm": [
+          703049.9999999999,
+          723874.9999999997,
+          703087.9999999999,
+          723929.9999999997
+        ],
+        "category": "enclosure",
+        "confidence": 0.45,
+        "score": 0.4275,
+        "description": "Oval enclosure ~30 x 47 m defined by a narrow, crisp bank or wall, on open upland slope.",
+        "rationale": "The hillshade shows a sharply defined continuous oval rim with a level interior and no tracks or boundaries leading to it. The LRM picks up only a faint rim inside a broad natural high, so the evidence is mainly hillshade. Could be a stone-walled enclosure or hut-site enclosure, or a later sheepfold/pound; worth checking.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "9bd4c9d7da95",
+        "source_finding_id": "0c443d399a09",
+        "nearest_smr": {
+          "smrs": "DU024-009001",
+          "monument_class": "Enclosure",
+          "distance_m": 17.4
+        },
+        "smr_matched": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C04",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.436680384125237,
+          53.25276636953866
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C04",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 704320.4999999999,
+        "itm_n": 723629.9999999997,
+        "bbox_itm": [
+          704277.9999999999,
+          723581.9999999997,
+          704362.9999999999,
+          723677.9999999997
+        ],
+        "category": "enclosure",
+        "confidence": 0.4,
+        "score": 0.418,
+        "description": "Sub-rectangular banked enclosure ~75 x 85 m with a continuous perimeter bank and a lower interior.",
+        "rationale": "The LRM shows a clear continuous raised (red) perimeter round a lower interior; the hillshade shows a strong bank on the west side and a scarp on the east, with a field bank meeting its north side. Possibly an early enclosure or a later stock pound or plantation enclosure; worth a look.",
+        "best_evidence": "combined",
+        "tile_stack_id": "a1bd4c35f33a",
+        "source_finding_id": "a95e0be78a88",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C05",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.431546632642905,
+          53.254496533190334
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C05",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 704658.8281249999,
+        "itm_n": 723829.9999999997,
+        "bbox_itm": [
+          704646.7968749999,
+          723817.9999999997,
+          704670.8593749999,
+          723841.9999999997
+        ],
+        "category": "barrow",
+        "confidence": 0.3,
+        "score": 0.3135,
+        "description": "Small isolated circular mound ~18 m across in open pasture.",
+        "rationale": "A sharp, rounded dome in the hillshade and a clean round high (red) in the LRM, away from boundaries and tracks. Fits a small barrow or cairn; a clearance heap or a tree bole is also possible.",
+        "best_evidence": "combined",
+        "tile_stack_id": "267d7659f7fe",
+        "source_finding_id": "6ecbcf1ecba2",
+        "nearest_smr": {
+          "smrs": "DU024-015",
+          "monument_class": "Barrow - unclassified",
+          "distance_m": 31.2
+        },
+        "smr_matched": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C06",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.469751134783717,
+          53.25647611803816
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C06",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 702104.9999999999,
+        "itm_n": 723994.9999999997,
+        "bbox_itm": [
+          702083.9999999999,
+          723971.9999999997,
+          702125.9999999999,
+          724017.9999999997
+        ],
+        "category": "enclosure",
+        "confidence": 0.3,
+        "score": 0.3135,
+        "description": "Rounded-square raised platform ~35-40 m across, bounded by a ditch/scarp, just north of the circular platform.",
+        "rationale": "The hillshade shows a crisp rounded-rectangular raised area with a dark scarp on its east side; the LRM shows a raised interior with a low surround. Together with the circular platform to the south it could be part of an enclosure complex, or a modern levelled yard.",
+        "best_evidence": "combined",
+        "tile_stack_id": "fe9472659d9a",
+        "source_finding_id": "89c1d64ddcfb",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C07",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.458425279449655,
+          53.2625858232178
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C07",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 702845.9999999999,
+        "itm_n": 724690.9999999997,
+        "bbox_itm": [
+          702834.9999999999,
+          724679.9999999997,
+          702856.9999999999,
+          724701.9999999997
+        ],
+        "category": "barrow",
+        "confidence": 0.3,
+        "score": 0.3135,
+        "description": "Isolated compact circular mound ~15 m across in rough grazing, just south of a curving track.",
+        "rationale": "Strong, sharply bounded raised dome in the hillshade and a round high (red) blob in the LRM. It is not on a boundary or track. Could be a small barrow or cairn, but a clearance heap, spoil or an outcrop is also possible.",
+        "best_evidence": "combined",
+        "tile_stack_id": "50c4cb3c50b1",
+        "source_finding_id": "60f3e54f7d7b",
+        "nearest_smr": {
+          "smrs": "DU021-047",
+          "monument_class": "Cairn - unclassified",
+          "distance_m": 43.6
+        },
+        "smr_matched": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saggart-lugg-itm702-722-2026-12-31-C08",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.4697009918826325,
+          53.26417816148419
+        ]
+      },
+      "properties": {
+        "id": "saggart-lugg-itm702-722-2026-12-31-C08",
+        "batch_id": "saggart-lugg-itm702-722-2026-12-31",
+        "itm_e": 702089.9999999999,
+        "itm_n": 724851.9999999997,
+        "bbox_itm": [
+          702024.9999999999,
+          724766.9999999997,
+          702154.9999999999,
+          724936.9999999997
+        ],
+        "category": "other",
+        "confidence": 0.3,
+        "score": 0.165,
+        "description": "Cluster of ~8 small circular mounds, 10-20 m across, several with dished or hollow centres, spread over ~130 x 170 m.",
+        "rationale": "Hillshade shows multiple discrete rounded mounds, at least one clearly ring-shaped with a central hollow; the LRM shows matching round highs. Possible explanations include a barrow group, mounds from shaft/pit digging, or planted tree clumps on mounds. The grouping is unusual and worth a close look.",
+        "best_evidence": "combined",
+        "tile_stack_id": "a6715db56b93",
+        "source_finding_id": "05a33553aea6",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    }
+  ]
+}
