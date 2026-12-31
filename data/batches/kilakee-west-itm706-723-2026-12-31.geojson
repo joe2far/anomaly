@@ -1,0 +1,958 @@
+{
+  "type": "FeatureCollection",
+  "batch": {
+    "schema_version": 1,
+    "id": "kilakee-west-itm706-723-2026-12-31",
+    "area_name": "Kilakee west / Glenasmole, Dublin Mountains, Co. Dublin",
+    "crs": "EPSG:2157",
+    "bbox_itm": [
+      706000.0,
+      723000.0,
+      710000.0,
+      726000.0
+    ],
+    "bbox_wgs84": [
+      -6.411732006979538,
+      53.245960715966724,
+      -6.350787377374906,
+      53.273724879296836
+    ],
+    "grid": {
+      "cell_size_m": 1000,
+      "tile_size_m": 512,
+      "tolerance_m": 10.0
+    },
+    "cells": [
+      "ITM_706_723",
+      "ITM_706_724",
+      "ITM_706_725",
+      "ITM_707_723",
+      "ITM_707_724",
+      "ITM_707_725",
+      "ITM_708_723",
+      "ITM_708_725",
+      "ITM_709_723",
+      "ITM_709_725"
+    ],
+    "tiles": [
+      {
+        "id": "00ff264d46a1",
+        "bbox_itm": [
+          706000.0,
+          724535.9999999992,
+          706512.0,
+          725047.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "067d748e8a69",
+        "bbox_itm": [
+          709072.0,
+          722999.9999999992,
+          709584.0,
+          723511.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "0dc490a9305f",
+        "bbox_itm": [
+          707536.0,
+          724535.9999999992,
+          708048.0,
+          725047.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "143e04bb9005",
+        "bbox_itm": [
+          707024.0,
+          725047.9999999992,
+          707536.0,
+          725559.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "164abb61ffff",
+        "bbox_itm": [
+          707536.0,
+          722999.9999999992,
+          708048.0,
+          723511.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "1a4f1c87b960",
+        "bbox_itm": [
+          706512.0,
+          723511.9999999992,
+          707024.0,
+          724023.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "1e5a867ff5d4",
+        "bbox_itm": [
+          707536.0,
+          725047.9999999992,
+          708048.0,
+          725559.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "23c30d5d5006",
+        "bbox_itm": [
+          707024.0,
+          722999.9999999992,
+          707536.0,
+          723511.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "2734229f05b0",
+        "bbox_itm": [
+          706000.0,
+          723511.9999999992,
+          706512.0,
+          724023.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "2ad4d952e00e",
+        "bbox_itm": [
+          708560.0,
+          722999.9999999992,
+          709072.0,
+          723511.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "35748824dbd7",
+        "bbox_itm": [
+          709072.0,
+          723511.9999999992,
+          709584.0,
+          724023.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "3ba6255e95b4",
+        "bbox_itm": [
+          706512.0,
+          725559.9999999992,
+          707024.0,
+          726000.0000000013
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "4401ef4b1c22",
+        "bbox_itm": [
+          708560.0,
+          725559.9999999992,
+          709072.0,
+          726000.0000000013
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "477d8fa7a0ab",
+        "bbox_itm": [
+          709072.0,
+          724535.9999999992,
+          709584.0,
+          725047.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "579debccffcf",
+        "bbox_itm": [
+          709584.0,
+          724023.9999999992,
+          710000.0,
+          724535.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "5ea86d87bbe3",
+        "bbox_itm": [
+          708048.0,
+          723511.9999999992,
+          708560.0,
+          724023.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 1
+      },
+      {
+        "id": "690db50f211f",
+        "bbox_itm": [
+          708048.0,
+          724535.9999999992,
+          708560.0,
+          725047.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "6e3822a3228d",
+        "bbox_itm": [
+          707024.0,
+          724535.9999999992,
+          707536.0,
+          725047.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "710e0249e1be",
+        "bbox_itm": [
+          708048.0,
+          725047.9999999992,
+          708560.0,
+          725559.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "74528d31d718",
+        "bbox_itm": [
+          708048.0,
+          725559.9999999992,
+          708560.0,
+          726000.0000000013
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "75445b20f889",
+        "bbox_itm": [
+          709584.0,
+          725559.9999999992,
+          710000.0,
+          726000.0000000013
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "7586f201b2c4",
+        "bbox_itm": [
+          707536.0,
+          723511.9999999992,
+          708048.0,
+          724023.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "77327a2bb732",
+        "bbox_itm": [
+          706512.0,
+          724023.9999999992,
+          707024.0,
+          724535.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "780e45d71e92",
+        "bbox_itm": [
+          707536.0,
+          725559.9999999992,
+          708048.0,
+          726000.0000000013
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "7c0a5306d8ec",
+        "bbox_itm": [
+          709584.0,
+          723511.9999999992,
+          710000.0,
+          724023.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "7dce280dec79",
+        "bbox_itm": [
+          707024.0,
+          724023.9999999992,
+          707536.0,
+          724535.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "7e19272cec54",
+        "bbox_itm": [
+          706000.0,
+          724023.9999999992,
+          706512.0,
+          724535.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "82148af717f4",
+        "bbox_itm": [
+          706512.0,
+          722999.9999999992,
+          707024.0,
+          723511.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "845f7477227f",
+        "bbox_itm": [
+          708048.0,
+          722999.9999999992,
+          708560.0,
+          723511.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "87bb8115d578",
+        "bbox_itm": [
+          709584.0,
+          724535.9999999992,
+          710000.0,
+          725047.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "8eb87905b750",
+        "bbox_itm": [
+          709072.0,
+          725047.9999999992,
+          709584.0,
+          725559.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "9bfd380b8800",
+        "bbox_itm": [
+          707024.0,
+          723511.9999999992,
+          707536.0,
+          724023.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 1
+      },
+      {
+        "id": "9eba7783801e",
+        "bbox_itm": [
+          709072.0,
+          725559.9999999992,
+          709584.0,
+          726000.0000000013
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "9f4e7d7fddbb",
+        "bbox_itm": [
+          708048.0,
+          724023.9999999992,
+          708560.0,
+          724535.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "9f6d58688e06",
+        "bbox_itm": [
+          707536.0,
+          724023.9999999992,
+          708048.0,
+          724535.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "a0a0e03cca10",
+        "bbox_itm": [
+          706000.0,
+          725047.9999999992,
+          706512.0,
+          725559.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "a273efff7883",
+        "bbox_itm": [
+          708560.0,
+          725047.9999999992,
+          709072.0,
+          725559.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "a7da4233e944",
+        "bbox_itm": [
+          709072.0,
+          724023.9999999992,
+          709584.0,
+          724535.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "a7ea984d5292",
+        "bbox_itm": [
+          706512.0,
+          725047.9999999992,
+          707024.0,
+          725559.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "a9522104c904",
+        "bbox_itm": [
+          709584.0,
+          725047.9999999992,
+          710000.0,
+          725559.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "b588430649bd",
+        "bbox_itm": [
+          706000.0,
+          722999.9999999992,
+          706512.0,
+          723511.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "b98e33719588",
+        "bbox_itm": [
+          706000.0,
+          725559.9999999992,
+          706512.0,
+          726000.0000000013
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "bfcbdca73d76",
+        "bbox_itm": [
+          708560.0,
+          723511.9999999992,
+          709072.0,
+          724023.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "ce640d0c493b",
+        "bbox_itm": [
+          707024.0,
+          725559.9999999992,
+          707536.0,
+          726000.0000000013
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "ddb9f5380d6c",
+        "bbox_itm": [
+          706512.0,
+          724535.9999999992,
+          707024.0,
+          725047.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "df0d1eb44e8e",
+        "bbox_itm": [
+          708560.0,
+          724535.9999999992,
+          709072.0,
+          725047.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "eaf15a74728e",
+        "bbox_itm": [
+          708560.0,
+          724023.9999999992,
+          709072.0,
+          724535.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "f9f68adadebb",
+        "bbox_itm": [
+          709584.0,
+          722999.9999999992,
+          710000.0,
+          723511.9999999992
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 2
+      }
+    ],
+    "analyser": "claude_code",
+    "model": null,
+    "analyser_version": "Claude Code 2.1.347",
+    "analysis_date": "2026-12-31",
+    "contributor": "joe2far",
+    "method_version": "anomaly-tile-analysis/1",
+    "prompt_sha256": "6d5efeec626b73d54cc214768922f65f681a4926f96215ff899addc4d9e87db1",
+    "source_run": {
+      "run_id": "3c76e9166b55",
+      "label": "Kilakee west / Glenasmole, Dublin Mountains",
+      "aoi_bbox_itm": [
+        706000.0,
+        722999.9999999992,
+        710000.0,
+        726000.0000000013
+      ],
+      "created_at": "2026-12-31 00:37:45.663842",
+      "exported_from": "sqlite"
+    },
+    "data_sources": [
+      {
+        "id": "gsi_lidar",
+        "name": "Geological Survey Ireland LiDAR DTM (multi-azimuth hillshade and local relief model, computed locally)",
+        "licence": "CC BY 4.0",
+        "attribution": "Contains Irish Public Sector Data (Geological Survey Ireland) licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence.",
+        "role": "imagery analysed"
+      },
+      {
+        "id": "opw_nasc_lidar",
+        "name": "Office of Public Works NASC 2 m LiDAR DTM, distributed by Geological Survey Ireland",
+        "licence": "CC BY 4.0",
+        "attribution": "Copyright Government of Ireland. LiDAR DTM created for the Office of Public Works, distributed by Geological Survey Ireland, licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).",
+        "role": "imagery analysed"
+      },
+      {
+        "id": "nms_smr",
+        "name": "National Monuments Service Sites and Monuments Record (Archaeological Survey of Ireland)",
+        "licence": "CC BY 4.0",
+        "attribution": "© National Monuments Service, Government of Ireland",
+        "role": "scoring only (nearest record, SMR recall)"
+      }
+    ],
+    "blind": true,
+    "notes": "Blind run (nearby_smr stripped). LiDAR is 2 m OPW NASC DTM; the OPW NASC coverage layer was put first in ANOMALY_GSI_LIDAR_COVERAGE_LAYERS because TII tiles here can be almost all -99 no-data (not tagged as nodata), and stale cached renders were cleared before the run. All 48 tiles have real LiDAR. The analysis run covered the 4 x 3 km rectangle E 706000-710000, N 723000-726000; cells ITM_708_724 and ITM_709_724 were already published in the Kilakee north batch and are left out of this batch. RGB is a watermarked stub everywhere, so evidence is hillshade and LRM only. Operator review after analysis: 55 of 59 raw candidates rejected (quarries and pits, spoil, natural gullies and knolls, field boundaries and strip fields, modern features, ponds or hollows, faint or indistinct traces), and confidences lowered on the kept candidates. Candidates are unverified AI analysis of public data.",
+    "candidate_count": 4,
+    "smr_recall": {
+      "smr_records": 17,
+      "within_50m": 1,
+      "within_60m": 1,
+      "recall_50m": 0.0588,
+      "recall_60m": 0.0588,
+      "records": [
+        {
+          "smrs": "DU021-055",
+          "monument_class": "Ritual site - holy well",
+          "distance_m": 2071.3,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C04"
+        },
+        {
+          "smrs": "DU021-058",
+          "monument_class": "Mound",
+          "distance_m": 1872.9,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C04"
+        },
+        {
+          "smrs": "DU021-059",
+          "monument_class": "Enclosure",
+          "distance_m": 1715.4,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C04"
+        },
+        {
+          "smrs": "DU021-060001",
+          "monument_class": "Church",
+          "distance_m": 1302.3,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C04"
+        },
+        {
+          "smrs": "DU021-060002",
+          "monument_class": "Graveyard",
+          "distance_m": 1301.0,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C04"
+        },
+        {
+          "smrs": "DU021-061",
+          "monument_class": "Church",
+          "distance_m": 1478.6,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C04"
+        },
+        {
+          "smrs": "DU022-025001",
+          "monument_class": "Church",
+          "distance_m": 2532.9,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C01"
+        },
+        {
+          "smrs": "DU022-025002",
+          "monument_class": "Graveyard",
+          "distance_m": 2532.9,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C01"
+        },
+        {
+          "smrs": "DU022-025003",
+          "monument_class": "House - 16th/17th century",
+          "distance_m": 2527.2,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C01"
+        },
+        {
+          "smrs": "DU024-027001",
+          "monument_class": "Cairn - unclassified",
+          "distance_m": 780.8,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C02"
+        },
+        {
+          "smrs": "DU024-027002",
+          "monument_class": "Stone circle",
+          "distance_m": 780.8,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C02"
+        },
+        {
+          "smrs": "DU024-028",
+          "monument_class": "Stone circle",
+          "distance_m": 740.5,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C02"
+        },
+        {
+          "smrs": "DU024-029",
+          "monument_class": "Mound",
+          "distance_m": 702.6,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C02"
+        },
+        {
+          "smrs": "DU024-030",
+          "monument_class": "Megalithic tomb - passage tomb",
+          "distance_m": 185.6,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C02"
+        },
+        {
+          "smrs": "DU024-031",
+          "monument_class": "Barrow - unclassified",
+          "distance_m": 1.5,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C02"
+        },
+        {
+          "smrs": "DU024-032",
+          "monument_class": "Hut site",
+          "distance_m": 364.1,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C02"
+        },
+        {
+          "smrs": "DU024-043",
+          "monument_class": "Mound",
+          "distance_m": 791.6,
+          "nearest_candidate": "kilakee-west-itm706-723-2026-12-31-C03"
+        }
+      ]
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.354425808824971,
+          53.25018063857861
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C01",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 709815.5625,
+        "itm_n": 723465.4999999992,
+        "bbox_itm": [
+          709796.875,
+          723443.9999999992,
+          709834.25,
+          723486.9999999992
+        ],
+        "category": "ringfort",
+        "confidence": 0.35,
+        "score": 0.385,
+        "description": "Small circular ring ~35-40 m across with a banked edge, inside the strip fields.",
+        "rationale": "Hillshade shows a clear circular outline with a raised rim and slightly hollow centre, overlying the strip-field ridges; LRM shows a faint matching ring. Not aligned with any modern boundary; size suits a small ringfort, ring barrow or hut circle.",
+        "best_evidence": "combined",
+        "tile_stack_id": "f9f68adadebb",
+        "source_finding_id": "6d48bf93f88b",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C02",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.394740788908715,
+          53.25133709803466
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C02",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 707122.5,
+        "itm_n": 723532.9999999992,
+        "bbox_itm": [
+          707099.0,
+          723511.9999999992,
+          707146.0,
+          723553.9999999992
+        ],
+        "category": "ringfort",
+        "confidence": 0.3,
+        "score": 0.3,
+        "description": "Small ring ~25-30 m across with a central bump, at the SW tile edge.",
+        "rationale": "Hillshade shows a neat circular ring with a central high point; LRM shows faint raised ring. It sits next to a faceted interpolation area, so it could be an artefact, but the ring shape is crisp and does not match the triangle facets. Possible small ringfort, ring barrow or hut circle.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "9bfd380b8800",
+        "source_finding_id": "403d8aa4b6d3",
+        "nearest_smr": {
+          "smrs": "DU024-031",
+          "monument_class": "Barrow - unclassified",
+          "distance_m": 1.5
+        },
+        "smr_matched": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C03",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.354597236038182,
+          53.24967967029461
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C03",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 709805.40625,
+        "itm_n": 723409.4999999992,
+        "bbox_itm": [
+          709787.125,
+          723391.9999999992,
+          709823.6875,
+          723426.9999999992
+        ],
+        "category": "barrow",
+        "confidence": 0.25,
+        "score": 0.2612,
+        "description": "Low oval mound ~30 m with a hollow on its upslope side, just south of the ring.",
+        "rationale": "LRM shows a strong isolated red blob; hillshade shows a hollow with a raised lip at the same place. Could be spoil from a pit, a cairn or a mound associated with the ring.",
+        "best_evidence": "combined",
+        "tile_stack_id": "f9f68adadebb",
+        "source_finding_id": "658693b94cfd",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-west-itm706-723-2026-12-31-C04",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.377391370972418,
+          53.25516929328471
+        ]
+      },
+      "properties": {
+        "id": "kilakee-west-itm706-723-2026-12-31-C04",
+        "batch_id": "kilakee-west-itm706-723-2026-12-31",
+        "itm_e": 708270.5,
+        "itm_n": 723985.4999999992,
+        "bbox_itm": [
+          708253.0,
+          723968.9999999992,
+          708288.0,
+          724001.9999999992
+        ],
+        "category": "ringfort",
+        "confidence": 0.25,
+        "score": 0.25,
+        "description": "Small circular ring ~20-25 m across beside a field bank.",
+        "rationale": "Hillshade shows a neat circular outline with a slightly raised edge; faint in the LRM. Size suits a hut circle, ring barrow or small enclosure; could also be a modern feed ring or tank base.",
+        "best_evidence": "hillshade",
+        "tile_stack_id": "5ea86d87bbe3",
+        "source_finding_id": "d2819df9fa4d",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    }
+  ]
+}

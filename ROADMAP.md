@@ -1,11 +1,23 @@
 # Anomaly · Ireland — Roadmap
 
-_Owner: oo-anomaly (handed over by Devsy on 30 Dec 2026). Created 14 Oct 2026. Updated 30 Dec 2026. Update after every PR._
+_Owner: oo-anomaly (handed over by Devsy on 30 Dec 2026). Created 14 Oct 2026. Updated 31 Dec 2026. Update after every PR._
 
 ## Deployment and handover (30 Dec 2026)
 Joe approved the merge and redeploy on 30 Dec 2026 at 17:56 Dublin time. PR #9 was merged into main as `7f4ff88f4f7d85fdfa8e881ab3c95f8002158fa2` and deployed to GitHub Pages as `450ec1780773efdafc5dc8b257968d76c7ab6e4d`, including the Google Maps links from PR #8. The live site was verified: all 33 candidates load, Google Maps links work, and the manifest and service worker are available under `/anomaly/`.
 
 Anomaly is handed to its operating bot **oo-anomaly** as of 30 Dec 2026. Merges, deploys and paid services still need Joe's approval.
+
+## Kilakee west / Glenasmole batch (31 Dec 2026)
+- **Batch `kilakee-west-itm706-723-2026-12-31`** (run `3c76e9166b55`, blind): 10 cells, E 706000-710000, N 723000-726000, minus ITM_708_724 and ITM_709_724, which were already in the Kilakee north batch. All 48 tiles have real LiDAR. Claude Code reported 59 candidates; operator review rejected 55, leaving **4 candidates** (3 ringforts, 1 barrow). **SMR recall: 1/17** within 50 m and 60 m. Draft PR on `batch/kilakee-west`, stacked on `batch/saggart-lugg`, awaiting Joe's review; not merged or deployed. Later: Tibradden east.
+
+## Saggart / Lugg batch (31 Dec 2026)
+- **Batch `saggart-lugg-itm702-722-2026-12-31`** (run `6cbcc8cbff05`, blind): 12 cells, E 702000-705000, N 722000-726000. 2 of 48 tiles have no LiDAR and 6 are partly covered. Claude Code reported 34 candidates; operator review rejected 26, leaving **8 candidates** (3 barrows, 3 enclosures, 1 ringfort, 1 cluster of small mounds). **SMR recall: 7/28** within 50 m and 60 m. Draft PR on `batch/saggart-lugg`, stacked on `batch/kilakee`, awaiting Joe's review; not merged or deployed. Next: Kilakee west / Glenasmole; later, Tibradden east.
+- **Saggart Hill / Slievethoul itself has no open LiDAR**, so it stays unanalysed.
+
+## Kilakee north batch and LiDAR notes (31 Dec 2026)
+- **Batch `kilakee-itm708-724-2026-12-31`** (run `1a65ef82e9fa`, blind): 8 cells, ITM_708_724 to ITM_715_724, north of the published Featherbed block. Claude Code reported 23 candidates; operator review rejected 19 and downgraded 2, leaving **4 candidates**, all `combined`. **SMR recall: 0/14** within 50 m and 60 m. Draft PR on `batch/kilakee`, awaiting Joe's review; not merged or deployed. Next in this series: Saggart / Lugg (E 702000-705000, N 722000-725000); later, Kilakee west / Glenasmole and Tibradden east.
+- **Southern Featherbeds re-check (31 Dec 2026):** still no open LiDAR south of about N 722000 between about E 706000 and E 715000 (Featherbed Bog, southern Featherbed Forest, Glencree, Lough Bray, Kippure, Seahan, Corrig). Stays parked. Saggart Hill / Slievethoul itself also has no LiDAR.
+- **TII -99 no-data issue:** some TII tiles are almost all -99 but don't tag it as nodata, and TII is preferred over an appended OPW NASC layer, giving flat grey tiles. Workaround: put OPW NASC first in `ANOMALY_GSI_LIDAR_COVERAGE_LAYERS` and clear stale cached renders (OPS.md).
 
 ## Featherbed batch and LiDAR coverage (30 Dec 2026)
 - **Batch `featherbed-itm710-722-2026-12-30`** (run `b31fbd4f5ac9`, blind): 10 cells, ITM_710_722 to ITM_714_722 and ITM_710_723 to ITM_714_723, on the northern fringe of Featherbed Forest / Glenasmole. Claude Code reported 38 candidates; after reviewing all of them against hillshade and LRM, 15 were rejected (quarries, landslips, forestry, modern features or indistinct traces) and 4 downgraded, leaving **23 candidates**. 19 of the 23 are marked `combined` because they show in both hillshade and LRM. **SMR recall: 4/27** within both 50 m and 60 m (14.8%). 3 of the 40 tiles had no LiDAR at all and others were only partly covered; the export marks all 10 cells analysed. Merged locally into main `72b150ca4cb521d2b9b74c724c2255fe4ed46596` (PR #10) and deployed to https://anomalymap.org/ on 30 Dec 2026 as gh-pages `f2d6c108e4e5f9fac2026eff636add8ebe1e61b8`, with Joe's explicit approval. Verified live: all published files matched, and the map showed 56 candidates (33 Rathcroghan + 23 Featherbed) with no console errors.

@@ -1,0 +1,726 @@
+{
+  "type": "FeatureCollection",
+  "batch": {
+    "schema_version": 1,
+    "id": "kilakee-itm708-724-2026-12-31",
+    "area_name": "Kilakee north / Montpelier north slopes, Dublin Mountains, Co. Dublin",
+    "crs": "EPSG:2157",
+    "bbox_itm": [
+      708000.0,
+      724000.0,
+      716000.0,
+      725000.0
+    ],
+    "bbox_wgs84": [
+      -6.381438559169557,
+      53.25366717798124,
+      -6.261239108797138,
+      53.26433811211776
+    ],
+    "grid": {
+      "cell_size_m": 1000,
+      "tile_size_m": 512,
+      "tolerance_m": 10.0
+    },
+    "cells": [
+      "ITM_708_724",
+      "ITM_709_724",
+      "ITM_710_724",
+      "ITM_711_724",
+      "ITM_712_724",
+      "ITM_713_724",
+      "ITM_714_724",
+      "ITM_715_724"
+    ],
+    "tiles": [
+      {
+        "id": "18dd4c6bd266",
+        "bbox_itm": [
+          715168.0,
+          723999.9999999987,
+          715680.0,
+          724511.9999999987
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "19ef36e925d4",
+        "bbox_itm": [
+          709024.0,
+          724511.9999999987,
+          709536.0,
+          725000.000000001
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "2112c7dec08e",
+        "bbox_itm": [
+          710048.0,
+          724511.9999999987,
+          710560.0,
+          725000.000000001
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "22c4a68f3558",
+        "bbox_itm": [
+          714144.0,
+          724511.9999999987,
+          714656.0,
+          725000.000000001
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "25689a70c4c9",
+        "bbox_itm": [
+          711584.0,
+          724511.9999999987,
+          712096.0,
+          725000.000000001
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "2e86d79ed68d",
+        "bbox_itm": [
+          710048.0,
+          723999.9999999987,
+          710560.0,
+          724511.9999999987
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "3478f1d97290",
+        "bbox_itm": [
+          708000.0,
+          723999.9999999987,
+          708512.0,
+          724511.9999999987
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "3653a795040d",
+        "bbox_itm": [
+          712608.0,
+          723999.9999999987,
+          713120.0,
+          724511.9999999987
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 1
+      },
+      {
+        "id": "367bd5e4a771",
+        "bbox_itm": [
+          709536.0,
+          723999.9999999987,
+          710048.0,
+          724511.9999999987
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "4021a72c1087",
+        "bbox_itm": [
+          711072.0,
+          724511.9999999987,
+          711584.0,
+          725000.000000001
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "43d9eb835618",
+        "bbox_itm": [
+          713632.0,
+          723999.9999999987,
+          714144.0,
+          724511.9999999987
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 1
+      },
+      {
+        "id": "4f2b2074fa67",
+        "bbox_itm": [
+          708512.0,
+          723999.9999999987,
+          709024.0,
+          724511.9999999987
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "5603de3c969c",
+        "bbox_itm": [
+          711584.0,
+          723999.9999999987,
+          712096.0,
+          724511.9999999987
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "5cef30df0e1f",
+        "bbox_itm": [
+          715168.0,
+          724511.9999999987,
+          715680.0,
+          725000.000000001
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "5db9bbc1a534",
+        "bbox_itm": [
+          714656.0,
+          723999.9999999987,
+          715168.0,
+          724511.9999999987
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "73e94b486253",
+        "bbox_itm": [
+          708000.0,
+          724511.9999999987,
+          708512.0,
+          725000.000000001
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "780e249ffbb6",
+        "bbox_itm": [
+          709024.0,
+          723999.9999999987,
+          709536.0,
+          724511.9999999987
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "7ad38ca39a34",
+        "bbox_itm": [
+          710560.0,
+          724511.9999999987,
+          711072.0,
+          725000.000000001
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "7caff5f2db27",
+        "bbox_itm": [
+          712096.0,
+          724511.9999999987,
+          712608.0,
+          725000.000000001
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "879c8896b877",
+        "bbox_itm": [
+          713632.0,
+          724511.9999999987,
+          714144.0,
+          725000.000000001
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "a6cc1cc1177c",
+        "bbox_itm": [
+          709536.0,
+          724511.9999999987,
+          710048.0,
+          725000.000000001
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "acce325fb5d8",
+        "bbox_itm": [
+          711072.0,
+          723999.9999999987,
+          711584.0,
+          724511.9999999987
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "c0e1abf5c28a",
+        "bbox_itm": [
+          708512.0,
+          724511.9999999987,
+          709024.0,
+          725000.000000001
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "c8bbf2c904cc",
+        "bbox_itm": [
+          715680.0,
+          723999.9999999987,
+          716000.0,
+          724511.9999999987
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "d00d2909ea28",
+        "bbox_itm": [
+          714656.0,
+          724511.9999999987,
+          715168.0,
+          725000.000000001
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "d54da7dda4fe",
+        "bbox_itm": [
+          713120.0,
+          724511.9999999987,
+          713632.0,
+          725000.000000001
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "dcf5569b537c",
+        "bbox_itm": [
+          712608.0,
+          724511.9999999987,
+          713120.0,
+          725000.000000001
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "df2681da25f2",
+        "bbox_itm": [
+          714144.0,
+          723999.9999999987,
+          714656.0,
+          724511.9999999987
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "ee86fd4c79ad",
+        "bbox_itm": [
+          712096.0,
+          723999.9999999987,
+          712608.0,
+          724511.9999999987
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 1
+      },
+      {
+        "id": "ef2eb955bb87",
+        "bbox_itm": [
+          710560.0,
+          723999.9999999987,
+          711072.0,
+          724511.9999999987
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 1
+      },
+      {
+        "id": "fc3b230ce034",
+        "bbox_itm": [
+          715680.0,
+          724511.9999999987,
+          716000.0,
+          725000.000000001
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      },
+      {
+        "id": "fe1eeadb241c",
+        "bbox_itm": [
+          713120.0,
+          723999.9999999987,
+          713632.0,
+          724511.9999999987
+        ],
+        "status": "done",
+        "skipped": false,
+        "skip_reason": null,
+        "candidate_count": 0
+      }
+    ],
+    "analyser": "claude_code",
+    "model": null,
+    "analyser_version": "Claude Code 2.1.347",
+    "analysis_date": "2026-12-31",
+    "contributor": "joe2far",
+    "method_version": "anomaly-tile-analysis/1",
+    "prompt_sha256": "6d5efeec626b73d54cc214768922f65f681a4926f96215ff899addc4d9e87db1",
+    "source_run": {
+      "run_id": "1a65ef82e9fa",
+      "label": "Kilakee north / Montpelier north slopes, Dublin",
+      "aoi_bbox_itm": [
+        708000.0,
+        723999.9999999987,
+        716000.0,
+        725000.000000001
+      ],
+      "created_at": "2026-12-31 00:14:39.063020",
+      "exported_from": "sqlite"
+    },
+    "data_sources": [
+      {
+        "id": "gsi_lidar",
+        "name": "Geological Survey Ireland LiDAR DTM (multi-azimuth hillshade and local relief model, computed locally)",
+        "licence": "CC BY 4.0",
+        "attribution": "Contains Irish Public Sector Data (Geological Survey Ireland) licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence.",
+        "role": "imagery analysed"
+      },
+      {
+        "id": "opw_nasc_lidar",
+        "name": "Office of Public Works NASC 2 m LiDAR DTM, distributed by Geological Survey Ireland",
+        "licence": "CC BY 4.0",
+        "attribution": "Copyright Government of Ireland. LiDAR DTM created for the Office of Public Works, distributed by Geological Survey Ireland, licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).",
+        "role": "imagery analysed"
+      },
+      {
+        "id": "nms_smr",
+        "name": "National Monuments Service Sites and Monuments Record (Archaeological Survey of Ireland)",
+        "licence": "CC BY 4.0",
+        "attribution": "© National Monuments Service, Government of Ireland",
+        "role": "scoring only (nearest record, SMR recall)"
+      }
+    ],
+    "blind": true,
+    "notes": "Blind run (nearby_smr stripped). LiDAR is 2 m OPW NASC DTM; the OPW NASC coverage layer was put first in ANOMALY_GSI_LIDAR_COVERAGE_LAYERS because TII tiles here are almost all -99 no-data (not tagged as nodata) and would otherwise be preferred, and stale cached renders from an earlier bad run were moved aside before this run. All 32 tiles have real LiDAR. RGB is a watermarked stub everywhere, so evidence is hillshade and LRM only. Operator review after analysis: 19 of 23 raw candidates rejected (quarry pits and spoil, natural gullies and knolls, removed field boundaries or pipelines, modern square platforms and tanks, hummocky woodland/interpolation noise, indistinct traces) and 2 downgraded; best_evidence set to combined for all 4 kept candidates, which show in both hillshade and LRM. Candidates are unverified AI analysis of public data.",
+    "candidate_count": 4,
+    "smr_recall": {
+      "smr_records": 14,
+      "within_50m": 0,
+      "within_60m": 0,
+      "recall_50m": 0.0,
+      "recall_60m": 0.0,
+      "records": [
+        {
+          "smrs": "DU022-027",
+          "monument_class": "Ringfort - unclassified",
+          "distance_m": 1029.8,
+          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C03"
+        },
+        {
+          "smrs": "DU024-033",
+          "monument_class": "Enclosure",
+          "distance_m": 2770.0,
+          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C03"
+        },
+        {
+          "smrs": "DU025-002",
+          "monument_class": "Megalithic tomb - portal tomb",
+          "distance_m": 394.4,
+          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C04"
+        },
+        {
+          "smrs": "DU025-003",
+          "monument_class": "Ecclesiastical site",
+          "distance_m": 434.7,
+          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C04"
+        },
+        {
+          "smrs": "DU025-003001",
+          "monument_class": "Church",
+          "distance_m": 434.7,
+          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C04"
+        },
+        {
+          "smrs": "DU025-003002",
+          "monument_class": "Font",
+          "distance_m": 425.4,
+          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C04"
+        },
+        {
+          "smrs": "DU025-003003",
+          "monument_class": "Watchtower",
+          "distance_m": 418.3,
+          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C04"
+        },
+        {
+          "smrs": "DU025-003004",
+          "monument_class": "Inscribed stone",
+          "distance_m": 425.5,
+          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C04"
+        },
+        {
+          "smrs": "DU025-003005",
+          "monument_class": "Graveyard",
+          "distance_m": 426.5,
+          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C04"
+        },
+        {
+          "smrs": "DU025-007001",
+          "monument_class": "Megalithic tomb - wedge tomb",
+          "distance_m": 1111.0,
+          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C01"
+        },
+        {
+          "smrs": "DU025-007003",
+          "monument_class": "Cairn - unclassified",
+          "distance_m": 1111.4,
+          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C01"
+        },
+        {
+          "smrs": "DU025-057001",
+          "monument_class": "Cist",
+          "distance_m": 887.4,
+          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C03"
+        },
+        {
+          "smrs": "DU025-057002",
+          "monument_class": "Pit-burial",
+          "distance_m": 887.4,
+          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C03"
+        },
+        {
+          "smrs": "DU025-087",
+          "monument_class": "Cursus",
+          "distance_m": 531.7,
+          "nearest_candidate": "kilakee-itm708-724-2026-12-31-C02"
+        }
+      ]
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.292246283746377,
+          53.25495953571886
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C01",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 713952.0,
+        "itm_n": 724094.4999999987,
+        "bbox_itm": [
+          713924.0,
+          724066.9999999987,
+          713980.0,
+          724121.9999999987
+        ],
+        "category": "ringfort",
+        "confidence": 0.35,
+        "score": 0.385,
+        "description": "Circular raised platform ~25 m diameter with a defined edge, in a field near the SE farm buildings.",
+        "rationale": "Hillshade shows a clear circular outline with a flat interior and a shadowed rim, and the LRM shows a positive (raised) disc at the same spot. It could be a levelled ringfort or platform, or a modern circular feature such as a tank base or silage pad, given how close it is to the buildings.",
+        "best_evidence": "combined",
+        "tile_stack_id": "43d9eb835618",
+        "source_finding_id": "a7586ca62e0f",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C02",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.3149716385930645,
+          53.25867599123998
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C02",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 712426.0,
+        "itm_n": 724471.9999999987,
+        "bbox_itm": [
+          712398.0,
+          724446.9999999987,
+          712454.0,
+          724496.9999999987
+        ],
+        "category": "ground_impression",
+        "confidence": 0.4,
+        "score": 0.33,
+        "description": "Crisp circular hollow ~20 m diameter with a slight raised rim, isolated in open pasture.",
+        "rationale": "Hillshade shows a sharp round depression, shadowed on the NW and lit on the SE inner face. The LRM shows a strong negative centre ringed by positive values, so it is a hollow with a rim. It could be a pond, a sinkhole, a quarry pit or a dished enclosure interior. It is clearly not a field feature.",
+        "best_evidence": "combined",
+        "tile_stack_id": "ee86fd4c79ad",
+        "source_finding_id": "213906575f41",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C03",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.339696388362606,
+          53.257315187379135
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C03",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 710780.0,
+        "itm_n": 724281.9999999987,
+        "bbox_itm": [
+          710705.0,
+          724221.9999999987,
+          710855.0,
+          724341.9999999987
+        ],
+        "category": "structure",
+        "confidence": 0.35,
+        "score": 0.2695,
+        "description": "Cluster of small rectilinear banks and platforms ~70 m across, suggesting building footings or small enclosures.",
+        "rationale": "In the hillshade there are several short straight banks and raised rectangles forming a compact group, and the LRM shows matching rectilinear positive and negative elements (e.g. near 215,260). They do not follow the surrounding field grid. Possibly a deserted farmstead or cluster settlement.",
+        "best_evidence": "combined",
+        "tile_stack_id": "ef2eb955bb87",
+        "source_finding_id": "29cc0acfdc3e",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilakee-itm708-724-2026-12-31-C04",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.307917394670252,
+          53.25815361999628
+        ]
+      },
+      "properties": {
+        "id": "kilakee-itm708-724-2026-12-31-C04",
+        "batch_id": "kilakee-itm708-724-2026-12-31",
+        "itm_e": 712898.0,
+        "itm_n": 724424.9999999987,
+        "bbox_itm": [
+          712870.0,
+          724399.9999999987,
+          712926.0,
+          724449.9999999987
+        ],
+        "category": "ground_impression",
+        "confidence": 0.3,
+        "score": 0.2475,
+        "description": "Isolated oval hollow ~20 x 25 m in an open field.",
+        "rationale": "The hillshade shows a depression, dark on its western inner face and bright on the east, and the LRM shows a clear negative blob with a faint positive surround. It could be a filled quarry or marl pit, a pond or a pond barrow. There is no modern explanation visible. The faceted band along the ravine is interpolation, not terrain.",
+        "best_evidence": "combined",
+        "tile_stack_id": "3653a795040d",
+        "source_finding_id": "bfd5ea769bf8",
+        "nearest_smr": null,
+        "smr_matched": false
+      }
+    }
+  ]
+}
