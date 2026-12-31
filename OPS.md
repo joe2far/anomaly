@@ -2,6 +2,9 @@
 
 _Owner: Devsy (until breakout; future operating officer: oo-anomaly). Updated 31 Dec 2026. Names only — never put secrets in this file or in git._
 
+## About page category legend and credits (31 Dec 2026)
+Prepared on branch feat/about-legend, not yet merged or deployed: the About legend (frontend/src/static/legend.ts) explains the candidate categories and uses the same colours as the public map. When adding a category, add its explanation there too; frontend/scripts/legend.test.mjs checks coverage. The OPW NASC credit text and map attribution wrapping were also updated.
+
 ## Kilakee north, Saggart / Lugg and Kilakee west / Glenasmole deployment (31 Dec 2026)
 Joe explicitly approved merging and deploying all three batches (PRs #11, #12 and #13) on 31 Dec 2026. The stack was merged locally into main `bd16df1d196db99fd2af5b2f9aeaae089c7d8949` and deployed to https://anomalymap.org/ as gh-pages `4bd187bfb2aef3a6819365a3249e3a1da5dc092b`, keeping the `CNAME` for anomalymap.org. Verified live: all published files matched the build, and the map showed 72 candidates (33 Rathcroghan, 23 Featherbed, 4 Kilakee north, 8 Saggart / Lugg, 4 Kilakee west / Glenasmole) with no console errors. PR #11 shows as merged; PRs #12 and #13 still show as open because they target the stacked branches, although their commits are in main. Tibradden east is left for a later run.
 

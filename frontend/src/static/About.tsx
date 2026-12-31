@@ -1,5 +1,7 @@
-import type { ReactNode } from "react";
+import { useEffect, type ReactNode } from "react";
+import { categoryColour, categoryLabel } from "./categories";
 import type { Manifest } from "./data";
+import { LEGEND, type LegendEntry } from "./legend";
 import { dataUrl } from "./data";
 
 const REPO_URL = "https://github.com/joe2far/anomaly";
@@ -13,13 +15,46 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
   );
 }
 
+function Marker({ colour, smr = false }: { colour: string; smr?: boolean }) {
+  // MapLibre draws the stroke outside the circle: 1.5 px dark, or 3 px white near an SMR record.
+  return (
+    <span
+      aria-hidden="true"
+      className="mx-[3px] mt-[3px] inline-block h-3 w-3 flex-none rounded-full"
+      style={{ backgroundColor: colour, boxShadow: smr ? "0 0 0 3px #ffffff" : "0 0 0 1.5px #0f172a", opacity: 0.95 }}
+    />
+  );
+}
+
 const A = ({ href, children }: { href: string; children: ReactNode }) => (
   <a href={href} target="_blank" rel="noreferrer" className="text-cyan-300 underline">
     {children}
   </a>
 );
 
-export function About({ manifest, mapHref }: { manifest: Manifest | null; mapHref: string }) {
+export function About({
+  manifest,
+  mapHref,
+  categories = [],
+  focusLegend = false,
+}: {
+  manifest: Manifest | null;
+  mapHref: string;
+  categories?: string[];
+  focusLegend?: boolean;
+}) {
+  // Any additional category that arrives in published data still gets a row.
+  const extra: LegendEntry[] = [...new Set(categories)]
+    .filter((c) => !LEGEND.some((entry) => entry.id === c))
+    .map((c) => ({
+      id: c,
+      name: categoryLabel(c),
+      explanation: "An additional category used in the published data; select a candidate to read its description.",
+    }));
+  const legend = [...LEGEND, ...extra];
+  useEffect(() => {
+    if (focusLegend) document.getElementById("category-legend")?.scrollIntoView({ block: "start" });
+  }, [focusLegend]);
   const batches = manifest?.batches ?? [];
   const total = batches.reduce((n, b) => n + b.candidate_count, 0);
   const cells = new Set(batches.flatMap((b) => b.cells)).size;
@@ -98,6 +133,58 @@ export function About({ manifest, mapHref }: { manifest: Manifest | null; mapHre
           </p>
         </Section>
 
+        <section id="category-legend" aria-labelledby="category-legend-title" className="mt-6">
+          <h2 id="category-legend-title" className="text-lg font-semibold text-slate-100">
+            Legend: what the categories mean
+          </h2>
+          <div className="mt-2 space-y-3 text-sm leading-relaxed text-slate-300">
+            <p>
+              The colour of each dot shows the category the AI suggested. This lists every category it can use,
+              including ones with no candidates on the map yet.
+            </p>
+            <table className="w-full table-fixed border-collapse text-left text-xs sm:text-sm">
+              <caption className="sr-only">Map colours and explanations for each candidate category</caption>
+              <thead className="text-slate-400">
+                <tr>
+                  <th scope="col" className="w-[36%] py-2 pr-3 font-medium sm:w-[34%]">Map marker and category</th>
+                  <th scope="col" className="py-2 font-medium">What it is and how it appears in LiDAR</th>
+                </tr>
+              </thead>
+              <tbody>
+                {legend.map((entry) => (
+                  <tr key={entry.id} data-category={entry.id} className="border-t border-slate-800 align-top">
+                    <th scope="row" className="py-2 pr-3 font-medium text-slate-100">
+                      <span className="flex items-start gap-2.5">
+                        <Marker colour={categoryColour(entry.id)} />
+                        <span className="min-w-0">{entry.name}</span>
+                      </span>
+                    </th>
+                    <td className="py-2">{entry.explanation}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+            <p className="flex flex-col gap-1 sm:flex-row sm:gap-6">
+              <span className="flex items-center gap-2">
+                <Marker colour="#64748b" />
+                Dark outline: no recorded SMR monument within 60 m
+              </span>
+              <span className="flex items-center gap-2">
+                <Marker colour="#64748b" smr />
+                White ring: within 60 m of a recorded SMR monument
+              </span>
+            </p>
+            <p>
+              A few older or alternative category names may appear as fallback red dots: rath and cashel
+              (ringfort), lazy beds (field system), and cropmark and parchmark (vegetation mark).
+            </p>
+            <p>
+              <strong>Confidence</strong> is the AI's own rating from 0 to 1 of how sure it is about a candidate:
+              higher means more certain, but it is not a verified probability, and every candidate still needs checking.
+            </p>
+          </div>
+        </section>
+
         <Section title="How good is it?">
           <p>
             Each batch is scored against the SMR: the share of recorded monuments inside the batch area that
@@ -165,7 +252,7 @@ export function About({ manifest, mapHref }: { manifest: Manifest | null; mapHre
               International (CC BY 4.0)</A> licence.
             </li>
             <li>
-              OPW NASC 2 m LiDAR (northern Featherbed / Glenasmole fringe): copyright Government of Ireland,
+              OPW NASC 2 m LiDAR (Dublin Mountains, including Featherbed, Kilakee, Glenasmole and Lugg): copyright Government of Ireland,
               created for the Office of Public Works, distributed by Geological Survey Ireland, licensed under{" "}
               <A href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</A>.
             </li>

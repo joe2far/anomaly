@@ -2,6 +2,9 @@
 
 _Owner: oo-anomaly (handed over by Devsy on 30 Dec 2026). Created 14 Oct 2026. Updated 31 Dec 2026. Update after every PR._
 
+## About page category legend and credits (31 Dec 2026)
+Added a table to the About page explaining all 15 main candidate categories, with the public map's marker colours and an explanation of confidence. The sidebar's Layers & legend section links to it. The About page's OPW NASC credit now covers the Dublin Mountains generally (Featherbed, Kilakee, Glenasmole and Lugg), and the map's attribution bar wraps so all credits remain readable without covering the scale. Prepared on branch feat/about-legend; merging and deploying need Joe's approval.
+
 ## Deployment and handover (30 Dec 2026)
 Joe approved the merge and redeploy on 30 Dec 2026 at 17:56 Dublin time. PR #9 was merged into main as `7f4ff88f4f7d85fdfa8e881ab3c95f8002158fa2` and deployed to GitHub Pages as `450ec1780773efdafc5dc8b257968d76c7ab6e4d`, including the Google Maps links from PR #8. The live site was verified: all 33 candidates load, Google Maps links work, and the manifest and service worker are available under `/anomaly/`.
 

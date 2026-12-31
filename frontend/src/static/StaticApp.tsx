@@ -85,7 +85,7 @@ export function StaticApp() {
   }, [shownId]);
   const nMatched = all.filter((c) => c.props.smr_matched).length;
 
-  const isAbout = route === "/about";
+  const isAbout = route === "/about" || route === "/about/legend";
   const installPrompt = useInstallPrompt();
 
   return (
@@ -144,7 +144,12 @@ export function StaticApp() {
 
       {isAbout ? (
         <main className="min-h-0">
-          <About manifest={data?.manifest ?? null} mapHref={MAP_HREF} />
+          <About
+            manifest={data?.manifest ?? null}
+            mapHref={MAP_HREF}
+            categories={categoryNames}
+            focusLegend={route === "/about/legend"}
+          />
         </main>
       ) : (
         // Mobile: map on top (55%), scrollable filters/list below (45%). Desktop: map | sidebar.
@@ -288,7 +293,11 @@ export function StaticApp() {
                     <span className="inline-block h-3 w-3 rounded-full border border-slate-950 bg-slate-500 ring-1 ring-slate-600" />
                     New: no SMR record within 60 m
                   </div>
-                  <div className="mt-1 text-[11px] text-slate-500">Fill colour = category (see filters).</div>
+                  <div className="mt-1 text-[11px] text-slate-500">                    Fill colour = category (see filters).{" "}
+                    <a href="#/about/legend" className="text-cyan-300 underline">
+                      What the categories mean
+                    </a>
+                  </div>
                 </section>
 
                 <section className="p-3">
