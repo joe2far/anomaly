@@ -3,12 +3,16 @@
 _Owner: oo-anomaly (handed over by Devsy on 30 Dec 2026). Created 14 Oct 2026. Updated 31 Dec 2026. Update after every PR._
 
 ## About page category legend and credits (31 Dec 2026)
-Added a table to the About page explaining all 15 main candidate categories, with the public map's marker colours and an explanation of confidence. The sidebar's Layers & legend section links to it. The About page's OPW NASC credit now covers the Dublin Mountains generally (Featherbed, Kilakee, Glenasmole and Lugg), and the map's attribution bar wraps so all credits remain readable without covering the scale. Prepared on branch feat/about-legend; merging and deploying need Joe's approval.
+Merged locally and deployed on 31 Dec 2026 (PR #14; main `5501cf9`, gh-pages `783928a`).
+Added a table to the About page explaining all 15 main candidate categories, with the public map's marker colours and an explanation of confidence. The sidebar's Layers & legend section links to it. The About page's OPW NASC credit now covers the Dublin Mountains generally (Featherbed, Kilakee, Glenasmole and Lugg), and the map's attribution bar wraps so all credits remain readable without covering the scale.
 
 ## Deployment and handover (30 Dec 2026)
 Joe approved the merge and redeploy on 30 Dec 2026 at 17:56 Dublin time. PR #9 was merged into main as `7f4ff88f4f7d85fdfa8e881ab3c95f8002158fa2` and deployed to GitHub Pages as `450ec1780773efdafc5dc8b257968d76c7ab6e4d`, including the Google Maps links from PR #8. The live site was verified: all 33 candidates load, Google Maps links work, and the manifest and service worker are available under `/anomaly/`.
 
 Anomaly is handed to its operating bot **oo-anomaly** as of 30 Dec 2026. Merges, deploys and paid services still need Joe's approval.
+
+## About page legend and Tibradden east deployment (31 Dec 2026)
+Joe explicitly approved merging and deploying PRs #14 (About page category legend and credits) and #15 (Tibradden east batch) on 31 Dec 2026. Both were merged locally into main `5501cf94ff7f45f51fe9a055eb9cd5deb290526e` and deployed to https://anomalymap.org/ as gh-pages `783928ae7961db5553587073a3bdd89fc7b0a155`, keeping the `CNAME` for anomalymap.org. Verified live: all published files matched the build, and the map showed 77 candidates (the previous 72 plus 5 Tibradden east) with no console errors. The About page showed the category legend and the full OPW credit at desktop (1440 px) and mobile (390 px) widths. Both PRs show as merged.
 
 ## Kilakee north, Saggart / Lugg and Kilakee west / Glenasmole deployment (31 Dec 2026)
 Joe explicitly approved merging and deploying all three batches (PRs #11, #12 and #13) on 31 Dec 2026. The stack was merged locally into main `bd16df1d196db99fd2af5b2f9aeaae089c7d8949` and deployed to https://anomalymap.org/ as gh-pages `4bd187bfb2aef3a6819365a3249e3a1da5dc092b`, keeping the `CNAME` for anomalymap.org. Verified live: all published files matched the build, and the map showed 72 candidates (33 Rathcroghan, 23 Featherbed, 4 Kilakee north, 8 Saggart / Lugg, 4 Kilakee west / Glenasmole) with no console errors. PR #11 shows as merged; PRs #12 and #13 still show as open because they target the stacked branches, although their commits are in main. Tibradden east is left for a later run.
@@ -73,6 +77,7 @@ Built, merged and deployed:
   - 30 Dec 2026 — main 72b150c → gh-pages f2d6c10 (Featherbed / Glenasmole fringe batch, PR #10), with Joe's explicit approval.
   - 30 Dec 2026 — main 19d7483 → gh-pages 5f43bdb (custom domain anomalymap.org and Cloudflare Web Analytics), at Joe's request to set up the domain.
   - 31 Dec 2026 — main bd16df1 → gh-pages 4bd187b (Kilakee north, Saggart / Lugg and Kilakee west / Glenasmole batches, PRs #11–#13), with Joe's explicit approval.
+  - 31 Dec 2026 — main 5501cf9 → gh-pages 783928a (About page category legend and Tibradden east batch, PRs #14 and #15), with Joe's explicit approval.
 
 ## Blocked on Joe
 - **Tailte orthophoto licence.** No open Tailte ortho endpoint exists: the GeoHive INSPIRE view is access-limited, MapGenie needs credentials, and the GSI Tailte/Imagery folders need a token. A MapGenie/Tailte licence or credentials are needed to turn on real RGB. The client (WMS or ArcGIS export, basic auth or token) is built and tested; it only needs `ANOMALY_TAILTE_ORTHO_*` values in `.env`. Any cost needs Joe's approval.
@@ -118,4 +123,4 @@ Built, merged and deployed:
 - Shareable outputs: now the static site (see above), live since 29 Dec 2026; redeploys need Joe's approval. Joe decided on 29 Dec 2026 to publish exact points.
 
 ## Tibradden east batch (31 Dec 2026)
-- **Batch `tibradden-east-itm715-722-2026-12-31`** (run `0b5d4297586f`, blind): 15 cells, ITM E 715000-719000 x N 722000-726000, excluding ITM_715_724 (already published in Kilakee north). All 64 tiles have real LiDAR. Claude Code reported 35 candidates; 3 were in the already published cell, and operator review rejected 27 of the rest, leaving **5 candidates**: 2 enclosures, 2 barrows and 1 structure (confidences 0.40 x2, 0.25 x3). **SMR recall: 2/48** within 50 m and 60 m (4.2%). Draft PR on `batch/tibradden-east`, from main; not merged or deployed.
+- **Batch `tibradden-east-itm715-722-2026-12-31`** (run `0b5d4297586f`, blind): 15 cells, ITM E 715000-719000 x N 722000-726000, excluding ITM_715_724 (already published in Kilakee north). All 64 tiles have real LiDAR. Claude Code reported 35 candidates; 3 were in the already published cell, and operator review rejected 27 of the rest, leaving **5 candidates**: 2 enclosures, 2 barrows and 1 structure (confidences 0.40 x2, 0.25 x3). **SMR recall: 2/48** within 50 m and 60 m (4.2%). Merged locally into main `5501cf9` (PR #15) and deployed to https://anomalymap.org/ on 31 Dec 2026 as gh-pages `783928a`, with Joe's explicit approval.
