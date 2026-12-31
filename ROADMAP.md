@@ -7,6 +7,10 @@ Joe approved the merge and redeploy on 30 Dec 2026 at 17:56 Dublin time. PR #9 w
 
 Anomaly is handed to its operating bot **oo-anomaly** as of 30 Dec 2026. Merges, deploys and paid services still need Joe's approval.
 
+## Saggart / Lugg batch (31 Dec 2026)
+- **Batch `saggart-lugg-itm702-722-2026-12-31`** (run `6cbcc8cbff05`, blind): 12 cells, E 702000-705000, N 722000-726000. 2 of 48 tiles have no LiDAR and 6 are partly covered. Claude Code reported 34 candidates; operator review rejected 26, leaving **8 candidates** (3 barrows, 3 enclosures, 1 ringfort, 1 cluster of small mounds). **SMR recall: 7/28** within 50 m and 60 m. Draft PR on `batch/saggart-lugg`, stacked on `batch/kilakee`, awaiting Joe's review; not merged or deployed. Next: Kilakee west / Glenasmole; later, Tibradden east.
+- **Saggart Hill / Slievethoul itself has no open LiDAR**, so it stays unanalysed.
+
 ## Kilakee north batch and LiDAR notes (31 Dec 2026)
 - **Batch `kilakee-itm708-724-2026-12-31`** (run `1a65ef82e9fa`, blind): 8 cells, ITM_708_724 to ITM_715_724, north of the published Featherbed block. Claude Code reported 23 candidates; operator review rejected 19 and downgraded 2, leaving **4 candidates**, all `combined`. **SMR recall: 0/14** within 50 m and 60 m. Draft PR on `batch/kilakee`, awaiting Joe's review; not merged or deployed. Next in this series: Saggart / Lugg (E 702000-705000, N 722000-725000); later, Kilakee west / Glenasmole and Tibradden east.
 - **Southern Featherbeds re-check (31 Dec 2026):** still no open LiDAR south of about N 722000 between about E 706000 and E 715000 (Featherbed Bog, southern Featherbed Forest, Glencree, Lough Bray, Kippure, Seahan, Corrig). Stays parked. Saggart Hill / Slievethoul itself also has no LiDAR.
