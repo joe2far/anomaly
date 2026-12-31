@@ -1,4 +1,4 @@
-self.__ANOMALY_SW__ = {"base":"/","version":"a6987aaed2c1","precache":["","assets/StaticApp-CGjupK_x.js","assets/StaticApp-CuCRB34y.css","assets/index-C8A9TP0w.js","assets/index-CvNK-ZGL.css","favicon.svg","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-192.png","icons/icon-maskable-512.png","manifest.webmanifest"]};
+self.__ANOMALY_SW__ = {"base":"/","version":"6dbc1e2c887b","precache":["","assets/StaticApp-B0fNMeqm.js","assets/StaticApp-CuCRB34y.css","assets/index-BW5B7Yej.js","assets/index-CvNK-ZGL.css","favicon.svg","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-192.png","icons/icon-maskable-512.png","manifest.webmanifest"]};
 /* Anomaly · Ireland service worker (static GitHub Pages site only).
  *
  * Source template: frontend/scripts/pwa-sw.js. The build (scripts/pwa.mjs)
