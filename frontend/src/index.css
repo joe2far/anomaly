@@ -23,3 +23,29 @@ button {
 .maplibregl-ctrl-attrib {
   color: rgba(0, 0, 0, 0.75);
 }
+
+/* The public map's attribution must stay inside the map and wrap onto more lines,
+   keeping every credit readable on both wide screens and phones. */
+.anomaly-static-map .maplibregl-ctrl-bottom-right {
+  max-width: 100%;
+}
+
+.anomaly-static-map .maplibregl-ctrl.maplibregl-ctrl-attrib {
+  box-sizing: border-box;
+  max-width: 100%;
+  line-height: 1.35;
+  background-color: rgba(255, 255, 255, 0.88);
+}
+
+.anomaly-static-map .maplibregl-ctrl.maplibregl-ctrl-attrib.maplibregl-compact {
+  background-color: #fff;
+  max-width: calc(100% - 20px);
+}
+
+.anomaly-static-map .maplibregl-ctrl-attrib .maplibregl-ctrl-attrib-inner {
+  max-width: 100%;
+  padding-top: 1px;
+  padding-bottom: 1px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}

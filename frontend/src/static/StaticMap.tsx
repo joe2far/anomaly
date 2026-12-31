@@ -165,7 +165,33 @@ export function StaticMap({
     const ro = new ResizeObserver(() => m.resize());
     ro.observe(containerRef.current);
 
+    // Keep the scale above the credits whenever the two would overlap.
+    const container = containerRef.current;
+    const attribution = container.querySelector<HTMLElement>(".maplibregl-ctrl-attrib");
+    const scaleCorner = container.querySelector<HTMLElement>(".maplibregl-ctrl-bottom-left");
+    const scale = container.querySelector<HTMLElement>(".maplibregl-ctrl-scale");
+    const placeScale = () => {
+      if (!attribution || !scaleCorner || !scale) return;
+      scaleCorner.style.bottom = "0px";
+      const a = attribution.getBoundingClientRect();
+      const s = scale.getBoundingClientRect();
+      const map = container.getBoundingClientRect();
+      if (a.width && s.width && a.left < s.right + 8 && a.right > s.left && a.top < s.bottom && a.bottom > s.top) {
+        scaleCorner.style.bottom = Math.ceil(map.bottom - a.top) + "px";
+      }
+    };
+    const attributionObserver = new ResizeObserver(placeScale);
+    const mutationObserver = new MutationObserver(placeScale);
+    if (attribution) {
+      attributionObserver.observe(attribution);
+      mutationObserver.observe(attribution, { attributes: true, attributeFilter: ["class"], childList: true, characterData: true, subtree: true });
+    }
+    if (scale) attributionObserver.observe(scale);
+    attributionObserver.observe(container);
+
     return () => {
+      attributionObserver.disconnect();
+      mutationObserver.disconnect();
       ro.disconnect();
       m.remove();
       mapRef.current = null;
@@ -265,7 +291,7 @@ export function StaticMap({
   // overrides a Tailwind `absolute` on the same element (its CSS loads later). So the
   // positioning lives on a wrapper and the map container just fills it.
   return (
-    <div className="absolute inset-0">
+    <div className="anomaly-static-map absolute inset-0">
       <div ref={containerRef} className="h-full w-full" />
     </div>
   );
